@@ -5,7 +5,24 @@ export const TRANSLATIONS = {
       description: 'Discover modern vehicles, flexible rental services and competitive prices across Morocco. Instant WhatsApp booking and clear terms.'
     },
     a11y: {
-      skipToContent: 'Skip to main content'
+      skipToContent: 'Skip to main content',
+      mainNav: 'Main navigation',
+      mobileNav: 'Mobile navigation',
+      languageSelector: 'Language selector',
+      openMenu: 'Open menu',
+      closeMenu: 'Close menu',
+      filterCars: 'Filter cars',
+      prevCar: 'Previous vehicles',
+      nextCar: 'Next vehicles',
+      prevReview: 'Previous review',
+      nextReview: 'Next review',
+      reviewSlides: 'Review slides',
+      closeModal: 'Close',
+      whatsappContact: 'Contact via WhatsApp',
+      backToTop: 'Back to top',
+      mapTitle: 'Agency location map on Google Maps',
+      fiveStars: 'Rated 5 out of 5',
+      slideLabel: 'Review {index}'
     },
     nav: {
       home: 'Home',
@@ -64,72 +81,72 @@ export const TRANSLATIONS = {
           id: 'car-rental',
           icon: 'car',
           title: 'Diverse Car Rental',
-          desc: 'Modern fleet of economy hatchbacks, family SUVs and executive sedans.',
-          details: 'Enjoy a regularly serviced lineup of clean modern vehicles inspected before every handover across Morocco.',
+          desc: 'A modern fleet of economy hatchbacks, family SUVs and premium automatic sedans.',
+          details: 'Choose from a carefully maintained lineup of modern vehicles inspected before every handover, suited for city errands or cross-Morocco road trips.',
           highlights: [
-            'Economy cars, family SUVs and automatic luxury sedans',
-            'Full mechanical inspection and interior detailing before every trip',
-            'Clear basic insurance with flexible coverage options'
+            'Economy cars, family SUVs and luxury automatic models',
+            'Thorough maintenance and spotless cleaning before every handover',
+            'Clear insurance options explained upfront in the rental contract'
           ]
         },
         {
           id: 'short-long',
           icon: 'calendar',
           title: 'Short & Long-Term',
-          desc: 'Daily, weekly or monthly plans with preferential rates for businesses and travelers.',
-          details: 'Whether for a weekend getaway or a multi-month corporate contract, we adapt terms to fit your exact itinerary.',
+          desc: 'Flexible daily, weekly or monthly plans tailored for travelers and businesses.',
+          details: 'Whether you need a vehicle for a single day, a holiday week or a corporate monthly plan, we prepare a quote tailored to your exact duration.',
           highlights: [
             'Flexible rentals starting from 1 day, weekly or monthly',
-            'Tailored quotes for long-term stays and corporate clients',
-            'Simple WhatsApp contract extensions subject to availability'
+            'Custom quotes for extended stays and business accounts',
+            'Easy contract extension via WhatsApp subject to availability'
           ]
         },
         {
           id: 'private-driver',
           icon: 'driver',
           title: 'Private Chauffeur',
-          desc: 'Experienced and punctual drivers on request for business trips or tourism.',
-          details: 'Travel with peace of mind alongside an experienced multilingual driver for meetings, airport transfers or scenic tours.',
+          desc: 'Experienced, punctual drivers on demand for business travel or guided tours.',
+          details: 'Travel comfortably with a dedicated professional chauffeur for corporate meetings, intercity transfers or private sightseeing across Morocco.',
           highlights: [
-            'Drivers deeply familiar with Moroccan highways and cities',
-            'Strict punctuality and full discretion for executive schedules',
-            'Half-day, full-day or multi-day customized plans'
+            'Courteous, punctual drivers familiar with Moroccan highways and cities',
+            'Full discretion and reliability for executive schedules',
+            'Half-day, full-day or custom itinerary availability'
           ]
         },
         {
           id: 'airport-transfer',
           icon: 'plane',
           title: 'Airport Delivery',
-          desc: 'Direct welcome and fast key handover at major Moroccan airports.',
-          details: 'Our team meets you directly at arrivals in Marrakech, Casablanca, Agadir, Rabat or Tangier so you drive off without waiting.',
+          desc: 'Direct meet-and-greet at major Moroccan airports with zero waiting hassle.',
+          details: 'Our agent greets you directly at your requested airport (Marrakech, Casablanca, Agadir, Rabat or Tangier) so you can drive off right away.',
           highlights: [
-            'Flight arrival monitoring to minimize wait time',
-            'Direct vehicle handover at the airport terminal area',
-            'Easy drop-off at the airport before your departure'
+            'Coordinated with your flight arrival time',
+            'Fast key handover directly at the airport meeting zone',
+            'Convenient airport drop-off before your departure flight'
           ]
         },
         {
           id: 'deliver-to-you',
           icon: 'delivery',
           title: 'Door-to-Door Delivery',
-          desc: 'We deliver the car straight to your hotel, residence or workplace.',
-          details: 'Save time by having our agent bring the inspected car directly to your hotel, riad, home or office.',
+          desc: 'We bring the prepared vehicle directly to your hotel, home or workplace.',
+          details: 'Save valuable time: our team delivers the inspected vehicle straight to your hotel, riad, residence or office at your preferred time.',
           highlights: [
-            'Coverage across city centers, hotels and rail stations',
-            'Fast on-site contract verification',
-            'Flexible handover hours seven days a week'
+            'Coverage across city centers, hotels and train stations',
+            'Fast on-site contract completion',
+            'Flexible handover time slots scheduled in advance'
           ]
         },
         {
           id: 'pickup-from-you',
           icon: 'pickup',
           title: 'Flexible Return Pick-Up',
-          desc: 'At rental end, our agent collects the vehicle from your agreed address.',
-          details: 'Skip the extra trip back to the office — we pick up the vehicle from your hotel, address or airport.',
+          desc: 'At the end of your rental, we collect the vehicle right from your agreed address.',
+          details: 'When your trip concludes, an agent meets you at your hotel, residence or airport to collect the vehicle with zero extra commute.',
           highlights: [
-            'Fast, transparent vehicle check-out',
-            'One-way drop-off option upon prior arrangement',
-            'Quick and clear contract wrap-up'
+            'Quick and transparent return inspection',
+            'Intercity return option upon prior arrangement',
+            'Smooth, clear contract wrap-up'
           ]
         }
       ]
@@ -301,8 +318,8 @@ export const TRANSLATIONS = {
       or: 'or'
     },
     location: {
-      title: 'Contact Us',
-      subtitle: 'Reach our team or visit the agency office for assistance and pick-up',
+      title: 'Agency Location & Hours',
+      subtitle: 'Find our address, opening hours and directions to visit our office',
       demoBadge: '',
       addressLabel: 'Address',
       cityLabel: 'City',
@@ -363,10 +380,27 @@ export const TRANSLATIONS = {
   ar: {
     meta: {
       title: 'Ta3n Kira2 Sayarat — كراء السيارات بسهولة وثقة في المغرب',
-      description: 'كراء السيارات في المغرب بسهولة وثقة. سيارات حديثة، خيارات تأمين واضحة، توصيل للمطار وحجز مرن عبر واتساب.'
+      description: 'كراء السيارات في المغرب بسهولة وثقة. سيارات حديثة وخيارات تأمين واضحة وتوصيل إلى المطار وحجز مرن عبر واتساب.'
     },
     a11y: {
-      skipToContent: 'انتقل إلى المحتوى الرئيسي'
+      skipToContent: 'انتقل إلى المحتوى الرئيسي',
+      mainNav: 'القائمة الرئيسية',
+      mobileNav: 'قائمة الجوال',
+      languageSelector: 'مبدّل اللغة',
+      openMenu: 'فتح القائمة',
+      closeMenu: 'إغلاق القائمة',
+      filterCars: 'تصفية السيارات',
+      prevCar: 'السيارات السابقة',
+      nextCar: 'السيارات التالية',
+      prevReview: 'التقييم السابق',
+      nextReview: 'التقييم التالي',
+      reviewSlides: 'شرائح التقييمات',
+      closeModal: 'إغلاق',
+      whatsappContact: 'التواصل عبر واتساب',
+      backToTop: 'العودة إلى الأعلى',
+      mapTitle: 'خريطة موقع الوكالة على خرائط غوغل',
+      fiveStars: 'تقييم 5 من 5',
+      slideLabel: 'التقييم {index}'
     },
     nav: {
       home: 'الرئيسية',
@@ -378,7 +412,7 @@ export const TRANSLATIONS = {
     },
     hero: {
       title: 'كراء السيارات بسهولة وثقة',
-      subtitle: 'سيارات حديثة، خدمات متكاملة وأسعار تنافسية في المغرب',
+      subtitle: 'سيارات حديثة وخدمات متكاملة بأسعار تنافسية في المغرب',
       feat1: 'حجز سريع ومرن',
       feat2: 'خيارات تأمين',
       feat3: 'خدمة العملاء'
@@ -386,7 +420,7 @@ export const TRANSLATIONS = {
     booking: {
       cardTitle: 'احجز سيارتك الآن',
       pickupLocation: 'مكان الاستلام',
-      returnLocation: 'مكان إرجاع السيارة',
+      returnLocation: 'مكان الإرجاع',
       startDate: 'تاريخ البداية',
       endDate: 'تاريخ النهاية',
       pickupTime: 'ساعة الاستلام',
@@ -425,23 +459,23 @@ export const TRANSLATIONS = {
           id: 'car-rental',
           icon: 'car',
           title: 'كراء سيارات متنوعة',
-          desc: 'أسطول متجدد من السيارات الاقتصادية، العائلية والفاخرة لتناسب كل تنقلاتك.',
+          desc: 'أسطول متجدد من السيارات الاقتصادية والعائلية والفاخرة لتناسب جميع تنقلاتك.',
           details: 'نوفر لك تشكيلة مختارة بعناية من السيارات الحديثة المفحوصة تقنياً قبل كل رحلة، سواء للتنقل داخل المدينة أو للسفر بين المدن المغربية.',
           highlights: [
-            'سيارات اقتصادية، SUV عائلية وسيارات أوتوماتيك فاخرة',
+            'سيارات اقتصادية وسيارات SUV عائلية وسيارات فاخرة أوتوماتيكية',
             'صيانة دورية ونظافة تامة قبل كل تسليم',
-            'تأمين أساسي مشمول مع إمكانية اختيار تأمين إضافي'
+            'خيارات تأمين واضحة وتفاصيل شفافة في العقد'
           ]
         },
         {
           id: 'short-long',
           icon: 'calendar',
           title: 'كراء قصير أو طويل المدى',
-          desc: 'باقات مرنة ليوم واحد، أسبوع أو عقود شهرية بأسعار تفضيلية للشركات والأفراد.',
-          details: 'سواء كنت بحاجة لسيارة ليوم واحد، لعطلة أسبوعية أو لعقد شهري مهني، نعد لك عرضاً مخصصاً يناسب ميزانيتك ومدتك.',
+          desc: 'باقات مرنة ليوم واحد أو أسبوع أو عقود شهرية بأسعار تفضيلية للأفراد والشركات.',
+          details: 'سواء كنت بحاجة إلى سيارة ليوم واحد أو لعطلة أسبوعية أو لعقد شهري مهني، نعد لك عرضاً مخصصاً يناسب مدتك وميزانيتك.',
           highlights: [
-            'إمكانية الكراء اليومي، الأسبوعي أو الشهري',
-            'أسعار تنافسية وتفضيلية للمدد الطويلة والشركات',
+            'إمكانية الكراء اليومي أو الأسبوعي أو الشهري',
+            'عروض خاصة للمدد الطويلة والشركات عند الطلب',
             'إمكانية تمديد العقد بمرونة عبر واتساب'
           ]
         },
@@ -449,12 +483,12 @@ export const TRANSLATIONS = {
           id: 'private-driver',
           icon: 'driver',
           title: 'سائق خاص عند الطلب',
-          desc: 'سائقون محترفون وموثوقون لتنقلاتك الرسمية، السياحية أو رحلات العمل.',
-          details: 'استفد من خدمة سائق محترف يتقن العربية والفرنسية لتنقلاتك الخاصة، اجتماعات العمل أو الجولات السياحية بكل راحة وأمان.',
+          desc: 'سائقون محترفون وموثوقون لتنقلاتك الرسمية والسياحية ورحلات العمل.',
+          details: 'استفد من خدمة سائق محترف لتنقلاتك الخاصة واجتماعات العمل أو الجولات السياحية بكل راحة وأمان.',
           highlights: [
-            'سائقون ذوو خبرة ومعرفة تامة بطرقات المغرب',
+            'معرفة تامة بطرقات ومحاور المدن المغربية',
             'التزام دقيق بالمواعيد وسرية تامة في التنقلات المهنية',
-            'برامج مخصصة لنصف يوم، يوم كامل أو رحلات سياحية'
+            'برامج مخصصة لنصف يوم أو يوم كامل أو رحلات سياحية'
           ]
         },
         {
@@ -462,10 +496,10 @@ export const TRANSLATIONS = {
           icon: 'plane',
           title: 'التوصيل إلى المطار',
           desc: 'استقبال وتسليم مباشر في مطارات المغرب الرئيسية بدون انتظار أو تعقيدات.',
-          details: 'نستقبلك مباشرة عند بوابة الوصول في مطارات مراكش، الدار البيضاء، أكادير، الرباط وطنجة لكي تنطلق بسيارتك فور وصولك.',
+          details: 'نستقبلك مباشرة في المطار المحدد في طلبك (مراكش والدار البيضاء وأكادير والرباط وطنجة) لكي تنطلق بسيارتك فور وصولك.',
           highlights: [
-            'تتبع توقيت الرحلة الجوية لتفادي أي انتظار',
-            'تسليم سريع للمفاتيح في موقف المطار',
+            'تنسيق مسبق حسب توقيت وصول الرحلة الجوية',
+            'تسليم سريع للمفاتيح في نقطة الالتقاء بالمطار',
             'إمكانية إرجاع السيارة في المطار عند المغادرة'
           ]
         },
@@ -473,12 +507,12 @@ export const TRANSLATIONS = {
           id: 'deliver-to-you',
           icon: 'delivery',
           title: 'توصيل السيارة إلى موقعك',
-          desc: 'نوصل السيارة إلى فندقك، منزلك أو مقر عملك في الوقت الذي يناسبك.',
-          details: 'وفر وقتك ودع فريقنا يوصل السيارة المجهزة إلى باب منزلك، الفندق أو مقر عملك في الموعد المحدد.',
+          desc: 'نوصل السيارة إلى فندقك أو منزلك أو مقر عملك في الوقت الذي يناسبك.',
+          details: 'وفر وقتك ودع فريقنا يوصل السيارة المجهزة إلى باب منزلك أو الفندق أو مقر عملك في الموعد المتفق عليه.',
           highlights: [
-            'تغطية شاملة لمراكز المدن والفنادق ومحطات القطار',
+            'تغطية مراكز المدن والفنادق ومحطات القطار حسب الاتفاق',
             'إتمام إجراءات العقد في عين المكان بسرعة وسهولة',
-            'مرونة في تحديد ساعة التسليم طوال الأسبوع'
+            'مرونة في تحديد ساعة التسليم'
           ]
         },
         {
@@ -489,8 +523,8 @@ export const TRANSLATIONS = {
           details: 'لا داعي للتنقل إلى الوكالة عند نهاية رحلتك؛ يحضر مندوبنا لاستلام السيارة من عنوانك أو الفندق أو المطار.',
           highlights: [
             'معاينة سريعة وشفافة للسيارة عند الاستلام',
-            'إمكانية التسليم في مدينة مختلفة حسب الاتفاق المسبق',
-            'إنهاء العقد فوراً بدون إجراءات معقدة'
+            'إمكانية التسليم في موقع آخر حسب الاتفاق المسبق',
+            'إنهاء العقد بسهولة ووضوح'
           ]
         }
       ]
@@ -590,7 +624,7 @@ export const TRANSLATIONS = {
     },
     testimonials: {
       title: 'ماذا يقول عملاؤنا؟',
-      demoNote: 'أمثلة آراء تجريبية للعرض — يتم تعويضها بتقييمات العملاء الحقيقية للوكالة',
+      demoNote: 'آراء تجريبية للعرض — يمكن استبدالها بتقييمات العملاء الحقيقية للوكالة',
       items: [
         {
           name: 'عميل تجريبي 1',
@@ -629,7 +663,7 @@ export const TRANSLATIONS = {
         {
           id: 'airport',
           q: 'هل يمكن استلام السيارة في المطار؟',
-          a: 'نعم، نوفر خدمة التسليم والاستلام في مطار مراكش، الدار البيضاء، أكادير وطنجة حسب الموعد المحدد في طلب الحجز.'
+          a: 'نعم، نوفر خدمة التسليم والاستلام في مطارات مراكش والدار البيضاء وأكادير والرباط وطنجة حسب الموعد المحدد في طلب الحجز.'
         },
         {
           id: 'insurance',
@@ -655,15 +689,15 @@ export const TRANSLATIONS = {
     },
     finalCta: {
       title: 'احجز سيارتك الآن',
-      subtitle: 'واستمتع بخدمة موثوقة، مرنة وبأسعار تنافسية',
+      subtitle: 'واستمتع بخدمة موثوقة ومرنة بأسعار تنافسية',
       whatsappLabel: 'تواصل عبر واتساب',
       floatingLabel: 'واتساب مباشر',
       callLabel: 'اتصل بنا',
       or: 'أو'
     },
     location: {
-      title: 'موقع الوكالة وساعات العمل',
-      subtitle: 'تواصل معنا أو زر مقر الوكالة للاستعلام والاستلام',
+      title: 'موقع الوكالة وأوقات العمل',
+      subtitle: 'تواصل معنا أو زر مقر الوكالة لمعرفة العنوان وأوقات العمل',
       demoBadge: '',
       addressLabel: 'العنوان',
       cityLabel: 'المدينة',
@@ -708,12 +742,12 @@ export const TRANSLATIONS = {
       days: 'أيام'
     },
     legal: {
-      termsTitle: 'الشروط القانونية (نموذج)',
+      termsTitle: 'الشروط القانونية',
       termsBody: [
         'هذا الموقع نموذج عرض احترافي لوكالة كراء السيارات في المغرب. جميع الأسعار والمواصفات الظاهرة قابلة للتعديل من ملف الإعدادات حسب شروط الوكالة.',
-        'إرسال رسالة عبر واتساب يُعتبر طلب حجز مبدئي ولا يُعد تأكيداً نهائياً إلا بعد رد الوكالة وتأكيد توفر المركبة.'
+        'إرسال رسالة عبر واتساب يُعتبر طلب حجز مبدئياً ولا يُعد تأكيداً نهائياً إلا بعد رد الوكالة وتأكيد توفر المركبة.'
       ],
-      privacyTitle: 'سياسة الخصوصية (نموذج)',
+      privacyTitle: 'سياسة الخصوصية',
       privacyBody: [
         'لا يقوم هذا الموقع الثابت بتخزين بياناتك الشخصية على خوادم خارجية؛ تُستخدم التواريخ والاختيارات فقط لحساب السعر التقديري وإعداد رسالة الحجز الموجهة إلى واتساب الوكالة.',
         'يمكن للوكالة تحديث هذا النص بمعلومات السجل التجاري وسياسة حماية المعطيات الخاصة بها قبل النشر.'
@@ -727,7 +761,24 @@ export const TRANSLATIONS = {
       description: 'Location de voitures modernes au Maroc : tarifs transparents en MAD, assurance claire, livraison aéroport et demande de réservation via WhatsApp.'
     },
     a11y: {
-      skipToContent: 'Aller au contenu principal'
+      skipToContent: 'Aller au contenu principal',
+      mainNav: 'Navigation principale',
+      mobileNav: 'Navigation mobile',
+      languageSelector: 'Sélecteur de langue',
+      openMenu: 'Ouvrir le menu',
+      closeMenu: 'Fermer le menu',
+      filterCars: 'Filtrer les véhicules',
+      prevCar: 'Véhicules précédents',
+      nextCar: 'Véhicules suivants',
+      prevReview: 'Avis précédent',
+      nextReview: 'Avis suivant',
+      reviewSlides: 'Pagination des avis',
+      closeModal: 'Fermer',
+      whatsappContact: 'Contacter sur WhatsApp',
+      backToTop: 'Haut de page',
+      mapTitle: 'Carte de localisation de l’agence sur Google Maps',
+      fiveStars: 'Note de 5 sur 5',
+      slideLabel: 'Avis {index}'
     },
     nav: {
       home: 'Accueil',
@@ -741,7 +792,7 @@ export const TRANSLATIONS = {
       title: 'Louez votre voiture en toute confiance',
       subtitle: 'Véhicules récents, services complets et tarifs compétitifs partout au Maroc',
       feat1: 'Réservation rapide et flexible',
-      feat2: "Options d'assurance claires",
+      feat2: 'Options d’assurance claires',
       feat3: 'Service client réactif'
     },
     booking: {
@@ -791,19 +842,19 @@ export const TRANSLATIONS = {
           highlights: [
             'Citadines économiques, SUV familiaux et berlines automatiques',
             'Entretien complet et nettoyage soigné avant chaque départ',
-            'Assurance de base incluse avec options complémentaires claires'
+            'Options d’assurance claires précisées avant la remise des clés'
           ]
         },
         {
           id: 'short-long',
           icon: 'calendar',
           title: 'Location courte et longue durée',
-          desc: 'Formules souples à la journée, à la semaine ou au mois avec tarifs dégressifs.',
-          details: 'Que ce soit pour une journée, un séjour touristique ou un contrat mensuel d’entreprise, nous adaptons nos formules à votre durée réelle.',
+          desc: 'Formules souples à la journée, à la semaine ou au mois selon vos besoins.',
+          details: 'Que ce soit pour une journée, un séjour touristique ou un besoin mensuel professionnel, nous préparons une proposition adaptée à votre durée réelle.',
           highlights: [
-            'Location flexible dès 1 journée ou sur plusieurs mois',
-            'Conditions préférentielles pour séjours prolongés et professionnels',
-            'Prolongation simple par message WhatsApp avant échéance'
+            'Location flexible dès 1 journée, à la semaine ou au mois',
+            'Conditions personnalisées sur devis pour séjours prolongés et entreprises',
+            'Prolongation simple par message WhatsApp selon disponibilité'
           ]
         },
         {
@@ -811,7 +862,7 @@ export const TRANSLATIONS = {
           icon: 'driver',
           title: 'Chauffeur privé sur demande',
           desc: 'Chauffeurs expérimentés et ponctuels pour vos trajets professionnels ou touristiques.',
-          details: 'Déplacez-vous en toute sérénité avec un chauffeur professionnel bilingue (arabe/français) pour vos rendez-vous d’affaires, transferts inter-villes ou excursions.',
+          details: 'Déplacez-vous en toute sérénité avec un chauffeur professionnel pour vos rendez-vous d’affaires, transferts inter-villes ou excursions.',
           highlights: [
             'Chauffeurs courtois, ponctuels et familiers des axes routiers marocains',
             'Discrétion et ponctualité pour vos déplacements professionnels',
@@ -823,10 +874,10 @@ export const TRANSLATIONS = {
           icon: 'plane',
           title: 'Transfert aéroport',
           desc: 'Accueil et remise directe aux principaux aéroports du Maroc sans attente.',
-          details: 'Notre équipe vous accueille directement à l’aéroport (Marrakech, Casablanca, Agadir, Rabat ou Tanger) afin de prendre la route sans attente.',
+          details: 'Notre équipe organise votre accueil à l’aéroport convenu (Marrakech, Casablanca, Agadir, Rabat ou Tanger) afin de prendre la route rapidement.',
           highlights: [
-            'Suivi des horaires d’arrivée de votre vol',
-            'Remise rapide du véhicule directement au parking aéroportuaire',
+            'Coordination selon l’horaire d’arrivée de votre vol',
+            'Remise rapide du véhicule au point de rendez-vous aéroportuaire',
             'Possibilité de restitution à l’aéroport avant votre vol retour'
           ]
         },
@@ -837,9 +888,9 @@ export const TRANSLATIONS = {
           desc: 'Livraison de votre voiture directement à votre hôtel, domicile ou bureau.',
           details: 'Gagnez du temps : nous livrons le véhicule préparé directement à votre hôtel, riad, domicile ou lieu de travail à l’heure convenue.',
           highlights: [
-            'Livraison en centre-ville, hôtels et gares ferroviaires',
+            'Livraison en centre-ville, hôtels et gares ferroviaires selon zone',
             'Finalisation rapide du contrat sur place',
-            'Créneaux horaires flexibles 7j/7'
+            'Créneaux horaires flexibles convenus à l’avance'
           ]
         },
         {
@@ -847,11 +898,11 @@ export const TRANSLATIONS = {
           icon: 'pickup',
           title: 'Récupération du véhicule',
           desc: 'En fin de location, notre équipe récupère le véhicule à l’adresse convenue.',
-          details: 'À la fin de votre location, évitez tout déplacement supplémentaire : un agent récupère le véhicule à votre hôtel, adresse ou aéroport.',
+          details: 'À la fin de votre location, un agent récupère le véhicule directement à votre hôtel, adresse ou aéroport selon l’accord préalable.',
           highlights: [
             'État des lieux rapide et transparent lors de la restitution',
-            'Option de retour dans une autre ville sur demande préalable',
-            'Clôture simple et immédiate du dossier'
+            'Option de retour dans un autre lieu sur demande préalable',
+            'Clôture simple du dossier'
           ]
         }
       ]
@@ -934,7 +985,7 @@ export const TRANSLATIONS = {
         },
         {
           icon: 'shield',
-          title: "Options d'assurance",
+          title: 'Options d’assurance',
           desc: 'Couverture claire et formules adaptées pour conduire l’esprit tranquille.'
         },
         {
@@ -990,7 +1041,7 @@ export const TRANSLATIONS = {
         {
           id: 'airport',
           q: 'Peut-on récupérer la voiture à l’aéroport ?',
-          a: 'Oui, nous organisons la livraison et la récupération aux principaux aéroports du Maroc selon l’horaire indiqué dans votre demande.'
+          a: 'Oui, nous organisons la livraison et la récupération aux aéroports de Marrakech, Casablanca, Agadir, Rabat et Tanger selon l’horaire indiqué dans votre demande.'
         },
         {
           id: 'insurance',
@@ -1023,8 +1074,8 @@ export const TRANSLATIONS = {
       or: 'ou'
     },
     location: {
-      title: 'Localisation de l’agence',
-      subtitle: 'Retrouvez nos coordonnées, horaires et itinéraire d’accès',
+      title: 'Localisation et horaires',
+      subtitle: 'Retrouvez nos coordonnées, horaires et itinéraire d’accès à l’agence',
       demoBadge: '',
       addressLabel: 'Adresse',
       cityLabel: 'Ville',

@@ -28,7 +28,7 @@ export const AGENCY_CONFIG = {
     },
     footerDescription: {
       en: 'Your trusted car rental partner in Morocco with modern vehicles, clear terms and transparent pricing.',
-      fr: 'Votre partenaire de confiance pour la location de voitures au Maroc avec une flotte moderne et des tarifs clairs.',
+      fr: 'Votre partenaire de confiance pour la location de voitures au Maroc avec une flotte moderne et des tarifs transparents.',
       ar: 'شريكك الموثوق لكراء السيارات في المغرب بأسعار شفافة وأسطول حديث ومتجدد.'
     }
   },
@@ -234,7 +234,7 @@ export const AGENCY_CONFIG = {
         label: {
           en: 'Security Deposit',
           fr: 'Caution',
-          ar: 'الضمانة (Caution)'
+          ar: 'الضمانة'
         },
         value: {
           en: 'Deposit amount and accepted method confirmed per vehicle category',
@@ -252,7 +252,7 @@ export const AGENCY_CONFIG = {
         value: {
           en: 'Basic insurance details, excess and optional coverage specified in the rental contract',
           fr: 'Détails de l’assurance incluse, franchise et options complémentaires à préciser au contrat',
-          ar: 'تفاصيل التأمين الأساسي ونسبة التحمل (Franchise) تُوضح في العقد الفعلي'
+          ar: 'تفاصيل التأمين الأساسي ومبلغ التحمل تُوضّح في عقد الكراء الفعلي'
         }
       },
       {
@@ -304,7 +304,7 @@ export const AGENCY_CONFIG = {
         value: {
           en: 'Subject to prior agency approval via WhatsApp or phone based on availability',
           fr: 'Soumise à l’accord préalable de l’agence (WhatsApp / téléphone) selon disponibilité',
-          ar: 'يتطلب موافقة مسبقة من الوكالة عبر واتساب أو الهاتف قبل انتهاء العقد للتحقق من التوفر'
+          ar: 'يخضع لموافقة مسبقة من الوكالة عبر واتساب أو الهاتف قبل انتهاء العقد حسب التوفر'
         }
       }
     ]
@@ -318,9 +318,21 @@ export const AGENCY_CONFIG = {
       ar: 'الاسم القانوني للشركة (يُستكمل قبل النشر)'
     },
     registration: {
-      rc: 'To be completed (RC)',
-      ice: 'To be completed (ICE)',
-      ifCode: 'To be completed (IF)'
+      rc: {
+        en: 'To be completed (RC)',
+        fr: 'À compléter (RC)',
+        ar: 'يُستكمل قبل النشر (السجل التجاري)'
+      },
+      ice: {
+        en: 'To be completed (ICE)',
+        fr: 'À compléter (ICE)',
+        ar: 'يُستكمل قبل النشر (ICE)'
+      },
+      ifCode: {
+        en: 'To be completed (IF)',
+        fr: 'À compléter (IF)',
+        ar: 'يُستكمل قبل النشر (IF)'
+      }
     },
     terms: {
       en: [

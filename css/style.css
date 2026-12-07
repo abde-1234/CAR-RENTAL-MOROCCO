@@ -335,7 +335,8 @@ ul {
 }
 
 .lang-switch {
-  direction: ltr;
+  direction: ltr !important;
+  unicode-bidi: isolate;
   display: inline-flex;
   align-items: center;
   gap: 2px;

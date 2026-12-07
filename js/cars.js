@@ -60,7 +60,7 @@ export const FLEET_CARS = [
     },
     features: {
       en: ['Large luggage trunk', 'Great for long trips', 'Cruise control', 'Rearview camera'],
-      fr: ['Grand coffre', 'Idéale longs trajets', 'Régulateur de vitesse', 'Caméra de recul'],
+      fr: ['Grand coffre', 'Idéal longs trajets', 'Régulateur de vitesse', 'Caméra de recul'],
       ar: ['صندوق أمتعة واسع', 'مناسبة للطرقات الجبلية', 'مثبت سرعة', 'كاميرا خلفية']
     }
   },
@@ -85,12 +85,12 @@ export const FLEET_CARS = [
     description: {
       en: 'Modern family SUV with smooth automatic transmission, generous cabin space and smart driving aids.',
       fr: 'SUV familial moderne avec boîte automatique, habitacle généreux et aides à la conduite avancées.',
-      ar: 'SUV عائلي عصري بناقل حركة أوتوماتيكي ومقصورة رحبة وتجهيزات قيادة متطورة.'
+      ar: 'سيارة SUV عائلية عصرية بناقل حركة أوتوماتيكي ومقصورة رحبة وتجهيزات قيادة متطورة.'
     },
     features: {
       en: ['Spacious family SUV', 'Automatic gearbox', 'Dual-zone climate', 'Apple/Android touchscreen'],
       fr: ['SUV familial spacieux', 'Boîte automatique', 'Clim bi-zone', 'Écran tactile Apple/Android'],
-      ar: ['SUV عائلي مريح', 'علبة سرعة أوتوماتيكية', 'تكييف مزدوج المناطق', 'شاشة لمس ذكية']
+      ar: ['سيارة SUV عائلية مريحة', 'علبة سرعة أوتوماتيكية', 'تكييف مزدوج المناطق', 'شاشة لمس ذكية']
     }
   },
   {
@@ -113,7 +113,7 @@ export const FLEET_CARS = [
     visible: true,
     description: {
       en: 'Reliable budget sedan with generous boot capacity, ideal for daily errands and intercity travel.',
-      fr: 'Berline économique fiable avec grand coffre, idéale pour les déplacements professionnels ou familiaux.',
+      fr: 'Berline économique fiable avec un grand coffre, idéale pour les déplacements professionnels ou familiaux.',
       ar: 'سيدان اقتصادية بصندوق أمتعة واسع وتكلفة كراء تنافسية للرحلات اليومية.'
     },
     features: {
@@ -177,7 +177,7 @@ export const FLEET_CARS = [
     features: {
       en: ['Modern styling', 'Automatic gearbox', 'Digital cockpit', 'LED headlights'],
       fr: ['Design moderne', 'Boîte automatique', 'Combiné numérique', 'Phares LED'],
-      ar: ['تصميم عصري', 'علبة سرعة أوتوماتيكية', 'شاشة رقمية', 'أضواء LED']
+      ar: ['تصميم عصري', 'علبة سرعة أوتوماتيكية', 'شاشة رقمية', 'مصابيح LED']
     }
   },
   {
@@ -206,7 +206,7 @@ export const FLEET_CARS = [
     features: {
       en: ['Smooth highway stability', 'DSG automatic gearbox', 'Large touchscreen', 'Front & rear sensors'],
       fr: ['Confort et tenue de route', 'Boîte auto DSG', 'Grand écran tactile', 'Radars avant/arrière'],
-      ar: ['راحة وثبات عالي', 'ناقل حركة أوتوماتيكي DSG', 'شاشة لمس كبيرة', 'حساسات ركن أمامية وخلفية']
+      ar: ['راحة وثبات عالٍ', 'ناقل حركة أوتوماتيكي DSG', 'شاشة لمس كبيرة', 'حساسات ركن أمامية وخلفية']
     }
   },
   {

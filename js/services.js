@@ -17,7 +17,7 @@ export const AGENCY_SERVICES = [
     description: {
       en: 'A modern fleet of economy hatchbacks, family SUVs and premium automatic sedans.',
       fr: 'Une flotte récente de citadines économiques, familiales, SUV et berlines.',
-      ar: 'أسطول متجدد من السيارات الاقتصادية، العائلية والفاخرة لتناسب كل تنقلاتك.'
+      ar: 'أسطول متجدد من السيارات الاقتصادية والعائلية والفاخرة لتناسب جميع تنقلاتك.'
     },
     details: {
       en: 'Choose from a carefully maintained lineup of modern vehicles inspected before every handover, suited for city errands or cross-Morocco road trips.',
@@ -36,7 +36,7 @@ export const AGENCY_SERVICES = [
         'Options d’assurance claires précisées avant la remise des clés'
       ],
       ar: [
-        'سيارات اقتصادية، SUV عائلية وسيارات أوتوماتيك فاخرة',
+        'سيارات اقتصادية وسيارات SUV عائلية وسيارات فاخرة أوتوماتيكية',
         'صيانة دورية ونظافة تامة قبل كل تسليم',
         'خيارات تأمين واضحة وتفاصيل شفافة في العقد'
       ]
@@ -60,12 +60,12 @@ export const AGENCY_SERVICES = [
     description: {
       en: 'Flexible daily, weekly or monthly plans tailored for travelers and businesses.',
       fr: 'Formules souples à la journée, à la semaine ou au mois selon vos besoins.',
-      ar: 'باقات مرنة ليوم واحد، أسبوع أو عقود شهرية بأسعار تفضيلية للشركات والأفراد.'
+      ar: 'باقات مرنة ليوم واحد أو أسبوع أو عقود شهرية بأسعار تفضيلية للأفراد والشركات.'
     },
     details: {
       en: 'Whether you need a vehicle for a single day, a holiday week or a corporate monthly plan, we prepare a quote tailored to your exact duration.',
       fr: 'Que ce soit pour une journée, un séjour touristique ou un besoin mensuel professionnel, nous préparons une proposition adaptée à votre durée réelle.',
-      ar: 'سواء كنت بحاجة لسيارة ليوم واحد، لعطلة أسبوعية أو لعقد شهري مهني، نعد لك عرضاً مخصصاً يناسب ميزانيتك ومدتك.'
+      ar: 'سواء كنت بحاجة إلى سيارة ليوم واحد أو لعطلة أسبوعية أو لعقد شهري مهني، نعد لك عرضاً مخصصاً يناسب مدتك وميزانيتك.'
     },
     highlights: {
       en: [
@@ -79,7 +79,7 @@ export const AGENCY_SERVICES = [
         'Prolongation simple par message WhatsApp selon disponibilité'
       ],
       ar: [
-        'إمكانية الكراء اليومي، الأسبوعي أو الشهري',
+        'إمكانية الكراء اليومي أو الأسبوعي أو الشهري',
         'عروض خاصة للمدد الطويلة والشركات عند الطلب',
         'إمكانية تمديد العقد بمرونة عبر واتساب'
       ]
@@ -103,12 +103,12 @@ export const AGENCY_SERVICES = [
     description: {
       en: 'Experienced, punctual drivers on demand for business travel or guided tours.',
       fr: 'Chauffeurs expérimentés et ponctuels pour vos trajets professionnels ou touristiques.',
-      ar: 'سائقون محترفون وموثوقون لتنقلاتك الرسمية، السياحية أو رحلات العمل.'
+      ar: 'سائقون محترفون وموثوقون لتنقلاتك الرسمية والسياحية ورحلات العمل.'
     },
     details: {
       en: 'Travel comfortably with a dedicated professional chauffeur for corporate meetings, intercity transfers or private sightseeing across Morocco.',
       fr: 'Déplacez-vous en toute sérénité avec un chauffeur professionnel pour vos rendez-vous d’affaires, transferts inter-villes ou excursions.',
-      ar: 'استفد من خدمة سائق محترف لتنقلاتك الخاصة، اجتماعات العمل أو الجولات السياحية بكل راحة وأمان.'
+      ar: 'استفد من خدمة سائق محترف لتنقلاتك الخاصة واجتماعات العمل أو الجولات السياحية بكل راحة وأمان.'
     },
     highlights: {
       en: [
@@ -124,7 +124,7 @@ export const AGENCY_SERVICES = [
       ar: [
         'معرفة تامة بطرقات ومحاور المدن المغربية',
         'التزام دقيق بالمواعيد وسرية تامة في التنقلات المهنية',
-        'برامج مخصصة لنصف يوم، يوم كامل أو رحلات سياحية'
+        'برامج مخصصة لنصف يوم أو يوم كامل أو رحلات سياحية'
       ]
     },
     whatsappMessage: {
@@ -151,7 +151,7 @@ export const AGENCY_SERVICES = [
     details: {
       en: 'Our agent greets you directly at your requested airport (Marrakech, Casablanca, Agadir, Rabat or Tangier) so you can drive off right away.',
       fr: 'Notre équipe organise votre accueil à l’aéroport convenu (Marrakech, Casablanca, Agadir, Rabat ou Tanger) afin de prendre la route rapidement.',
-      ar: 'نستقبلك مباشرة في المطار المحدد في طلبك (مراكش، الدار البيضاء، أكادير، الرباط أو طنجة) لكي تنطلق بسيارتك فور وصولك.'
+      ar: 'نستقبلك مباشرة في المطار المحدد في طلبك (مراكش والدار البيضاء وأكادير والرباط وطنجة) لكي تنطلق بسيارتك فور وصولك.'
     },
     highlights: {
       en: [
@@ -189,12 +189,12 @@ export const AGENCY_SERVICES = [
     description: {
       en: 'We bring the prepared vehicle directly to your hotel, home or workplace.',
       fr: 'Livraison de votre voiture directement à votre hôtel, domicile ou bureau.',
-      ar: 'نوصل السيارة إلى فندقك، منزلك أو مقر عملك في الوقت الذي يناسبك.'
+      ar: 'نوصل السيارة إلى فندقك أو منزلك أو مقر عملك في الوقت الذي يناسبك.'
     },
     details: {
       en: 'Save valuable time: our team delivers the inspected vehicle straight to your hotel, riad, residence or office at your preferred time.',
       fr: 'Gagnez du temps : nous livrons le véhicule préparé directement à votre hôtel, riad, domicile ou lieu de travail à l’heure convenue.',
-      ar: 'وفر وقتك ودع فريقنا يوصل السيارة المجهزة إلى باب منزلك، الفندق أو مقر عملك في الموعد المتفق عليه.'
+      ar: 'وفر وقتك ودع فريقنا يوصل السيارة المجهزة إلى باب منزلك أو الفندق أو مقر عملك في الموعد المتفق عليه.'
     },
     highlights: {
       en: [

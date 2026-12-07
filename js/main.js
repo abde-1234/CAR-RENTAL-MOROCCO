@@ -17,20 +17,39 @@ import {
 } from './booking.js';
 
 const LANG_STORAGE_KEY = 'ta3n_lang';
+const SUPPORTED_LANGS = ['en', 'fr', 'ar'];
+const LANG_DISPLAY_LABELS = {
+  en: 'EN',
+  fr: 'FR',
+  ar: 'AR'
+};
+
+function isValidLanguage(code) {
+  return SUPPORTED_LANGS.includes(code);
+}
+
+function getDefaultLanguage() {
+  return isValidLanguage(AGENCY_CONFIG.defaultLanguage) ? AGENCY_CONFIG.defaultLanguage : 'en';
+}
 
 function getStoredLanguage() {
+  const fallback = getDefaultLanguage();
   try {
     const saved = window.localStorage.getItem(LANG_STORAGE_KEY);
-    if (saved === 'en' || saved === 'fr' || saved === 'ar') {
+    if (isValidLanguage(saved)) {
       return saved;
+    }
+    if (saved !== null) {
+      window.localStorage.setItem(LANG_STORAGE_KEY, fallback);
     }
   } catch (_) {
     // Ignore storage access restrictions
   }
-  return AGENCY_CONFIG.defaultLanguage || 'en';
+  return fallback;
 }
 
 function saveLanguage(lang) {
+  if (!isValidLanguage(lang)) return;
   try {
     window.localStorage.setItem(LANG_STORAGE_KEY, lang);
   } catch (_) {
@@ -511,14 +530,41 @@ function applyStaticTranslations() {
     }
   });
 
+  document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+    const key = el.getAttribute('data-i18n-aria');
+    const val = getNestedTranslation(t, key);
+    if (typeof val === 'string') {
+      el.setAttribute('aria-label', val);
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-title]').forEach((el) => {
+    const key = el.getAttribute('data-i18n-title');
+    const val = getNestedTranslation(t, key);
+    if (typeof val === 'string') {
+      el.setAttribute('title', val);
+    }
+  });
+
   syncBookingExtrasToggleUI();
   syncBookingPillDisplays();
 
-  document.querySelectorAll('[data-lang-option]').forEach((btn) => {
-    const isSelected = btn.getAttribute('data-lang-option') === lang;
+  document.querySelectorAll('#lang-switch [data-lang]').forEach((btn) => {
+    const btnLang = btn.getAttribute('data-lang');
+    const fixedLabel = LANG_DISPLAY_LABELS[btnLang];
+    if (fixedLabel && btn.textContent !== fixedLabel) {
+      btn.textContent = fixedLabel;
+    }
+    const isSelected = btnLang === lang;
     btn.classList.toggle('is-selected', isSelected);
     btn.setAttribute('aria-pressed', String(isSelected));
   });
+
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  if (mobileMenuBtn) {
+    const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+    mobileMenuBtn.setAttribute('aria-label', isExpanded ? t.a11y.closeMenu : t.a11y.openMenu);
+  }
 
   const headerWaBtn = document.getElementById('header-whatsapp-cta');
   if (headerWaBtn) {
@@ -852,7 +898,7 @@ function renderTestimonials() {
     .map(
       (rev) => `
       <article class="testimonial-card">
-        <div class="testimonial-stars" aria-label="5/5">${fiveStars}</div>
+        <div class="testimonial-stars" aria-label="${t.a11y.fiveStars}">${fiveStars}</div>
         <p class="testimonial-quote">${rev.quote}</p>
         <div class="testimonial-author">
           <img src="${rev.avatar || '/assets/images/avatar-1.svg'}" alt="${rev.name}" class="testimonial-avatar" width="46" height="46" loading="lazy" decoding="async" />
@@ -873,7 +919,7 @@ function renderTestimonials() {
         type="button"
         class="dot-btn ${idx === start ? 'is-active' : ''}"
         data-review-dot="${idx}"
-        aria-label="${idx + 1}"
+        aria-label="${t.a11y.slideLabel.replace('{index}', String(idx + 1))}"
       ></button>
     `
     )
@@ -1425,7 +1471,8 @@ function openLegalModal(type) {
     const body = legalCfg.terms?.[lang] || t.legal.termsBody;
     const company = legalCfg.companyName?.[lang] || AGENCY_CONFIG.brandName;
     const reg = legalCfg.registration || {};
-    const regLine = `${company} — RC: ${reg.rc || '-'} · ICE: ${reg.ice || '-'} · IF: ${reg.ifCode || '-'}`;
+    const resolveRegVal = (entry) => (typeof entry === 'string' ? entry : entry?.[lang] || entry?.en || '-');
+    const regLine = `${company} — RC: ${resolveRegVal(reg.rc)} · ICE: ${resolveRegVal(reg.ice)} · IF: ${resolveRegVal(reg.ifCode)}`;
     contentEl.innerHTML = [...body, regLine].map((p) => `<p>${p}</p>`).join('');
   } else {
     titleEl.textContent = t.legal.privacyTitle;
@@ -1685,10 +1732,10 @@ function bindEvents() {
     }
   });
 
-  document.querySelectorAll('#lang-switch [data-lang-option]').forEach((btn) => {
+  document.querySelectorAll('#lang-switch [data-lang]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const targetLang = btn.getAttribute('data-lang-option');
-      if (!targetLang || targetLang === state.lang) return;
+      const targetLang = btn.getAttribute('data-lang');
+      if (!isValidLanguage(targetLang) || targetLang === state.lang) return;
       state.lang = targetLang;
       saveLanguage(state.lang);
       renderAll();
@@ -1706,15 +1753,20 @@ function bindEvents() {
   const mobileBtn = document.getElementById('mobile-menu-btn');
   const mobileDrawer = document.getElementById('mobile-drawer');
   mobileBtn.addEventListener('click', () => {
+    const t = TRANSLATIONS[state.lang];
     const expanded = mobileBtn.getAttribute('aria-expanded') === 'true';
-    mobileBtn.setAttribute('aria-expanded', String(!expanded));
+    const nextExpanded = !expanded;
+    mobileBtn.setAttribute('aria-expanded', String(nextExpanded));
+    mobileBtn.setAttribute('aria-label', nextExpanded ? t.a11y.closeMenu : t.a11y.openMenu);
     mobileDrawer.hidden = expanded;
   });
 
   mobileDrawer.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
+      const t = TRANSLATIONS[state.lang];
       mobileDrawer.hidden = true;
       mobileBtn.setAttribute('aria-expanded', 'false');
+      mobileBtn.setAttribute('aria-label', t.a11y.openMenu);
     });
   });
 

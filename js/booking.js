@@ -58,7 +58,7 @@ export function isTextConfigured(value) {
   if (typeof value !== 'string') return false;
   const trimmed = value.trim();
   if (!trimmed) return false;
-  return !/js\/config\.js|نموذج عرض|à compléter|à définir|to be completed|تُحدد من الإعدادات/i.test(trimmed);
+  return !/js\/config\.js|نموذج عرض|à compléter|à définir|to be completed|يُستكمل|تُحدد من الإعدادات/i.test(trimmed);
 }
 
 /**
@@ -174,24 +174,24 @@ export function buildBookingWhatsAppUrl({
     lines.push('السلام عليكم، أرغب في حجز سيارة.');
     lines.push('');
     if (car) {
-      lines.push(`السيارة : ${car.name}`);
+      lines.push(`السيارة: ${car.name}`);
     }
-    lines.push(`تاريخ الاستلام : ${pickupDate}`);
-    lines.push(`ساعة الاستلام : ${pickupTime}`);
-    lines.push(`تاريخ الإرجاع : ${returnDate}`);
-    lines.push(`ساعة الإرجاع : ${returnTime}`);
-    lines.push(`مكان الاستلام : ${pickupLabel}`);
-    lines.push(`مكان الإرجاع : ${returnLabel}`);
-    lines.push(`المدة : ${validDays} ${dayUnit}`);
+    lines.push(`تاريخ الاستلام: ${pickupDate}`);
+    lines.push(`ساعة الاستلام: ${pickupTime}`);
+    lines.push(`تاريخ الإرجاع: ${returnDate}`);
+    lines.push(`ساعة الإرجاع: ${returnTime}`);
+    lines.push(`مكان الاستلام: ${pickupLabel}`);
+    lines.push(`مكان الإرجاع: ${returnLabel}`);
+    lines.push(`المدة: ${validDays} ${dayUnit}`);
     if (breakdown) {
       if (breakdown.deliveryFee > 0) {
-        lines.push(`رسوم التوصيل : ${breakdown.deliveryFee} ${currency}`);
+        lines.push(`رسوم التوصيل: ${breakdown.deliveryFee} ${currency}`);
       }
       if (breakdown.selectedExtras.length > 0) {
         const extraNames = breakdown.selectedExtras.map((e) => e.label.ar || e.label.en).join('، ');
-        lines.push(`إضافات مختارة : ${extraNames} (${breakdown.extrasTotal} ${currency})`);
+        lines.push(`إضافات مختارة: ${extraNames} (${breakdown.extrasTotal} ${currency})`);
       }
-      lines.push(`السعر التقديري : ${breakdown.totalPrice} ${currency}`);
+      lines.push(`السعر التقديري: ${breakdown.totalPrice} ${currency}`);
     }
     lines.push('');
     lines.push('شكراً لتأكيد التوفر.');
@@ -284,7 +284,7 @@ export function buildServiceWhatsAppUrl(serviceOrTitle, lang, options = {}) {
   if (city) {
     lines.push(
       resolvedLang === 'ar'
-        ? `- المدينة / المطار : ${getLocationLabel(city, resolvedLang)}`
+        ? `- المدينة / المطار: ${getLocationLabel(city, resolvedLang)}`
         : resolvedLang === 'fr'
           ? `- Ville / Aéroport : ${getLocationLabel(city, resolvedLang)}`
           : `- City / Airport: ${getLocationLabel(city, resolvedLang)}`
@@ -293,7 +293,7 @@ export function buildServiceWhatsAppUrl(serviceOrTitle, lang, options = {}) {
   if (notes && notes.trim()) {
     lines.push(
       resolvedLang === 'ar'
-        ? `- تفاصيل إضافية : ${notes.trim()}`
+        ? `- تفاصيل إضافية: ${notes.trim()}`
         : resolvedLang === 'fr'
           ? `- Précisions : ${notes.trim()}`
           : `- Notes: ${notes.trim()}`
