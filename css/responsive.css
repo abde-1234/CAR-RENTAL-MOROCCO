@@ -84,95 +84,102 @@
 
 @media (max-width: 767px) {
   .fleet-stage {
+    padding-inline: 20px;
+    flex-wrap: nowrap;
+  }
+
+  .fleet-stage.is-expanded {
     padding-inline: 0;
   }
+
   /* 01 — Design System Mobile Fluide (base 390px) */
   .container {
-    padding-inline: clamp(14px, 4.1vw, 18px);
+    padding-inline: clamp(12px, 3.6vw, 16px);
   }
 
   .section-block {
-    padding-block: clamp(22px, 5vw, 32px);
+    padding-block: clamp(18px, 4.4vw, 28px);
   }
 
   .section-header {
-    margin-bottom: clamp(14px, 3.6vw, 20px);
+    margin-bottom: clamp(11px, 3vw, 18px);
   }
 
   .section-title-row {
-    gap: 10px;
-    margin-bottom: 4px;
+    gap: 8px;
+    margin-bottom: 3px;
   }
 
   .title-line {
-    width: clamp(22px, 7vw, 36px);
+    width: clamp(20px, 6.5vw, 34px);
   }
 
   .section-title {
-    font-size: clamp(1.44rem, 6.2vw, 1.68rem);
+    font-size: clamp(1.24rem, 5.4vw, 1.56rem);
   }
 
   .section-subtitle {
-    font-size: clamp(0.875rem, 3.6vw, 0.96rem);
-    line-height: 1.45;
+    font-size: clamp(0.78rem, 3.2vw, 0.9rem);
+    line-height: 1.4;
   }
 
   .fleet-indicative-note {
-    font-size: 0.74rem;
-    margin-top: 3px;
+    font-size: 0.68rem;
+    margin-top: 2px;
+    text-align: center;
   }
 
   /* 02 — Header Mobile Compact fidèle à la maquette */
   .header-inner {
-    min-height: 50px;
-    gap: 8px;
+    min-height: 48px;
+    gap: 6px;
     direction: inherit;
   }
 
   .brand-logo img {
-    height: 25px;
+    height: 24px;
   }
 
   .header-actions {
-    gap: 6px;
+    gap: 5px;
   }
 
   .lang-switch {
-    min-height: 34px;
-    padding: 4px 8px;
-    font-size: 0.72rem;
+    min-height: 32px;
+    padding: 3px 7px;
+    font-size: 0.7rem;
   }
 
   .btn-whatsapp-header {
-    padding: 5px 11px;
-    min-height: 34px;
-    font-size: 0.75rem;
+    padding: 4px 10px;
+    min-height: 32px;
+    font-size: 0.72rem;
     gap: 4px;
   }
 
   .btn-whatsapp-header .icon-wa {
-    width: 14px;
-    height: 14px;
+    width: 13px;
+    height: 13px;
   }
 
   .hamburger-btn {
-    width: 34px;
-    height: 34px;
+    width: 32px;
+    height: 32px;
   }
 
   .hamburger-btn svg {
-    width: 18px;
-    height: 18px;
+    width: 17px;
+    height: 17px;
   }
 
-  /* 03 — Hero Mobile Unifié : dégradé ciel continu + SUV intégral visible au-dessus de l'onglet */
+  /* 03 — Hero Mobile Côte à Côte fidèle à la maquette : texte à gauche + SUV + Koutoubia à droite */
   .hero-section {
-    flex-direction: column;
+    flex-direction: row;
     justify-content: flex-start;
-    align-items: stretch;
-    min-height: clamp(415px, 114vw, 495px);
-    padding-top: clamp(14px, 3.6vw, 20px);
-    padding-bottom: clamp(192px, 53vw, 250px);
+    align-items: center;
+    min-height: clamp(232px, 64vw, 310px);
+    padding-top: clamp(14px, 3.8vw, 22px);
+    padding-bottom: clamp(42px, 11vw, 56px);
     background: #0b4fa8;
   }
 
@@ -182,111 +189,101 @@
   }
 
   .hero-bg-img {
-    object-position: center bottom;
+    object-position: 92% 62%;
   }
 
   .hero-overlay {
     background: linear-gradient(
-      180deg,
-      rgba(6, 32, 73, 0.88) 0%,
-      rgba(9, 40, 85, 0.72) 25%,
-      rgba(0, 89, 189, 0.24) 43%,
-      rgba(0, 89, 189, 0) 60%
+      90deg,
+      rgba(8, 36, 78, 0.95) 0%,
+      rgba(8, 36, 78, 0.88) 38%,
+      rgba(0, 89, 189, 0.34) 55%,
+      rgba(0, 89, 189, 0) 70%
     );
   }
 
   .hero-container {
-    direction: inherit;
+    direction: ltr;
     justify-content: flex-start;
   }
 
   .hero-content {
-    max-width: 100%;
+    max-width: 50%;
   }
 
   .hero-title {
-    font-size: clamp(1.38rem, 5.8vw, 1.8rem);
-    margin-bottom: 5px;
+    font-size: clamp(1.04rem, 4.5vw, 1.38rem);
+    margin-bottom: 4px;
     max-width: 100%;
-    line-height: 1.15;
+    line-height: 1.14;
   }
 
   .hero-brush-underline {
-    width: clamp(148px, 46vw, 210px);
-    height: 10px;
-    margin-top: 3px;
+    width: clamp(104px, 31vw, 148px);
+    height: 7px;
+    margin-top: 2px;
   }
 
   .hero-subtitle {
-    font-size: clamp(0.82rem, 3.4vw, 0.92rem);
-    margin-bottom: 8px;
-    line-height: 1.4;
-    max-width: 36ch;
+    font-size: clamp(0.62rem, 2.6vw, 0.76rem);
+    margin-bottom: 6px;
+    line-height: 1.35;
+    max-width: 100%;
   }
 
   .hero-highlights {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 4px 10px;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 3px;
   }
 
   .hero-highlight-item {
-    font-size: clamp(0.75rem, 3.1vw, 0.85rem);
+    font-size: clamp(0.6rem, 2.5vw, 0.72rem);
     gap: 5px;
   }
 
   .check-circle {
-    width: 17px;
-    height: 17px;
+    width: 13px;
+    height: 13px;
   }
 
   .check-circle svg {
-    width: 10px;
-    height: 10px;
+    width: 8px;
+    height: 8px;
   }
 
-  /* 04 — Formulaire de Réservation Mobile fidèle à la maquette */
+  /* 04 — Formulaire de Réservation Mobile : 3 pilules sur 1 seule ligne en AR et FR */
   .booking-section {
     margin-top: -16px;
     padding-bottom: 4px;
   }
 
   .booking-card {
-    padding: 16px 10px 11px;
-    border-radius: 22px;
+    padding: 15px 9px 10px;
+    border-radius: 20px;
   }
 
   .booking-top-tab {
-    padding: 4px 16px 5px;
-    top: -22px;
+    padding: 4px 14px 4px;
+    top: -21px;
     gap: 6px;
-    border-radius: 15px 15px 0 0;
+    border-radius: 14px 14px 0 0;
   }
 
   .booking-top-tab h2 {
-    font-size: 0.9rem;
+    font-size: 0.84rem;
   }
 
   .tab-car-icon {
-    width: 23px;
-    height: 15px;
+    width: 21px;
+    height: 14px;
   }
 
-  /* En arabe RTL (>=360px), les 3 champs pilules tiennent en 1 seule ligne exactement comme la maquette */
-  html[dir="rtl"] .booking-grid-primary {
+  html[dir="rtl"] .booking-grid-primary,
+  html[dir="ltr"] .booking-grid-primary {
     grid-template-columns: 1.16fr 1fr 1fr;
     gap: 6px;
-    margin-bottom: 9px;
-  }
-
-  html[dir="ltr"] .booking-grid-primary {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 7px;
-    margin-bottom: 9px;
-  }
-
-  html[dir="ltr"] .booking-grid-primary .form-field:first-child {
-    grid-column: 1 / -1;
+    margin-bottom: 8px;
   }
 
   .booking-grid-extras {
@@ -297,96 +294,104 @@
   }
 
   .field-label {
-    font-size: 0.75rem;
+    font-size: 0.74rem;
   }
 
   .input-wrap {
-    min-height: 38px;
+    min-height: 36px;
     border-radius: 10px;
   }
 
   .input-wrap--pill {
-    min-height: 38px;
+    min-height: 35px;
     border-radius: var(--radius-pill);
-    padding-inline-start: 27px;
-    padding-inline-end: 8px;
+    padding-inline-start: 24px;
+    padding-inline-end: 6px;
   }
 
   .input-wrap--pill .field-icon {
-    width: 14px;
-    height: 14px;
-    inset-inline-start: 9px;
+    width: 13px;
+    height: 13px;
+    inset-inline-start: 7px;
   }
 
   .pill-value-display {
-    font-size: 0.72rem;
+    font-size: 0.67rem;
   }
 
   .select-chevron-icon {
-    width: 12px;
-    height: 12px;
+    width: 10px;
+    height: 10px;
     margin-inline-start: 2px;
   }
 
   .input-wrap select,
   .input-wrap input {
-    min-height: 36px;
-    font-size: 0.82rem;
-    padding-inline-start: 30px;
+    min-height: 34px;
+    font-size: 0.8rem;
+    padding-inline-start: 28px;
     padding-inline-end: 8px;
   }
 
   .btn-search-submit {
-    min-height: 41px;
-    font-size: 0.94rem;
+    min-height: 38px;
+    font-size: 0.9rem;
     border-radius: var(--radius-pill);
   }
 
   .btn-search-submit svg {
-    width: 17px;
-    height: 17px;
+    width: 16px;
+    height: 16px;
   }
 
   .booking-extras-outside {
-    margin-top: 5px;
+    margin-top: 4px;
   }
 
   .booking-extra-toggle {
-    min-height: 26px;
-    font-size: 0.72rem;
+    min-height: 24px;
+    font-size: 0.7rem;
     padding: 2px 8px;
   }
 
-  /* 05 — Services : cartes épurées (icône + titre + courte desc) fidèles à la maquette */
+  /* 05 — Services : 4 cartes alignées sur 1 rangée dès 360px, sans bouton WhatsApp intégré */
   .services-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .services-extra-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 9px;
+    gap: 8px;
+    margin-bottom: 10px;
   }
 
   .service-card {
-    padding: 13px 9px 12px;
-    border-radius: 15px;
+    padding: 9px 4px 8px;
+    border-radius: 12px;
   }
 
   .service-icon-box {
-    width: 46px;
-    height: 46px;
-    margin-bottom: 6px;
+    width: 34px;
+    height: 34px;
+    margin-bottom: 4px;
   }
 
   .service-icon-box svg {
-    width: 44px;
-    height: 44px;
+    width: 32px;
+    height: 32px;
   }
 
   .service-title {
-    font-size: clamp(0.86rem, 3.6vw, 0.96rem);
-    margin-bottom: 3px;
+    font-size: 0.63rem;
+    line-height: 1.22;
+    margin-bottom: 2px;
+    overflow-wrap: break-word;
   }
 
   .service-desc {
-    font-size: 0.74rem;
-    line-height: 1.38;
+    font-size: 0.54rem;
+    line-height: 1.28;
     margin-bottom: 0;
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -394,26 +399,14 @@
     overflow: hidden;
   }
 
-  .service-actions-row {
-    display: none;
-  }
-
   .services-extra-wrap {
     margin-top: 10px;
   }
 
-  .services-extra-grid {
-    margin-bottom: 10px;
-  }
-
-  /* 06 — Parcours de réservation : vraie route sinueuse horizontale + voiture + 4 repères comme la maquette */
+  /* 06 — Parcours de réservation : route sinueuse horizontale + pins goutte verts + voiture */
   .road-showcase {
     display: block;
     padding-top: 2px;
-  }
-
-  .steps-timeline-mobile {
-    display: none;
   }
 
   .steps-cards-desktop {
@@ -423,41 +416,41 @@
   }
 
   .step-node.step-offset-low {
-    margin-top: 14px;
+    margin-top: 13px;
   }
 
   .step-badge-num {
-    width: 24px;
-    height: 24px;
-    font-size: 0.74rem;
-    margin-bottom: 5px;
+    width: 22px;
+    height: 22px;
+    font-size: 0.7rem;
+    margin-bottom: 6px;
   }
 
   .step-icon-circle {
-    width: 40px;
-    height: 40px;
-    margin-bottom: 5px;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 4px;
   }
 
   .step-icon-circle svg {
-    width: 24px;
-    height: 24px;
+    width: 22px;
+    height: 22px;
   }
 
   .step-title {
-    font-size: 0.69rem;
+    font-size: 0.65rem;
     line-height: 1.2;
     margin-bottom: 2px;
   }
 
   .step-desc {
-    font-size: 0.59rem;
+    font-size: 0.55rem;
     line-height: 1.24;
     max-width: 100%;
   }
 
   .step-pin-stem {
-    height: 15px;
+    height: 14px;
     margin-top: 4px;
   }
 
@@ -468,15 +461,15 @@
   }
 
   .road-svg-wrap {
-    height: 86px;
+    height: 82px;
   }
 
   .road-animated-car {
-    width: 64px;
-    height: 26px;
+    width: 60px;
+    height: 25px;
   }
 
-  /* 07 — Catalogue Automobile Mobile : 3 cartes compactes côte à côte comme la maquette */
+  /* 07 — Catalogue Automobile Mobile : 3 cartes compactes côte à côte avec flèches latérales */
   .cars-filters {
     flex-wrap: nowrap;
     justify-content: flex-start;
@@ -494,55 +487,71 @@
   .filter-tab {
     min-height: 32px;
     padding: 4px 12px;
-    font-size: 0.76rem;
+    font-size: 0.75rem;
     flex-shrink: 0;
   }
 
-  .fleet-stage {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 12px;
+  .fleet-stage .cars-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
   }
 
-  .fleet-stage .cars-grid {
-    order: 1;
-    flex: 0 0 100%;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 7px;
+  .fleet-stage.is-expanded .cars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
 
   .fleet-stage .carousel-arrow {
-    position: static;
-    transform: none;
-    order: 2;
-    width: 32px;
-    height: 32px;
+    position: absolute;
+    top: 44%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+  }
+
+  .fleet-stage .carousel-prev {
+    inset-inline-start: 0;
+  }
+
+  .fleet-stage .carousel-next {
+    inset-inline-end: 0;
   }
 
   .fleet-stage .carousel-arrow svg {
-    width: 16px;
-    height: 16px;
+    width: 12px;
+    height: 12px;
   }
 
   .car-card {
-    padding: 8px 6px 8px;
-    border-radius: 13px;
-    cursor: pointer;
+    padding: 6px 3px 7px;
+    border-radius: 12px;
+  }
+
+  .fleet-stage.is-expanded .car-card {
+    padding: 11px 9px 11px;
   }
 
   .car-media {
     aspect-ratio: 16 / 10;
-    max-height: 58px;
+    max-height: 50px;
     margin-bottom: 4px;
   }
 
+  .fleet-stage.is-expanded .car-media {
+    max-height: 86px;
+  }
+
   .car-title {
-    font-size: 0.74rem;
+    font-size: 0.68rem;
     line-height: 1.2;
-    margin-bottom: 3px;
+    margin-bottom: 2px;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+  }
+
+  .fleet-stage.is-expanded .car-title {
+    font-size: 0.9rem;
   }
 
   .car-cat-line {
@@ -555,10 +564,15 @@
   }
 
   .car-specs-row {
-    font-size: 0.58rem;
-    gap: 3px;
-    padding-block: 4px;
+    font-size: 0.48rem;
+    gap: 2px;
+    padding-block: 3px;
     margin-bottom: 4px;
+    flex-wrap: wrap;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.25;
   }
 
   .car-spec-item {
@@ -566,61 +580,76 @@
   }
 
   .car-spec-item svg {
-    width: 10px;
-    height: 10px;
+    width: 8px;
+    height: 8px;
   }
 
   .car-price-block {
-    margin-bottom: 5px;
+    margin-bottom: 2px;
+  }
+
+  .fleet-stage.is-expanded .car-price-block {
+    margin-bottom: 8px;
   }
 
   .car-price-from {
-    font-size: 0.59rem;
+    font-size: 0.56rem;
   }
 
   .car-price-main {
-    font-size: 0.92rem;
+    font-size: 0.88rem;
   }
 
   .car-price-unit {
-    font-size: 0.62rem;
+    font-size: 0.58rem;
   }
 
   .car-estimate-note {
-    font-size: 0.6rem;
+    font-size: 0.58rem;
     margin-top: 2px;
   }
 
   .car-actions {
     grid-template-columns: 1fr;
-    gap: 4px;
-  }
-
-  .btn-car-book {
-    min-height: 26px;
-    font-size: 0.67rem;
-    padding: 3px 6px;
-  }
-
-  .btn-car-details {
-    display: none;
-  }
-
-  .cars-toggle-wrap {
-    margin-top: 12px;
     gap: 5px;
   }
 
-  .cars-toggle-wrap .btn-outline-blue {
-    min-height: 36px;
-    padding: 6px 16px;
-    font-size: 0.82rem;
+  .btn-car-book {
+    min-height: 30px;
+    font-size: 0.72rem;
+    padding: 4px 8px;
   }
 
-  .fleet-indicative-note {
-    font-size: 0.68rem;
-    margin-top: 2px;
-    text-align: center;
+  .btn-car-details {
+    min-height: 28px;
+    font-size: 0.7rem;
+    padding: 4px 8px;
+  }
+
+  .cars-toggle-wrap {
+    margin-top: 11px;
+    gap: 5px;
+  }
+
+  .cars-toggle-actions {
+    gap: 7px;
+  }
+
+  .cars-toggle-wrap .btn-outline-blue {
+    min-height: 34px;
+    padding: 6px 14px;
+    font-size: 0.78rem;
+  }
+
+  .btn-filters-toggle {
+    min-height: 34px;
+    padding: 6px 12px;
+    font-size: 0.76rem;
+  }
+
+  .fleet-conditions-link {
+    font-size: 0.74rem;
+    padding: 2px 8px;
   }
 
   /* 08 — Pourquoi Nous Choisir : 4 cartes épurées côte à côte comme la maquette */
@@ -630,8 +659,8 @@
   }
 
   .why-card {
-    padding: 10px 4px;
-    border-radius: 13px;
+    padding: 9px 4px;
+    border-radius: 12px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -640,75 +669,114 @@
   }
 
   .why-icon-wrap {
-    width: 36px;
-    height: 36px;
-    margin-bottom: 5px;
+    width: 34px;
+    height: 34px;
+    margin-bottom: 4px;
   }
 
   .why-icon-wrap svg {
-    width: 34px;
-    height: 34px;
+    width: 32px;
+    height: 32px;
   }
 
   .why-title {
-    font-size: 0.68rem;
-    line-height: 1.25;
-    margin-bottom: 0;
+    font-size: 0.64rem;
+    line-height: 1.24;
   }
 
-  .why-desc {
-    display: none;
-  }
-
-  /* 09 — Témoignages Mobile Compact & Flèches Contrastées */
+  /* 09 — Témoignages Mobile : 3 cartes blanches côte à côte dans la bannière bleue */
   .testimonials-banner {
-    padding: 20px 14px 16px;
+    padding: 16px 26px 14px;
     border-radius: 18px;
   }
 
   .testimonials-banner .section-header {
-    margin-bottom: 12px;
+    margin-bottom: 10px;
   }
 
   .testimonials-demo-note {
-    font-size: 0.72rem;
-    line-height: 1.4;
+    font-size: 0.65rem;
+    line-height: 1.35;
   }
 
   .testimonials-stage {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px 14px;
+    position: relative;
+    flex-wrap: nowrap;
   }
 
   .testimonials-grid {
-    order: 1;
-    flex: 0 0 100%;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
   }
 
   .testimonials-stage .carousel-arrow-light {
-    position: static;
-    transform: none;
-    order: 2;
-    width: 34px;
-    height: 34px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 22px;
+  }
+
+  .testimonials-stage .carousel-prev {
+    inset-inline-start: -22px;
+  }
+
+  .testimonials-stage .carousel-next {
+    inset-inline-end: -22px;
+  }
+
+  .testimonials-stage .carousel-arrow-light svg {
+    width: 13px;
+    height: 13px;
   }
 
   .testimonial-card {
-    padding: 14px;
-    gap: 9px;
-    border-radius: 14px;
+    padding: 9px 6px;
+    gap: 6px;
+    border-radius: 12px;
+  }
+
+  .testimonial-stars {
+    gap: 2px;
+  }
+
+  .testimonial-stars svg {
+    width: 10px;
+    height: 10px;
   }
 
   .testimonial-quote {
-    font-size: 0.84rem;
-    line-height: 1.48;
+    font-size: 0.57rem;
+    line-height: 1.32;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .testimonial-author {
+    gap: 5px;
+    padding-top: 5px;
+  }
+
+  .testimonial-avatar {
+    width: 22px;
+    height: 22px;
+  }
+
+  .testimonial-name {
+    font-size: 0.58rem;
+    line-height: 1.15;
+  }
+
+  .testimonial-meta {
+    font-size: 0.5rem;
+    line-height: 1.15;
   }
 
   .testimonials-dots {
-    margin-top: 10px;
-    gap: 5px;
+    margin-top: 9px;
+    gap: 4px;
   }
 
   .dot-btn {
@@ -717,38 +785,51 @@
   }
 
   .dot-btn.is-active {
-    width: 16px;
+    width: 14px;
   }
 
-  /* 10 — FAQ Mobile Compact */
+  /* 10 — FAQ Mobile Horizontale : voiture + ? à gauche, accordéons compacts à droite */
   .faq-layout {
-    gap: 16px;
+    grid-template-columns: 0.72fr 1.28fr;
+    gap: 10px;
+    align-items: center;
+    direction: ltr;
+  }
+
+  .faq-visual {
+    order: -1;
   }
 
   .faq-visual-stage {
-    max-width: 240px;
+    max-width: 150px;
   }
 
   .faq-accordion {
-    gap: 8px;
+    gap: 5px;
+  }
+
+  .faq-item {
+    border-radius: 10px;
   }
 
   .faq-trigger {
-    padding: 11px 13px;
-    font-size: 0.88rem;
-    min-height: 46px;
+    padding: 7px 9px;
+    font-size: 0.65rem;
+    line-height: 1.3;
+    min-height: 32px;
+    gap: 6px;
   }
 
   .faq-plus {
-    width: 22px;
-    height: 22px;
-    font-size: 0.95rem;
+    width: 17px;
+    height: 17px;
+    font-size: 0.78rem;
   }
 
   .faq-panel {
-    padding: 0 13px 12px;
-    font-size: 0.84rem;
-    line-height: 1.55;
+    padding: 0 9px 8px;
+    font-size: 0.68rem;
+    line-height: 1.45;
   }
 
   /* 11 — Localisation Mobile */
@@ -765,29 +846,29 @@
 
   /* 12 — Bannière Finale Mobile Ultra-Compacte */
   .final-cta-section {
-    padding-top: 8px;
-    padding-bottom: 26px;
+    padding-top: 6px;
+    padding-bottom: 24px;
   }
 
   .final-cta-banner {
-    padding: 22px 14px;
+    padding: 20px 12px;
     border-radius: 18px;
   }
 
   .final-cta-title {
-    font-size: clamp(1.32rem, 5.4vw, 1.56rem);
+    font-size: clamp(1.26rem, 5.2vw, 1.52rem);
     margin-bottom: 4px;
   }
 
   .final-cta-subtitle {
-    font-size: 0.84rem;
-    margin-bottom: 14px;
+    font-size: 0.8rem;
+    margin-bottom: 12px;
   }
 
   .final-cta-buttons {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+    gap: 9px;
     width: 100%;
   }
 
@@ -798,45 +879,45 @@
   .btn-cta-whatsapp,
   .btn-cta-phone {
     width: 100%;
-    min-height: 44px;
-    padding: 9px 10px;
+    min-height: 42px;
+    padding: 8px 9px;
     justify-content: center;
-    gap: 7px;
+    gap: 6px;
   }
 
   .icon-wa-lg,
   .icon-phone-lg {
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
   }
 
   .btn-cta-stack strong {
-    font-size: 0.82rem;
+    font-size: 0.78rem;
   }
 
   .btn-phone-num {
-    font-size: 0.78rem;
+    font-size: 0.74rem;
   }
 
   /* 13 — Footer Mobile Structuré avec Accordéons */
   .site-footer {
-    padding-top: 28px;
+    padding-top: 26px;
   }
 
   .footer-grid,
   .footer-grid.is-three-cols {
     grid-template-columns: 1fr;
-    gap: 12px;
-    padding-bottom: 18px;
+    gap: 10px;
+    padding-bottom: 16px;
   }
 
   .footer-logo {
-    height: 30px;
+    height: 28px;
     margin-bottom: 8px;
   }
 
   .footer-desc {
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     margin-bottom: 10px;
     line-height: 1.5;
   }
@@ -850,8 +931,8 @@
     pointer-events: auto;
     cursor: pointer;
     margin-bottom: 0;
-    font-size: 0.92rem;
-    min-height: 36px;
+    font-size: 0.9rem;
+    min-height: 34px;
   }
 
   .footer-acc-chevron {
@@ -872,24 +953,24 @@
   }
 
   .footer-bottom {
-    padding-block: 14px;
+    padding-block: 13px;
   }
 
   body.has-floating-wa .footer-bottom {
-    padding-bottom: 74px;
+    padding-bottom: 72px;
   }
 
   .footer-bottom-inner {
     justify-content: center;
     text-align: center;
     gap: 6px;
-    font-size: 0.78rem;
+    font-size: 0.76rem;
   }
 
   /* 14 — Boutons Flottants Mobile */
   .floating-whatsapp {
-    width: 50px;
-    height: 50px;
+    width: 48px;
+    height: 48px;
     padding: 0;
     border-radius: 50%;
     bottom: 14px;
@@ -897,8 +978,8 @@
   }
 
   .floating-whatsapp svg {
-    width: 25px;
-    height: 25px;
+    width: 24px;
+    height: 24px;
   }
 
   .floating-wa-label {
@@ -906,8 +987,8 @@
   }
 
   .back-to-top {
-    width: 40px;
-    height: 40px;
+    width: 38px;
+    height: 38px;
     bottom: 16px;
     inset-inline-start: 14px;
   }
@@ -927,7 +1008,7 @@
   }
 }
 
-/* Mobile <= 559px : modales & extras compacts (la grille 3 colonnes reste intacte sur >=360px) */
+/* Mobile <= 559px : modales & extras compacts (les grilles compactes 3/4 colonnes restent intactes sur >=360px) */
 @media (max-width: 559px) {
   .booking-grid-extras,
   .modal-calc-grid {
@@ -941,7 +1022,7 @@
   }
 }
 
-/* Très petits écrans (< 360px) : fallback ultra-lisible sans compression */
+/* Très petits écrans (< 360px) : fallback ultra-lisible sans compression tout en gardant la route horizontale */
 @media (max-width: 359px) {
   .brand-logo img {
     height: 22px;
@@ -949,7 +1030,11 @@
 
   .btn-whatsapp-header {
     padding: 4px 8px;
-    font-size: 0.7rem;
+    font-size: 0.68rem;
+  }
+
+  .hero-content {
+    max-width: 58%;
   }
 
   html[dir="rtl"] .booking-grid-primary,
@@ -957,117 +1042,71 @@
     grid-template-columns: 1fr;
   }
 
-  .road-showcase {
-    display: none;
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
   }
 
-  .steps-timeline-mobile {
-    display: block;
-    position: relative;
-    max-width: 320px;
-    min-height: 420px;
-    margin-inline: auto;
-    direction: ltr;
+  .service-title {
+    font-size: 0.74rem;
   }
 
-  .mobile-road-svg {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    display: block;
-    z-index: 1;
-    pointer-events: none;
+  .service-desc {
+    font-size: 0.66rem;
   }
 
-  .mobile-road-car {
-    position: absolute;
-    top: 0;
-    left: 0;
+  .steps-cards-desktop {
+    gap: 3px;
+    margin-bottom: -11px;
+  }
+
+  .step-node.step-offset-low {
+    margin-top: 10px;
+  }
+
+  .step-badge-num {
+    width: 19px;
+    height: 19px;
+    font-size: 0.62rem;
+    margin-bottom: 4px;
+  }
+
+  .step-icon-circle {
+    width: 32px;
+    height: 32px;
+  }
+
+  .step-icon-circle svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .step-title {
+    font-size: 0.58rem;
+  }
+
+  .step-desc {
+    font-size: 0.5rem;
+  }
+
+  .road-svg-wrap {
+    height: 68px;
+  }
+
+  .road-animated-car {
     width: 48px;
     height: 20px;
-    z-index: 4;
-    pointer-events: none;
-    will-change: transform;
-    transform-origin: center center;
   }
 
-  .mobile-road-car img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-  }
-
-  .steps-cards-mobile {
-    position: relative;
-    z-index: 3;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    min-height: 420px;
-    padding: 8px 0 10px;
-    gap: 10px;
-  }
-
-  .mobile-step-card {
-    position: relative;
-    width: 53%;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(234, 244, 255, 0.97) 100%);
-    border-radius: 12px;
-    padding: 9px 8px;
-    border: 1px solid rgba(0, 89, 189, 0.16);
-  }
-
-  html[dir="rtl"] .mobile-step-card {
-    direction: rtl;
-    text-align: right;
-  }
-
-  .mobile-step-card:nth-child(odd) {
-    align-self: flex-start;
-  }
-
-  .mobile-step-card:nth-child(even) {
-    align-self: flex-end;
-  }
-
-  .mobile-step-num {
-    position: absolute;
-    top: -9px;
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: var(--green-500);
-    color: #fff;
-    font-weight: 800;
-    font-size: 0.72rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .mobile-step-icon {
-    width: 26px;
-    height: 26px;
-    align-self: flex-end;
-  }
-
-  .mobile-step-body h3 {
-    margin: 0 0 2px;
-    font-size: 0.78rem;
-    color: var(--navy-800);
-  }
-
-  .mobile-step-body p {
-    margin: 0;
-    font-size: 0.68rem;
-    color: var(--text-secondary);
+  .fleet-stage {
+    padding-inline: 0;
+    flex-wrap: wrap;
+    gap: 8px 12px;
   }
 
   .fleet-stage:not(.is-expanded) .cars-grid {
+    order: 1;
+    flex: 0 0 100%;
     display: grid;
     grid-template-columns: none;
     grid-auto-flow: column;
@@ -1085,6 +1124,31 @@
 
   .fleet-stage:not(.is-expanded) .car-card {
     scroll-snap-align: start;
+    padding: 10px 8px;
+  }
+
+  .fleet-stage:not(.is-expanded) .car-media {
+    max-height: 82px;
+  }
+
+  .fleet-stage:not(.is-expanded) .car-title {
+    font-size: 0.88rem;
+  }
+
+  .fleet-stage:not(.is-expanded) .car-specs-row {
+    font-size: 0.68rem;
+  }
+
+  .fleet-stage:not(.is-expanded) .car-price-main {
+    font-size: 1.05rem;
+  }
+
+  .fleet-stage .carousel-arrow {
+    position: static;
+    transform: none;
+    order: 2;
+    width: 30px;
+    height: 30px;
   }
 
   .fleet-stage.is-expanded .cars-grid {
@@ -1096,13 +1160,60 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .testimonials-banner {
+    padding: 16px 12px 14px;
+  }
+
+  .testimonials-stage {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 12px;
+  }
+
+  .testimonials-grid {
+    order: 1;
+    flex: 0 0 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-stage .carousel-arrow-light {
+    position: static;
+    transform: none;
+    order: 2;
+    width: 30px;
+    height: 30px;
+  }
+
+  .testimonial-card {
+    padding: 12px;
+  }
+
+  .testimonial-quote {
+    font-size: 0.78rem;
+    -webkit-line-clamp: unset;
+  }
+
+  .faq-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-visual-stage {
+    max-width: 195px;
+  }
+
+  .faq-trigger {
+    font-size: 0.78rem;
+    padding: 9px 11px;
+    min-height: 40px;
+  }
+
   .booking-top-tab {
     padding: 4px 12px;
     gap: 5px;
   }
 
   .booking-top-tab h2 {
-    font-size: 0.84rem;
+    font-size: 0.8rem;
   }
 
   .search-summary-bar {

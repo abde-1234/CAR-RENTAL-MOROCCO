@@ -47,6 +47,7 @@ const state = {
   lang: getStoredLanguage(),
   activeFilter: 'all',
   showAllCars: false,
+  showFleetFilters: false,
   showExtraBooking: false,
   showExtraServices: false,
   showWhatsAppWarning: false,
@@ -320,8 +321,8 @@ function getCarsPerPage() {
 }
 
 function getReviewsPerPage() {
-  if (window.innerWidth <= 767) return 1;
-  if (window.innerWidth <= 960) return 2;
+  if (window.innerWidth < 360) return 1;
+  if (window.innerWidth <= 960 && window.innerWidth >= 768) return 2;
   return 3;
 }
 
@@ -636,14 +637,13 @@ function renderServices() {
 function renderSteps() {
   const t = TRANSLATIONS[state.lang];
   const desktopContainer = document.getElementById('steps-cards-desktop');
-  const mobileCardsContainer = document.getElementById('steps-cards-mobile');
 
   desktopContainer.innerHTML = t.steps.items
     .map((step, idx) => {
       const offsetClass = idx % 2 === 0 ? 'step-offset-low' : '';
       return `
         <div class="step-node ${offsetClass}">
-          <span class="step-badge-num">${step.num}</span>
+          <span class="step-badge-num"><span>${step.num}</span></span>
           <div class="step-icon-circle">${STEP_ICONS[step.icon] || STEP_ICONS.car}</div>
           <h3 class="step-title">${step.title}</h3>
           <p class="step-desc">${step.desc}</p>
@@ -652,23 +652,6 @@ function renderSteps() {
       `;
     })
     .join('');
-
-  if (mobileCardsContainer) {
-    mobileCardsContainer.innerHTML = t.steps.items
-      .map(
-        (step) => `
-        <div class="mobile-step-card">
-          <span class="mobile-step-num">${step.num}</span>
-          <div class="mobile-step-icon">${STEP_ICONS[step.icon] || STEP_ICONS.car}</div>
-          <div class="mobile-step-body">
-            <h3>${step.title}</h3>
-            <p>${step.desc}</p>
-          </div>
-        </div>
-      `
-      )
-      .join('');
-  }
 }
 
 function renderCars() {
@@ -680,6 +663,21 @@ function renderCars() {
   const emptyEl = document.getElementById('cars-empty-state');
   const toggleBtn = document.getElementById('toggle-all-cars-btn');
   const toggleLabel = document.getElementById('toggle-all-cars-label');
+
+  const filtersEl = document.getElementById('cars-filters');
+  const filtersToggleBtn = document.getElementById('cars-filters-toggle');
+  const shouldShowFilters = state.showAllCars || state.showFleetFilters || state.activeFilter !== 'all';
+  if (filtersEl) {
+    filtersEl.hidden = !shouldShowFilters;
+  }
+  if (filtersToggleBtn) {
+    filtersToggleBtn.setAttribute('aria-expanded', String(shouldShowFilters));
+    filtersToggleBtn.classList.toggle('is-active', shouldShowFilters);
+  }
+
+  document.querySelectorAll('.filter-tab').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.getAttribute('data-filter') === state.activeFilter);
+  });
 
   const filtered = getFilteredCars();
 
@@ -747,7 +745,7 @@ function renderCars() {
         : '';
 
       return `
-        <article class="car-card" data-car-id="${car.id}">
+        <article class="car-card" data-car-id="${car.id}" role="button" tabindex="0" aria-label="${car.name} — ${car.pricePerDay} ${t.cars.perDay}">
           <div class="car-media">
             <img src="${car.image}" alt="${car.name}" width="800" height="520" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
           </div>
@@ -778,10 +776,6 @@ function renderCars() {
       `;
     })
     .join('');
-
-  document.querySelectorAll('.filter-tab').forEach((btn) => {
-    btn.classList.toggle('is-active', btn.getAttribute('data-filter') === state.activeFilter);
-  });
 }
 
 function renderWhyUs() {
@@ -1485,9 +1479,6 @@ function setupAnimatedRoad() {
 
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const totalLen = path.getTotalLength();
-
-  const mobilePath = document.getElementById('mobile-road-motion-path');
-  const mobileTotalLen = mobilePath ? mobilePath.getTotalLength() : 0;
   let ticking = false;
 
   function positionCar(scrollProgress) {
@@ -1508,31 +1499,6 @@ function setupAnimatedRoad() {
       /* La découpe road_car_cutout regarde vers la gauche par défaut */
       if (carImg) {
         carImg.style.transform = isRtl ? 'scaleX(1)' : 'scaleX(-1)';
-      }
-    }
-
-    const mobileTimeline = document.getElementById('steps-timeline-mobile');
-    const mobileCar = document.getElementById('mobile-road-car');
-    const mobileCarImg = mobileCar ? mobileCar.querySelector('img') : null;
-    if (mobileTimeline && mobileCar && mobilePath && mobileTotalLen > 0) {
-      const mRect = mobileTimeline.getBoundingClientRect();
-      if (mRect.width > 0 && mRect.height > 0) {
-        const tMob = Math.max(0.05, Math.min(0.95, scrollProgress));
-        const mDist = tMob * mobileTotalLen;
-        const mPt = mobilePath.getPointAtLength(mDist);
-        const mAhead = mobilePath.getPointAtLength(Math.min(mobileTotalLen, mDist + 8));
-        const dx = mAhead.x - mPt.x;
-        const dy = mAhead.y - mPt.y;
-        const slopeDeg = (Math.atan2(dy, Math.abs(dx) + 24) * 180) / Math.PI;
-        const clampedTilt = Math.max(-20, Math.min(20, dx < 0 ? -slopeDeg : slopeDeg));
-
-        const mx = (mPt.x / 360) * mRect.width - mobileCar.offsetWidth / 2;
-        const my = (mPt.y / 460) * mRect.height - mobileCar.offsetHeight * 0.56;
-
-        mobileCar.style.transform = `translate3d(${mx.toFixed(1)}px, ${my.toFixed(1)}px, 0) rotate(${clampedTilt.toFixed(1)}deg)`;
-        if (mobileCarImg) {
-          mobileCarImg.style.transform = dx < 0 ? 'scaleX(1)' : 'scaleX(-1)';
-        }
       }
     }
   }
@@ -1867,6 +1833,14 @@ function bindEvents() {
     renderCars();
   });
 
+  const filtersToggleBtn = document.getElementById('cars-filters-toggle');
+  if (filtersToggleBtn) {
+    filtersToggleBtn.addEventListener('click', () => {
+      state.showFleetFilters = !state.showFleetFilters;
+      renderCars();
+    });
+  }
+
   handleServiceContainerEvents(document.getElementById('services-grid'));
   handleServiceContainerEvents(document.getElementById('services-extra-grid'));
 
@@ -1878,7 +1852,8 @@ function bindEvents() {
     }
   });
 
-  document.getElementById('cars-grid').addEventListener('click', (e) => {
+  const carsGridEl = document.getElementById('cars-grid');
+  carsGridEl.addEventListener('click', (e) => {
     const detailsBtn = e.target.closest('[data-car-details]');
     if (detailsBtn) {
       openCarModal(detailsBtn.getAttribute('data-car-details'));
@@ -1890,6 +1865,16 @@ function bindEvents() {
     const card = e.target.closest('.car-card[data-car-id]');
     if (card) {
       openCarModal(card.getAttribute('data-car-id'));
+    }
+  });
+
+  carsGridEl.addEventListener('keydown', (e) => {
+    if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest('a, button')) {
+      const card = e.target.closest('.car-card[data-car-id]');
+      if (card) {
+        e.preventDefault();
+        openCarModal(card.getAttribute('data-car-id'));
+      }
     }
   });
 

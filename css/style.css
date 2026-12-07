@@ -937,6 +937,10 @@ html[dir="ltr"] .hero-brush-underline {
   margin-top: auto;
 }
 
+.services-grid:not(.services-extra-grid) .service-actions-row {
+  display: none;
+}
+
 .service-cta {
   display: inline-flex;
   align-items: center;
@@ -998,19 +1002,25 @@ html[dir="ltr"] .hero-brush-underline {
 }
 
 .step-badge-num {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  border-radius: 50% 50% 50% 4px;
+  transform: rotate(-45deg);
   background: linear-gradient(135deg, #20d669, var(--green-500));
   color: #ffffff;
   font-weight: 800;
-  font-size: 1rem;
+  font-size: 0.98rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 14px rgba(22, 190, 89, 0.38);
-  margin-bottom: 10px;
+  box-shadow: 0 6px 14px rgba(22, 190, 89, 0.36);
+  margin-bottom: 12px;
   font-variant-numeric: tabular-nums;
+}
+
+.step-badge-num > span {
+  display: inline-block;
+  transform: rotate(45deg);
 }
 
 .step-icon-circle {
@@ -1097,10 +1107,6 @@ html[dir="ltr"] .hero-brush-underline {
   height: 100%;
   object-fit: contain;
   filter: drop-shadow(0 8px 10px rgba(4, 22, 52, 0.34));
-}
-
-.steps-timeline-mobile {
-  display: none;
 }
 
 /* ==========================================================================
@@ -1233,12 +1239,14 @@ html[dir="ltr"] .carousel-next svg {
   border: 1px solid var(--border-subtle);
   display: flex;
   flex-direction: column;
-  transition: transform 0.22s var(--ease-out), box-shadow 0.22s var(--ease-out);
+  cursor: pointer;
+  transition: transform 0.22s var(--ease-out), box-shadow 0.22s var(--ease-out), border-color 0.22s var(--ease-out);
 }
 
 .car-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 16px 32px rgba(9, 40, 85, 0.12);
+  border-color: rgba(0, 89, 189, 0.28);
 }
 
 .car-media {
@@ -1351,6 +1359,14 @@ html[dir="ltr"] .carousel-next svg {
   margin-top: auto;
 }
 
+.fleet-stage:not(.is-expanded) .car-actions {
+  display: none;
+}
+
+.fleet-stage:not(.is-expanded) .car-price-block {
+  margin-bottom: 2px;
+}
+
 .btn-car-book {
   background: linear-gradient(135deg, var(--btn-wa-start), var(--btn-wa-end));
   color: #ffffff;
@@ -1397,6 +1413,44 @@ html[dir="ltr"] .carousel-next svg {
   justify-content: center;
   gap: 8px;
   margin-top: 20px;
+}
+
+.cars-toggle-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-filters-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid #cfe0f5;
+  background: #ffffff;
+  color: var(--navy-800);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.18s var(--ease-out), color 0.18s var(--ease-out), background-color 0.18s var(--ease-out);
+}
+
+.btn-filters-toggle:hover,
+.btn-filters-toggle.is-active {
+  border-color: var(--blue-600);
+  color: var(--blue-600);
+  background: var(--surface-tint-soft);
+}
+
+.btn-filters-toggle svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
 }
 
 .fleet-conditions-link {
@@ -1470,17 +1524,14 @@ html[dir="ltr"] .toggle-arrow-icon {
 }
 
 .why-title {
-  margin: 0 0 6px;
+  margin: 0;
   font-size: 1.03rem;
   font-weight: 800;
   color: var(--navy-800);
 }
 
 .why-desc {
-  margin: 0;
-  font-size: 0.84rem;
-  color: var(--text-secondary);
-  line-height: 1.5;
+  display: none;
 }
 
 /* ==========================================================================

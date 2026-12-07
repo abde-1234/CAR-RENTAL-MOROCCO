@@ -80,11 +80,14 @@ test('Arabic and French translations share core namespaces and FAQ counts', () =
   assert.equal(TRANSLATIONS.ar.faq.items.length, TRANSLATIONS.fr.faq.items.length);
   assert.equal(TRANSLATIONS.ar.why.items.length, TRANSLATIONS.fr.why.items.length);
   assert.equal(TRANSLATIONS.ar.testimonials.items.length, TRANSLATIONS.fr.testimonials.items.length);
+  assert.ok(TRANSLATIONS.ar.cars.filterBtn && TRANSLATIONS.fr.cars.filterBtn);
   assert.ok(AGENCY_SERVICES.length >= 4);
 });
 
 test('All static and dynamic local asset paths exist with exact Linux casing', () => {
   const html = fs.readFileSync(path.join(ROOT_DIR, 'index.html'), 'utf8');
+  assert.ok(!html.includes('steps-timeline-mobile'), 'Vertical mobile road markup should not exist');
+  assert.ok(html.includes('id="cars-filters-toggle"'), 'Collapsible fleet filter toggle should exist');
   const attrRegex = /(?:src|href|srcset)="(\/(?:assets|src\/assets|css|js)\/[^"]+)"/g;
   const htmlPaths = new Set();
   for (const match of html.matchAll(attrRegex)) {
