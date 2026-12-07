@@ -46,8 +46,7 @@
 }
 
 @media (max-width: 960px) {
-  .main-nav,
-  #header-whatsapp-cta {
+  .main-nav {
     display: none;
   }
 
@@ -56,9 +55,12 @@
   }
 
   .services-grid,
-  .cars-grid,
-  .testimonials-grid,
   .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cars-grid,
+  .testimonials-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -120,7 +122,7 @@
     margin-top: 3px;
   }
 
-  /* 02 — Header Mobile Compact */
+  /* 02 — Header Mobile Compact fidèle à la maquette */
   .header-inner {
     min-height: 50px;
     gap: 8px;
@@ -128,23 +130,39 @@
   }
 
   .brand-logo img {
-    height: 27px;
+    height: 25px;
+  }
+
+  .header-actions {
+    gap: 6px;
   }
 
   .lang-switch {
-    min-height: 36px;
-    padding: 4px 10px;
-    font-size: 0.78rem;
+    min-height: 34px;
+    padding: 4px 8px;
+    font-size: 0.72rem;
+  }
+
+  .btn-whatsapp-header {
+    padding: 5px 11px;
+    min-height: 34px;
+    font-size: 0.75rem;
+    gap: 4px;
+  }
+
+  .btn-whatsapp-header .icon-wa {
+    width: 14px;
+    height: 14px;
   }
 
   .hamburger-btn {
-    width: 38px;
-    height: 38px;
+    width: 34px;
+    height: 34px;
   }
 
   .hamburger-btn svg {
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
   }
 
   /* 03 — Hero Mobile Unifié : dégradé ciel continu + SUV intégral visible au-dessus de l'onglet */
@@ -152,9 +170,9 @@
     flex-direction: column;
     justify-content: flex-start;
     align-items: stretch;
-    min-height: clamp(445px, 130vw, 560px);
-    padding-top: clamp(14px, 4vw, 22px);
-    padding-bottom: clamp(210px, 60vw, 290px);
+    min-height: clamp(415px, 114vw, 495px);
+    padding-top: clamp(14px, 3.6vw, 20px);
+    padding-bottom: clamp(192px, 53vw, 250px);
     background: #0b4fa8;
   }
 
@@ -187,369 +205,284 @@
   }
 
   .hero-title {
-    font-size: clamp(1.42rem, 6vw, 1.85rem);
-    margin-bottom: 6px;
+    font-size: clamp(1.38rem, 5.8vw, 1.8rem);
+    margin-bottom: 5px;
     max-width: 100%;
-    line-height: 1.16;
+    line-height: 1.15;
   }
 
   .hero-brush-underline {
-    width: clamp(150px, 48vw, 220px);
-    height: 11px;
-    margin-top: 4px;
+    width: clamp(148px, 46vw, 210px);
+    height: 10px;
+    margin-top: 3px;
   }
 
   .hero-subtitle {
-    font-size: clamp(0.84rem, 3.5vw, 0.94rem);
-    margin-bottom: 10px;
-    line-height: 1.42;
+    font-size: clamp(0.82rem, 3.4vw, 0.92rem);
+    margin-bottom: 8px;
+    line-height: 1.4;
     max-width: 36ch;
   }
 
   .hero-highlights {
     flex-direction: row;
     flex-wrap: wrap;
-    gap: 5px 12px;
+    gap: 4px 10px;
   }
 
   .hero-highlight-item {
-    font-size: clamp(0.78rem, 3.2vw, 0.88rem);
-    gap: 6px;
+    font-size: clamp(0.75rem, 3.1vw, 0.85rem);
+    gap: 5px;
   }
 
   .check-circle {
-    width: 18px;
-    height: 18px;
+    width: 17px;
+    height: 17px;
   }
 
   .check-circle svg {
-    width: 11px;
-    height: 11px;
+    width: 10px;
+    height: 10px;
   }
 
   /* 04 — Formulaire de Réservation Mobile fidèle à la maquette */
   .booking-section {
-    margin-top: -12px;
-    padding-bottom: 6px;
+    margin-top: -16px;
+    padding-bottom: 4px;
   }
 
   .booking-card {
-    padding: 18px 12px 12px;
+    padding: 16px 10px 11px;
     border-radius: 22px;
   }
 
   .booking-top-tab {
-    padding: 5px 16px;
-    top: -23px;
-    gap: 7px;
+    padding: 4px 16px 5px;
+    top: -22px;
+    gap: 6px;
     border-radius: 15px 15px 0 0;
   }
 
   .booking-top-tab h2 {
-    font-size: 0.94rem;
+    font-size: 0.9rem;
   }
 
   .tab-car-icon {
-    width: 24px;
+    width: 23px;
     height: 15px;
   }
 
-  .booking-grid-primary {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+  /* En arabe RTL (>=360px), les 3 champs pilules tiennent en 1 seule ligne exactement comme la maquette */
+  html[dir="rtl"] .booking-grid-primary {
+    grid-template-columns: 1.16fr 1fr 1fr;
+    gap: 6px;
     margin-bottom: 9px;
   }
 
-  .booking-grid-primary .form-field:first-child {
+  html[dir="ltr"] .booking-grid-primary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    margin-bottom: 9px;
+  }
+
+  html[dir="ltr"] .booking-grid-primary .form-field:first-child {
     grid-column: 1 / -1;
   }
 
   .booking-grid-extras {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px 10px;
-    margin-top: 8px;
-    margin-bottom: 2px;
+    padding: 11px 12px;
+    border-radius: 16px;
   }
 
   .field-label {
-    font-size: 0.76rem;
+    font-size: 0.75rem;
   }
 
   .input-wrap {
-    min-height: 40px;
+    min-height: 38px;
     border-radius: 10px;
   }
 
   .input-wrap--pill {
-    min-height: 41px;
+    min-height: 38px;
     border-radius: var(--radius-pill);
-    padding-inline-start: 34px;
-    padding-inline-end: 12px;
+    padding-inline-start: 27px;
+    padding-inline-end: 8px;
   }
 
-  .field-icon {
-    width: 16px;
-    height: 16px;
-    inset-inline-start: 12px;
+  .input-wrap--pill .field-icon {
+    width: 14px;
+    height: 14px;
+    inset-inline-start: 9px;
   }
 
   .pill-value-display {
-    font-size: 0.84rem;
+    font-size: 0.72rem;
+  }
+
+  .select-chevron-icon {
+    width: 12px;
+    height: 12px;
+    margin-inline-start: 2px;
   }
 
   .input-wrap select,
   .input-wrap input {
-    min-height: 38px;
-    font-size: 0.84rem;
-    padding-inline-start: 32px;
+    min-height: 36px;
+    font-size: 0.82rem;
+    padding-inline-start: 30px;
     padding-inline-end: 8px;
   }
 
   .btn-search-submit {
-    min-height: 44px;
-    font-size: 0.96rem;
+    min-height: 41px;
+    font-size: 0.94rem;
     border-radius: var(--radius-pill);
   }
 
-  .booking-extras-row {
-    margin-top: 7px;
-    margin-bottom: 0;
+  .btn-search-submit svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .booking-extras-outside {
+    margin-top: 5px;
   }
 
   .booking-extra-toggle {
-    min-height: 28px;
-    font-size: 0.74rem;
+    min-height: 26px;
+    font-size: 0.72rem;
     padding: 2px 8px;
   }
 
-  /* 05 — Services : 2 colonnes compactes, description limitée, icône WhatsApp circulaire */
+  /* 05 — Services : cartes épurées (icône + titre + courte desc) fidèles à la maquette */
   .services-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+    gap: 9px;
   }
 
   .service-card {
-    padding: 13px 10px 12px;
+    padding: 13px 9px 12px;
     border-radius: 15px;
   }
 
   .service-icon-box {
-    width: 48px;
-    height: 48px;
-    margin-bottom: 7px;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 6px;
   }
 
   .service-icon-box svg {
-    width: 46px;
-    height: 46px;
+    width: 44px;
+    height: 44px;
   }
 
   .service-title {
-    font-size: clamp(0.88rem, 3.8vw, 0.98rem);
-    margin-bottom: 4px;
+    font-size: clamp(0.86rem, 3.6vw, 0.96rem);
+    margin-bottom: 3px;
   }
 
   .service-desc {
-    font-size: 0.78rem;
-    line-height: 1.4;
-    margin-bottom: 9px;
+    font-size: 0.74rem;
+    line-height: 1.38;
+    margin-bottom: 0;
     display: -webkit-box;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
 
-  .service-cta {
-    width: 38px;
-    height: 38px;
-    min-height: 38px;
-    padding: 0;
-    border-radius: 50%;
-  }
-
-  .service-cta svg {
-    width: 19px;
-    height: 19px;
-  }
-
-  .service-cta-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-  }
-
-  .services-extra-wrap {
-    margin-top: 12px;
-  }
-
-  .services-extra-grid {
-    margin-bottom: 12px;
-  }
-
-  /* 06 — Parcours de réservation : route sinueuse compacte sans chevauchement */
-  .road-showcase {
+  .service-actions-row {
     display: none;
   }
 
+  .services-extra-wrap {
+    margin-top: 10px;
+  }
+
+  .services-extra-grid {
+    margin-bottom: 10px;
+  }
+
+  /* 06 — Parcours de réservation : vraie route sinueuse horizontale + voiture + 4 repères comme la maquette */
+  .road-showcase {
+    display: block;
+    padding-top: 2px;
+  }
+
   .steps-timeline-mobile {
-    display: block;
-    position: relative;
-    max-width: 410px;
-    min-height: 446px;
-    margin-inline: auto;
-    direction: ltr;
+    display: none;
   }
 
-  .mobile-road-svg {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    display: block;
-    z-index: 1;
-    pointer-events: none;
+  .steps-cards-desktop {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    margin-bottom: -14px;
   }
 
-  .mobile-road-car {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 54px;
-    height: 23px;
-    z-index: 4;
-    pointer-events: none;
-    will-change: transform;
-    transform-origin: center center;
+  .step-node.step-offset-low {
+    margin-top: 14px;
   }
 
-  .mobile-road-car img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    filter: drop-shadow(0 4px 7px rgba(4, 22, 52, 0.32));
-  }
-
-  .steps-cards-mobile {
-    position: relative;
-    z-index: 3;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    min-height: 446px;
-    padding: 8px 0 12px;
-    gap: 10px;
-  }
-
-  .mobile-step-card {
-    position: relative;
-    width: 51%;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 5px;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(234, 244, 255, 0.97) 100%);
-    border-radius: 13px;
-    padding: 10px 10px 9px;
-    box-shadow: 0 7px 16px rgba(9, 40, 85, 0.09);
-    border: 1px solid rgba(0, 89, 189, 0.16);
-  }
-
-  html[dir="rtl"] .mobile-step-card {
-    direction: rtl;
-    text-align: right;
-  }
-
-  html[dir="ltr"] .mobile-step-card {
-    direction: ltr;
-    text-align: left;
-  }
-
-  .mobile-step-card:nth-child(odd) {
-    align-self: flex-start;
-  }
-
-  .mobile-step-card:nth-child(even) {
-    align-self: flex-end;
-  }
-
-  /* Pastilles numérotées placées sur le coin extérieur pour rester loin de l'asphalte et de la voiture */
-  .mobile-step-num {
-    position: absolute;
-    top: -10px;
+  .step-badge-num {
     width: 24px;
     height: 24px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #20d669, var(--green-500));
-    color: #ffffff;
-    font-weight: 800;
-    font-size: 0.78rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 4px 10px rgba(22, 190, 89, 0.34);
-    font-variant-numeric: tabular-nums;
-    z-index: 2;
+    font-size: 0.74rem;
+    margin-bottom: 5px;
   }
 
-  .mobile-step-card:nth-child(odd) .mobile-step-num {
-    left: 8px;
+  .step-icon-circle {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 5px;
   }
 
-  .mobile-step-card:nth-child(even) .mobile-step-num {
-    right: 8px;
+  .step-icon-circle svg {
+    width: 24px;
+    height: 24px;
   }
 
-  .mobile-step-icon {
-    width: 30px;
-    height: 30px;
-    border-radius: 8px;
-    background: #ffffff;
-    border: 1px solid rgba(0, 89, 189, 0.12);
-    color: var(--blue-600);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    align-self: flex-end;
+  .step-title {
+    font-size: 0.69rem;
+    line-height: 1.2;
+    margin-bottom: 2px;
   }
 
-  .mobile-step-icon svg {
-    width: 20px;
-    height: 20px;
+  .step-desc {
+    font-size: 0.59rem;
+    line-height: 1.24;
+    max-width: 100%;
   }
 
-  .mobile-step-body {
-    width: 100%;
+  .step-pin-stem {
+    height: 15px;
+    margin-top: 4px;
   }
 
-  .mobile-step-body h3 {
-    margin: 0 0 2px;
-    font-size: 0.84rem;
-    font-weight: 800;
-    color: var(--navy-800);
-    line-height: 1.25;
+  .step-pin-stem::after {
+    width: 6px;
+    height: 6px;
+    bottom: -3px;
   }
 
-  .mobile-step-body p {
-    margin: 0;
-    font-size: 0.73rem;
-    color: var(--text-secondary);
-    line-height: 1.32;
+  .road-svg-wrap {
+    height: 86px;
   }
 
-  /* 07 — Catalogue Automobile Mobile Compact */
+  .road-animated-car {
+    width: 64px;
+    height: 26px;
+  }
+
+  /* 07 — Catalogue Automobile Mobile : 3 cartes compactes côte à côte comme la maquette */
   .cars-filters {
     flex-wrap: nowrap;
     justify-content: flex-start;
     overflow-x: auto;
     padding-bottom: 4px;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
   }
@@ -559,124 +492,172 @@
   }
 
   .filter-tab {
-    min-height: 36px;
-    padding: 5px 14px;
-    font-size: 0.82rem;
+    min-height: 32px;
+    padding: 4px 12px;
+    font-size: 0.76rem;
     flex-shrink: 0;
   }
 
   .fleet-stage {
     flex-wrap: wrap;
     justify-content: center;
-    gap: 10px 14px;
+    gap: 8px 12px;
   }
 
   .fleet-stage .cars-grid {
     order: 1;
     flex: 0 0 100%;
-    gap: 12px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
   }
 
   .fleet-stage .carousel-arrow {
     position: static;
     transform: none;
     order: 2;
-    width: 38px;
-    height: 38px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .fleet-stage .carousel-arrow svg {
+    width: 16px;
+    height: 16px;
   }
 
   .car-card {
-    padding: 11px 12px 13px;
-    border-radius: 16px;
+    padding: 8px 6px 8px;
+    border-radius: 13px;
+    cursor: pointer;
   }
 
   .car-media {
-    aspect-ratio: 16 / 9;
-    max-height: 122px;
-    margin-bottom: 6px;
+    aspect-ratio: 16 / 10;
+    max-height: 58px;
+    margin-bottom: 4px;
   }
 
   .car-title {
-    font-size: clamp(0.96rem, 4.2vw, 1.08rem);
-    margin-bottom: 1px;
+    font-size: 0.74rem;
+    line-height: 1.2;
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .car-cat-line {
-    font-size: 0.74rem;
-    margin-bottom: 6px;
+    display: none;
+  }
+
+  .car-spec-fuel,
+  .car-spec-sep-fuel {
+    display: none;
   }
 
   .car-specs-row {
-    font-size: 0.74rem;
-    gap: 6px;
-    padding-block: 5px;
-    margin-bottom: 7px;
+    font-size: 0.58rem;
+    gap: 3px;
+    padding-block: 4px;
+    margin-bottom: 4px;
+  }
+
+  .car-spec-item {
+    gap: 2px;
+  }
+
+  .car-spec-item svg {
+    width: 10px;
+    height: 10px;
   }
 
   .car-price-block {
-    margin-bottom: 9px;
+    margin-bottom: 5px;
+  }
+
+  .car-price-from {
+    font-size: 0.59rem;
   }
 
   .car-price-main {
-    font-size: 1.24rem;
+    font-size: 0.92rem;
   }
 
-  .btn-car-book,
+  .car-price-unit {
+    font-size: 0.62rem;
+  }
+
+  .car-estimate-note {
+    font-size: 0.6rem;
+    margin-top: 2px;
+  }
+
+  .car-actions {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .btn-car-book {
+    min-height: 26px;
+    font-size: 0.67rem;
+    padding: 3px 6px;
+  }
+
   .btn-car-details {
-    min-height: 35px;
-    font-size: 0.8rem;
-    padding: 5px 8px;
+    display: none;
   }
 
   .cars-toggle-wrap {
-    margin-top: 14px;
-    gap: 6px;
+    margin-top: 12px;
+    gap: 5px;
   }
 
   .cars-toggle-wrap .btn-outline-blue {
-    min-height: 40px;
-    padding: 7px 20px;
-    font-size: 0.86rem;
+    min-height: 36px;
+    padding: 6px 16px;
+    font-size: 0.82rem;
   }
 
-  /* 08 — Pourquoi Nous Choisir : 2 colonnes compactes */
+  .fleet-indicative-note {
+    font-size: 0.68rem;
+    margin-top: 2px;
+    text-align: center;
+  }
+
+  /* 08 — Pourquoi Nous Choisir : 4 cartes épurées côte à côte comme la maquette */
   .why-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
   }
 
   .why-card {
-    padding: 13px 10px 12px;
-    border-radius: 15px;
+    padding: 10px 4px;
+    border-radius: 13px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     height: 100%;
   }
 
   .why-icon-wrap {
-    width: 46px;
-    height: 46px;
-    margin-bottom: 7px;
+    width: 36px;
+    height: 36px;
+    margin-bottom: 5px;
   }
 
   .why-icon-wrap svg {
-    width: 42px;
-    height: 42px;
+    width: 34px;
+    height: 34px;
   }
 
   .why-title {
-    font-size: clamp(0.88rem, 3.8vw, 0.96rem);
-    margin-bottom: 4px;
+    font-size: 0.68rem;
+    line-height: 1.25;
+    margin-bottom: 0;
   }
 
   .why-desc {
-    font-size: 0.77rem;
-    line-height: 1.4;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+    display: none;
   }
 
   /* 09 — Témoignages Mobile Compact & Flèches Contrastées */
@@ -842,7 +823,8 @@
     padding-top: 28px;
   }
 
-  .footer-grid {
+  .footer-grid,
+  .footer-grid.is-three-cols {
     grid-template-columns: 1fr;
     gap: 12px;
     padding-bottom: 18px;
@@ -945,14 +927,152 @@
   }
 }
 
-/* Mobile <= 559px : piste horizontale avec aperçu discret de la carte suivante */
+/* Mobile <= 559px : modales & extras compacts (la grille 3 colonnes reste intacte sur >=360px) */
 @media (max-width: 559px) {
+  .booking-grid-extras,
+  .modal-calc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .car-modal-panel,
+  .service-modal-panel,
+  .legal-modal-panel {
+    padding: 20px 15px;
+  }
+}
+
+/* Très petits écrans (< 360px) : fallback ultra-lisible sans compression */
+@media (max-width: 359px) {
+  .brand-logo img {
+    height: 22px;
+  }
+
+  .btn-whatsapp-header {
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
+
+  html[dir="rtl"] .booking-grid-primary,
+  html[dir="ltr"] .booking-grid-primary {
+    grid-template-columns: 1fr;
+  }
+
+  .road-showcase {
+    display: none;
+  }
+
+  .steps-timeline-mobile {
+    display: block;
+    position: relative;
+    max-width: 320px;
+    min-height: 420px;
+    margin-inline: auto;
+    direction: ltr;
+  }
+
+  .mobile-road-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .mobile-road-car {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 48px;
+    height: 20px;
+    z-index: 4;
+    pointer-events: none;
+    will-change: transform;
+    transform-origin: center center;
+  }
+
+  .mobile-road-car img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .steps-cards-mobile {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 420px;
+    padding: 8px 0 10px;
+    gap: 10px;
+  }
+
+  .mobile-step-card {
+    position: relative;
+    width: 53%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(234, 244, 255, 0.97) 100%);
+    border-radius: 12px;
+    padding: 9px 8px;
+    border: 1px solid rgba(0, 89, 189, 0.16);
+  }
+
+  html[dir="rtl"] .mobile-step-card {
+    direction: rtl;
+    text-align: right;
+  }
+
+  .mobile-step-card:nth-child(odd) {
+    align-self: flex-start;
+  }
+
+  .mobile-step-card:nth-child(even) {
+    align-self: flex-end;
+  }
+
+  .mobile-step-num {
+    position: absolute;
+    top: -9px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--green-500);
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.72rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mobile-step-icon {
+    width: 26px;
+    height: 26px;
+    align-self: flex-end;
+  }
+
+  .mobile-step-body h3 {
+    margin: 0 0 2px;
+    font-size: 0.78rem;
+    color: var(--navy-800);
+  }
+
+  .mobile-step-body p {
+    margin: 0;
+    font-size: 0.68rem;
+    color: var(--text-secondary);
+  }
+
   .fleet-stage:not(.is-expanded) .cars-grid {
     display: grid;
     grid-template-columns: none;
     grid-auto-flow: column;
-    grid-auto-columns: 83%;
-    gap: 12px;
+    grid-auto-columns: 82%;
+    gap: 10px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     padding-bottom: 4px;
@@ -969,43 +1089,20 @@
 
   .fleet-stage.is-expanded .cars-grid {
     grid-template-columns: 1fr;
-    gap: 12px;
+    gap: 10px;
   }
 
-  .booking-grid-extras,
-  .modal-calc-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .car-modal-panel,
-  .service-modal-panel,
-  .legal-modal-panel {
-    padding: 20px 15px;
-  }
-}
-
-/* Très petits écrans (< 360px) : dates empilées pour garder une lisibilité optimale */
-@media (max-width: 359px) {
-  .brand-logo img {
-    height: 24px;
-  }
-
-  .booking-grid-primary {
-    grid-template-columns: 1fr;
-  }
-
-  .mobile-step-card {
-    width: 53%;
-    padding: 9px 8px;
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .booking-top-tab {
-    padding: 5px 12px;
-    gap: 6px;
+    padding: 4px 12px;
+    gap: 5px;
   }
 
   .booking-top-tab h2 {
-    font-size: 0.85rem;
+    font-size: 0.84rem;
   }
 
   .search-summary-bar {

@@ -152,18 +152,18 @@
     <!-- SECTION 03: FLOATING BOOKING FORM -->
     <section id="booking-section" class="booking-section" aria-labelledby="booking-tab-title">
       <div class="container">
-        <div class="booking-card">
-          <div class="booking-top-tab">
-            <svg class="tab-car-icon" viewBox="0 0 36 24" fill="none" aria-hidden="true">
-              <path d="M3 15.5L6.5 7.5C7.3 5.8 9 4.8 10.8 4.8H25.2C27 4.8 28.7 5.8 29.5 7.5L33 15.5V19.5C33 20.3 32.3 21 31.5 21H29C28.2 21 27.5 20.3 27.5 19.5V18H8.5V19.5C8.5 20.3 7.8 21 7 21H4.5C3.7 21 3 20.3 3 19.5V15.5Z" fill="#0B2A5B"/>
-              <path d="M10.5 7L8.5 12H27.5L25.5 7H10.5Z" fill="#EBF4FF"/>
-              <circle cx="8.5" cy="15" r="1.5" fill="#1791E8"/>
-              <circle cx="27.5" cy="15" r="1.5" fill="#1791E8"/>
-            </svg>
-            <h2 id="booking-tab-title" data-i18n="booking.cardTitle">احجز سيارتك الآن</h2>
-          </div>
+        <form id="booking-form" class="booking-form" novalidate>
+          <div class="booking-card">
+            <div class="booking-top-tab">
+              <svg class="tab-car-icon" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+                <path d="M3 15.5L6.5 7.5C7.3 5.8 9 4.8 10.8 4.8H25.2C27 4.8 28.7 5.8 29.5 7.5L33 15.5V19.5C33 20.3 32.3 21 31.5 21H29C28.2 21 27.5 20.3 27.5 19.5V18H8.5V19.5C8.5 20.3 7.8 21 7 21H4.5C3.7 21 3 20.3 3 19.5V15.5Z" fill="#0B2A5B"/>
+                <path d="M10.5 7L8.5 12H27.5L25.5 7H10.5Z" fill="#EBF4FF"/>
+                <circle cx="8.5" cy="15" r="1.5" fill="#1791E8"/>
+                <circle cx="27.5" cy="15" r="1.5" fill="#1791E8"/>
+              </svg>
+              <h2 id="booking-tab-title" data-i18n="booking.cardTitle">احجز سيارتك الآن</h2>
+            </div>
 
-          <form id="booking-form" class="booking-form" novalidate>
             <!-- 3 champs pilules épurés fidèles à la maquette : lieu + date départ + date retour -->
             <div class="booking-grid booking-grid-primary">
               <!-- Pickup Location -->
@@ -219,8 +219,10 @@
               </svg>
               <span data-i18n="booking.searchBtn">البحث عن سيارة</span>
             </button>
+          </div>
 
-            <!-- Options supplémentaires discrètes sous le bouton principal -->
+          <!-- Options supplémentaires discrètes hors de la carte principale -->
+          <div class="booking-extras-outside">
             <div class="booking-extras-row">
               <button
                 type="button"
@@ -284,8 +286,8 @@
                 </div>
               </div>
             </div>
-          </form>
-        </div>
+          </div>
+        </form>
       </div>
     </section>
 
@@ -464,7 +466,6 @@
             <span class="title-line" aria-hidden="true"></span>
           </div>
           <p class="section-subtitle" data-i18n="cars.subtitle">مجموعة متنوعة تناسب جميع احتياجاتك</p>
-          <p class="fleet-indicative-note" data-i18n="cars.indicativeNote">الأسعار المعروضة تقديرية للعرض ويتم تأكيدها عند التحقق من التوفر مع الوكالة.</p>
         </div>
 
         <!-- Active Search / Duration Strip -->
@@ -514,6 +515,7 @@
           <button type="button" id="fleet-conditions-btn" class="fleet-conditions-link" data-open-conditions>
             <span data-i18n="cars.conditionsBtn">شروط الكراء</span>
           </button>
+          <p class="fleet-indicative-note" data-i18n="cars.indicativeNote">الأسعار المعروضة تقديرية للعرض ويتم تأكيدها عند التحقق من التوفر مع الوكالة.</p>
         </div>
       </div>
     </section>

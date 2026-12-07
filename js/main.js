@@ -315,7 +315,7 @@ function getActiveServices() {
 }
 
 function getCarsPerPage() {
-  if (window.innerWidth <= 960) return 2;
+  if (window.innerWidth <= 960 && window.innerWidth >= 768) return 2;
   return 3;
 }
 
@@ -694,7 +694,7 @@ function renderCars() {
   emptyEl.hidden = true;
   stage.hidden = false;
 
-  const isNarrowMobile = window.innerWidth <= 559;
+  const isNarrowMobile = window.innerWidth < 360;
   const perPage = isNarrowMobile ? 1 : getCarsPerPage();
   const showAll = state.showAllCars || filtered.length <= perPage;
   stage.classList.toggle('is-expanded', state.showAllCars || filtered.length <= perPage);
@@ -707,7 +707,7 @@ function renderCars() {
   }
 
   let visibleCars = filtered;
-  /* Sur mobile <= 480px en mode carrousel, on rend toutes les voitures dans la piste horizontale scroll-snap pour montrer un aperçu de la carte suivante */
+  /* Sur très petit mobile < 360px en mode carrousel, piste horizontale scroll-snap */
   if (!showAll && !isNarrowMobile) {
     const start = ((state.carOffset % filtered.length) + filtered.length) % filtered.length;
     visibleCars = [];
@@ -747,7 +747,7 @@ function renderCars() {
         : '';
 
       return `
-        <article class="car-card">
+        <article class="car-card" data-car-id="${car.id}">
           <div class="car-media">
             <img src="${car.image}" alt="${car.name}" width="800" height="520" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
           </div>
@@ -757,8 +757,8 @@ function renderCars() {
             <span class="car-spec-item">${ICONS.seats}<span>${car.seats} ${t.cars.seatsLabel}</span></span>
             <span aria-hidden="true">·</span>
             <span class="car-spec-item">${ICONS.gear}<span>${transLabel}</span></span>
-            <span aria-hidden="true">·</span>
-            <span class="car-spec-item">${ICONS.fuel}<span>${fuelLabel}</span></span>
+            <span class="car-spec-sep-fuel" aria-hidden="true">·</span>
+            <span class="car-spec-item car-spec-fuel">${ICONS.fuel}<span>${fuelLabel}</span></span>
           </div>
           <div class="car-price-block">
             <span class="car-price-from">${t.cars.from}</span>
@@ -1842,7 +1842,7 @@ function bindEvents() {
 
   document.getElementById('cars-prev-btn').addEventListener('click', () => {
     const grid = document.getElementById('cars-grid');
-    if (window.innerWidth <= 559 && !state.showAllCars && grid) {
+    if (window.innerWidth < 360 && !state.showAllCars && grid) {
       const dirSign = document.documentElement.dir === 'rtl' ? 1 : -1;
       grid.scrollBy({ left: dirSign * (grid.clientWidth * 0.8), behavior: 'smooth' });
       return;
@@ -1853,7 +1853,7 @@ function bindEvents() {
 
   document.getElementById('cars-next-btn').addEventListener('click', () => {
     const grid = document.getElementById('cars-grid');
-    if (window.innerWidth <= 559 && !state.showAllCars && grid) {
+    if (window.innerWidth < 360 && !state.showAllCars && grid) {
       const dirSign = document.documentElement.dir === 'rtl' ? -1 : 1;
       grid.scrollBy({ left: dirSign * (grid.clientWidth * 0.8), behavior: 'smooth' });
       return;
@@ -1882,6 +1882,14 @@ function bindEvents() {
     const detailsBtn = e.target.closest('[data-car-details]');
     if (detailsBtn) {
       openCarModal(detailsBtn.getAttribute('data-car-details'));
+      return;
+    }
+    if (e.target.closest('.btn-car-book')) {
+      return;
+    }
+    const card = e.target.closest('.car-card[data-car-id]');
+    if (card) {
+      openCarModal(card.getAttribute('data-car-id'));
     }
   });
 
