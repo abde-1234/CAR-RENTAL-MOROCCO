@@ -1,0 +1,1021 @@
+/* ==========================================================================
+   Ta3n Kira2 Sayarat — Responsive Breakpoints (320px to 1920px)
+   TASK 07.1 — Design Mobile Premium Compact, Clamp Fluid Tokens & Zero Overlap
+   ========================================================================== */
+
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1180px;
+  }
+}
+
+@media (max-width: 1260px) {
+  .fleet-stage {
+    padding-inline: 46px;
+  }
+
+  .fleet-stage.is-expanded {
+    padding-inline: 0;
+  }
+
+  .carousel-prev {
+    inset-inline-start: 0;
+  }
+
+  .carousel-next {
+    inset-inline-end: 0;
+  }
+
+  .testimonials-stage .carousel-prev {
+    inset-inline-start: -32px;
+  }
+
+  .testimonials-stage .carousel-next {
+    inset-inline-end: -32px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .booking-grid-extras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .main-nav,
+  #header-whatsapp-cta {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: inline-flex;
+  }
+
+  .services-grid,
+  .cars-grid,
+  .testimonials-grid,
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .faq-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-visual {
+    order: -1;
+  }
+
+  .faq-visual-stage {
+    max-width: 290px;
+  }
+
+  .car-modal-body,
+  .location-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .fleet-stage {
+    padding-inline: 0;
+  }
+  /* 01 — Design System Mobile Fluide (base 390px) */
+  .container {
+    padding-inline: clamp(14px, 4.1vw, 18px);
+  }
+
+  .section-block {
+    padding-block: clamp(22px, 5vw, 32px);
+  }
+
+  .section-header {
+    margin-bottom: clamp(14px, 3.6vw, 20px);
+  }
+
+  .section-title-row {
+    gap: 10px;
+    margin-bottom: 4px;
+  }
+
+  .title-line {
+    width: clamp(22px, 7vw, 36px);
+  }
+
+  .section-title {
+    font-size: clamp(1.44rem, 6.2vw, 1.68rem);
+  }
+
+  .section-subtitle {
+    font-size: clamp(0.875rem, 3.6vw, 0.96rem);
+    line-height: 1.45;
+  }
+
+  .fleet-indicative-note {
+    font-size: 0.74rem;
+    margin-top: 3px;
+  }
+
+  /* 02 — Header Mobile Compact */
+  .header-inner {
+    min-height: 50px;
+    gap: 8px;
+    direction: inherit;
+  }
+
+  .brand-logo img {
+    height: 27px;
+  }
+
+  .lang-switch {
+    min-height: 36px;
+    padding: 4px 10px;
+    font-size: 0.78rem;
+  }
+
+  .hamburger-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .hamburger-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* 03 — Hero Mobile Unifié : dégradé ciel continu + SUV intégral visible au-dessus de l'onglet */
+  .hero-section {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    min-height: clamp(445px, 130vw, 560px);
+    padding-top: clamp(14px, 4vw, 22px);
+    padding-bottom: clamp(210px, 60vw, 290px);
+    background: #0b4fa8;
+  }
+
+  .hero-media {
+    position: absolute;
+    inset: 0;
+  }
+
+  .hero-bg-img {
+    object-position: center bottom;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(6, 32, 73, 0.88) 0%,
+      rgba(9, 40, 85, 0.72) 25%,
+      rgba(0, 89, 189, 0.24) 43%,
+      rgba(0, 89, 189, 0) 60%
+    );
+  }
+
+  .hero-container {
+    direction: inherit;
+    justify-content: flex-start;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: clamp(1.42rem, 6vw, 1.85rem);
+    margin-bottom: 6px;
+    max-width: 100%;
+    line-height: 1.16;
+  }
+
+  .hero-brush-underline {
+    width: clamp(150px, 48vw, 220px);
+    height: 11px;
+    margin-top: 4px;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(0.84rem, 3.5vw, 0.94rem);
+    margin-bottom: 10px;
+    line-height: 1.42;
+    max-width: 36ch;
+  }
+
+  .hero-highlights {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px 12px;
+  }
+
+  .hero-highlight-item {
+    font-size: clamp(0.78rem, 3.2vw, 0.88rem);
+    gap: 6px;
+  }
+
+  .check-circle {
+    width: 18px;
+    height: 18px;
+  }
+
+  .check-circle svg {
+    width: 11px;
+    height: 11px;
+  }
+
+  /* 04 — Formulaire de Réservation Mobile fidèle à la maquette */
+  .booking-section {
+    margin-top: -12px;
+    padding-bottom: 6px;
+  }
+
+  .booking-card {
+    padding: 18px 12px 12px;
+    border-radius: 22px;
+  }
+
+  .booking-top-tab {
+    padding: 5px 16px;
+    top: -23px;
+    gap: 7px;
+    border-radius: 15px 15px 0 0;
+  }
+
+  .booking-top-tab h2 {
+    font-size: 0.94rem;
+  }
+
+  .tab-car-icon {
+    width: 24px;
+    height: 15px;
+  }
+
+  .booking-grid-primary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+
+  .booking-grid-primary .form-field:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .booking-grid-extras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 10px;
+    margin-top: 8px;
+    margin-bottom: 2px;
+  }
+
+  .field-label {
+    font-size: 0.76rem;
+  }
+
+  .input-wrap {
+    min-height: 40px;
+    border-radius: 10px;
+  }
+
+  .input-wrap--pill {
+    min-height: 41px;
+    border-radius: var(--radius-pill);
+    padding-inline-start: 34px;
+    padding-inline-end: 12px;
+  }
+
+  .field-icon {
+    width: 16px;
+    height: 16px;
+    inset-inline-start: 12px;
+  }
+
+  .pill-value-display {
+    font-size: 0.84rem;
+  }
+
+  .input-wrap select,
+  .input-wrap input {
+    min-height: 38px;
+    font-size: 0.84rem;
+    padding-inline-start: 32px;
+    padding-inline-end: 8px;
+  }
+
+  .btn-search-submit {
+    min-height: 44px;
+    font-size: 0.96rem;
+    border-radius: var(--radius-pill);
+  }
+
+  .booking-extras-row {
+    margin-top: 7px;
+    margin-bottom: 0;
+  }
+
+  .booking-extra-toggle {
+    min-height: 28px;
+    font-size: 0.74rem;
+    padding: 2px 8px;
+  }
+
+  /* 05 — Services : 2 colonnes compactes, description limitée, icône WhatsApp circulaire */
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .service-card {
+    padding: 13px 10px 12px;
+    border-radius: 15px;
+  }
+
+  .service-icon-box {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 7px;
+  }
+
+  .service-icon-box svg {
+    width: 46px;
+    height: 46px;
+  }
+
+  .service-title {
+    font-size: clamp(0.88rem, 3.8vw, 0.98rem);
+    margin-bottom: 4px;
+  }
+
+  .service-desc {
+    font-size: 0.78rem;
+    line-height: 1.4;
+    margin-bottom: 9px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .service-cta {
+    width: 38px;
+    height: 38px;
+    min-height: 38px;
+    padding: 0;
+    border-radius: 50%;
+  }
+
+  .service-cta svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .service-cta-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .services-extra-wrap {
+    margin-top: 12px;
+  }
+
+  .services-extra-grid {
+    margin-bottom: 12px;
+  }
+
+  /* 06 — Parcours de réservation : route sinueuse compacte sans chevauchement */
+  .road-showcase {
+    display: none;
+  }
+
+  .steps-timeline-mobile {
+    display: block;
+    position: relative;
+    max-width: 410px;
+    min-height: 446px;
+    margin-inline: auto;
+    direction: ltr;
+  }
+
+  .mobile-road-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .mobile-road-car {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 54px;
+    height: 23px;
+    z-index: 4;
+    pointer-events: none;
+    will-change: transform;
+    transform-origin: center center;
+  }
+
+  .mobile-road-car img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 7px rgba(4, 22, 52, 0.32));
+  }
+
+  .steps-cards-mobile {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 446px;
+    padding: 8px 0 12px;
+    gap: 10px;
+  }
+
+  .mobile-step-card {
+    position: relative;
+    width: 51%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.97) 0%, rgba(234, 244, 255, 0.97) 100%);
+    border-radius: 13px;
+    padding: 10px 10px 9px;
+    box-shadow: 0 7px 16px rgba(9, 40, 85, 0.09);
+    border: 1px solid rgba(0, 89, 189, 0.16);
+  }
+
+  html[dir="rtl"] .mobile-step-card {
+    direction: rtl;
+    text-align: right;
+  }
+
+  html[dir="ltr"] .mobile-step-card {
+    direction: ltr;
+    text-align: left;
+  }
+
+  .mobile-step-card:nth-child(odd) {
+    align-self: flex-start;
+  }
+
+  .mobile-step-card:nth-child(even) {
+    align-self: flex-end;
+  }
+
+  /* Pastilles numérotées placées sur le coin extérieur pour rester loin de l'asphalte et de la voiture */
+  .mobile-step-num {
+    position: absolute;
+    top: -10px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #20d669, var(--green-500));
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 0.78rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(22, 190, 89, 0.34);
+    font-variant-numeric: tabular-nums;
+    z-index: 2;
+  }
+
+  .mobile-step-card:nth-child(odd) .mobile-step-num {
+    left: 8px;
+  }
+
+  .mobile-step-card:nth-child(even) .mobile-step-num {
+    right: 8px;
+  }
+
+  .mobile-step-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 89, 189, 0.12);
+    color: var(--blue-600);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    align-self: flex-end;
+  }
+
+  .mobile-step-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .mobile-step-body {
+    width: 100%;
+  }
+
+  .mobile-step-body h3 {
+    margin: 0 0 2px;
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--navy-800);
+    line-height: 1.25;
+  }
+
+  .mobile-step-body p {
+    margin: 0;
+    font-size: 0.73rem;
+    color: var(--text-secondary);
+    line-height: 1.32;
+  }
+
+  /* 07 — Catalogue Automobile Mobile Compact */
+  .cars-filters {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    margin-bottom: 14px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .cars-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-tab {
+    min-height: 36px;
+    padding: 5px 14px;
+    font-size: 0.82rem;
+    flex-shrink: 0;
+  }
+
+  .fleet-stage {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 14px;
+  }
+
+  .fleet-stage .cars-grid {
+    order: 1;
+    flex: 0 0 100%;
+    gap: 12px;
+  }
+
+  .fleet-stage .carousel-arrow {
+    position: static;
+    transform: none;
+    order: 2;
+    width: 38px;
+    height: 38px;
+  }
+
+  .car-card {
+    padding: 11px 12px 13px;
+    border-radius: 16px;
+  }
+
+  .car-media {
+    aspect-ratio: 16 / 9;
+    max-height: 122px;
+    margin-bottom: 6px;
+  }
+
+  .car-title {
+    font-size: clamp(0.96rem, 4.2vw, 1.08rem);
+    margin-bottom: 1px;
+  }
+
+  .car-cat-line {
+    font-size: 0.74rem;
+    margin-bottom: 6px;
+  }
+
+  .car-specs-row {
+    font-size: 0.74rem;
+    gap: 6px;
+    padding-block: 5px;
+    margin-bottom: 7px;
+  }
+
+  .car-price-block {
+    margin-bottom: 9px;
+  }
+
+  .car-price-main {
+    font-size: 1.24rem;
+  }
+
+  .btn-car-book,
+  .btn-car-details {
+    min-height: 35px;
+    font-size: 0.8rem;
+    padding: 5px 8px;
+  }
+
+  .cars-toggle-wrap {
+    margin-top: 14px;
+    gap: 6px;
+  }
+
+  .cars-toggle-wrap .btn-outline-blue {
+    min-height: 40px;
+    padding: 7px 20px;
+    font-size: 0.86rem;
+  }
+
+  /* 08 — Pourquoi Nous Choisir : 2 colonnes compactes */
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .why-card {
+    padding: 13px 10px 12px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+  }
+
+  .why-icon-wrap {
+    width: 46px;
+    height: 46px;
+    margin-bottom: 7px;
+  }
+
+  .why-icon-wrap svg {
+    width: 42px;
+    height: 42px;
+  }
+
+  .why-title {
+    font-size: clamp(0.88rem, 3.8vw, 0.96rem);
+    margin-bottom: 4px;
+  }
+
+  .why-desc {
+    font-size: 0.77rem;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* 09 — Témoignages Mobile Compact & Flèches Contrastées */
+  .testimonials-banner {
+    padding: 20px 14px 16px;
+    border-radius: 18px;
+  }
+
+  .testimonials-banner .section-header {
+    margin-bottom: 12px;
+  }
+
+  .testimonials-demo-note {
+    font-size: 0.72rem;
+    line-height: 1.4;
+  }
+
+  .testimonials-stage {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 14px;
+  }
+
+  .testimonials-grid {
+    order: 1;
+    flex: 0 0 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-stage .carousel-arrow-light {
+    position: static;
+    transform: none;
+    order: 2;
+    width: 34px;
+    height: 34px;
+  }
+
+  .testimonial-card {
+    padding: 14px;
+    gap: 9px;
+    border-radius: 14px;
+  }
+
+  .testimonial-quote {
+    font-size: 0.84rem;
+    line-height: 1.48;
+  }
+
+  .testimonials-dots {
+    margin-top: 10px;
+    gap: 5px;
+  }
+
+  .dot-btn {
+    width: 6px;
+    height: 6px;
+  }
+
+  .dot-btn.is-active {
+    width: 16px;
+  }
+
+  /* 10 — FAQ Mobile Compact */
+  .faq-layout {
+    gap: 16px;
+  }
+
+  .faq-visual-stage {
+    max-width: 240px;
+  }
+
+  .faq-accordion {
+    gap: 8px;
+  }
+
+  .faq-trigger {
+    padding: 11px 13px;
+    font-size: 0.88rem;
+    min-height: 46px;
+  }
+
+  .faq-plus {
+    width: 22px;
+    height: 22px;
+    font-size: 0.95rem;
+  }
+
+  .faq-panel {
+    padding: 0 13px 12px;
+    font-size: 0.84rem;
+    line-height: 1.55;
+  }
+
+  /* 11 — Localisation Mobile */
+  .location-info-card {
+    padding: 16px 14px;
+    gap: 12px;
+    border-radius: 16px;
+  }
+
+  .location-actions .btn {
+    min-height: 40px;
+    font-size: 0.84rem;
+  }
+
+  /* 12 — Bannière Finale Mobile Ultra-Compacte */
+  .final-cta-section {
+    padding-top: 8px;
+    padding-bottom: 26px;
+  }
+
+  .final-cta-banner {
+    padding: 22px 14px;
+    border-radius: 18px;
+  }
+
+  .final-cta-title {
+    font-size: clamp(1.32rem, 5.4vw, 1.56rem);
+    margin-bottom: 4px;
+  }
+
+  .final-cta-subtitle {
+    font-size: 0.84rem;
+    margin-bottom: 14px;
+  }
+
+  .final-cta-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+  }
+
+  .cta-or-divider {
+    display: none;
+  }
+
+  .btn-cta-whatsapp,
+  .btn-cta-phone {
+    width: 100%;
+    min-height: 44px;
+    padding: 9px 10px;
+    justify-content: center;
+    gap: 7px;
+  }
+
+  .icon-wa-lg,
+  .icon-phone-lg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .btn-cta-stack strong {
+    font-size: 0.82rem;
+  }
+
+  .btn-phone-num {
+    font-size: 0.78rem;
+  }
+
+  /* 13 — Footer Mobile Structuré avec Accordéons */
+  .site-footer {
+    padding-top: 28px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-bottom: 18px;
+  }
+
+  .footer-logo {
+    height: 30px;
+    margin-bottom: 8px;
+  }
+
+  .footer-desc {
+    font-size: 0.82rem;
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+
+  .footer-acc-col {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 8px;
+  }
+
+  .footer-acc-trigger {
+    pointer-events: auto;
+    cursor: pointer;
+    margin-bottom: 0;
+    font-size: 0.92rem;
+    min-height: 36px;
+  }
+
+  .footer-acc-chevron {
+    display: block;
+  }
+
+  .footer-acc-trigger[aria-expanded="true"] .footer-acc-chevron {
+    transform: rotate(180deg);
+  }
+
+  .footer-acc-panel {
+    padding-top: 8px;
+  }
+
+  .footer-contact-col {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 10px;
+  }
+
+  .footer-bottom {
+    padding-block: 14px;
+  }
+
+  body.has-floating-wa .footer-bottom {
+    padding-bottom: 74px;
+  }
+
+  .footer-bottom-inner {
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+    font-size: 0.78rem;
+  }
+
+  /* 14 — Boutons Flottants Mobile */
+  .floating-whatsapp {
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    border-radius: 50%;
+    bottom: 14px;
+    inset-inline-end: 14px;
+  }
+
+  .floating-whatsapp svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .floating-wa-label {
+    display: none;
+  }
+
+  .back-to-top {
+    width: 40px;
+    height: 40px;
+    bottom: 16px;
+    inset-inline-start: 14px;
+  }
+
+  .modal-calc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .modal-specs-grid,
+  .modal-features-list {
+    grid-template-columns: 1fr;
+  }
+
+  .service-modal-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+/* Mobile <= 559px : piste horizontale avec aperçu discret de la carte suivante */
+@media (max-width: 559px) {
+  .fleet-stage:not(.is-expanded) .cars-grid {
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 83%;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+
+  .fleet-stage:not(.is-expanded) .cars-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .fleet-stage:not(.is-expanded) .car-card {
+    scroll-snap-align: start;
+  }
+
+  .fleet-stage.is-expanded .cars-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .booking-grid-extras,
+  .modal-calc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .car-modal-panel,
+  .service-modal-panel,
+  .legal-modal-panel {
+    padding: 20px 15px;
+  }
+}
+
+/* Très petits écrans (< 360px) : dates empilées pour garder une lisibilité optimale */
+@media (max-width: 359px) {
+  .brand-logo img {
+    height: 24px;
+  }
+
+  .booking-grid-primary {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-step-card {
+    width: 53%;
+    padding: 9px 8px;
+  }
+
+  .booking-top-tab {
+    padding: 5px 12px;
+    gap: 6px;
+  }
+
+  .booking-top-tab h2 {
+    font-size: 0.85rem;
+  }
+
+  .search-summary-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 339px) {
+  .final-cta-buttons {
+    grid-template-columns: 1fr;
+  }
+}

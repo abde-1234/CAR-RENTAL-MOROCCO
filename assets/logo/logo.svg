@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" fill="none">
+  <defs>
+    <linearGradient id="carLogoGrad" x1="4" y1="10" x2="62" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1785F0"/>
+      <stop offset="100%" stop-color="#0A3B86"/>
+    </linearGradient>
+  </defs>
+  <!-- Speed streaks -->
+  <path d="M56 21H72" stroke="#1791E8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M60 27H76" stroke="#19C35B" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M56 33H69" stroke="#1791E8" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Stylized front-3/4 SUV silhouette -->
+  <path d="M7 33.5C7 30.2 8.7 27.6 11.4 26.2L16.8 16.5C18 14.3 20.3 13 22.8 13H41.2C43.7 13 46 14.3 47.2 16.5L52.6 26.2C55.3 27.6 57 30.2 57 33.5V39.5C57 41.2 55.6 42.5 54 42.5H50.5C48.8 42.5 47.5 41.2 47.5 39.5V38H16.5V39.5C16.5 41.2 15.2 42.5 13.5 42.5H10C8.4 42.5 7 41.2 7 39.5V33.5Z" fill="url(#carLogoGrad)"/>
+  <path d="M19.8 16.5L15.4 25.2H48.6L44.2 16.5C43.6 15.5 42.6 15 41.5 15H22.5C21.4 15 20.4 15.5 19.8 16.5Z" fill="#EBF4FF"/>
+  <ellipse cx="15" cy="31.5" rx="3.8" ry="2.2" fill="#FFFFFF"/>
+  <ellipse cx="49" cy="31.5" rx="3.8" ry="2.2" fill="#FFFFFF"/>
+  <rect x="24" y="31" width="16" height="4" rx="2" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Brand typography -->
+  <text x="82" y="25" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="16" letter-spacing="0.4" fill="#0B2A5B">TA3N KIRA2</text>
+  <text x="82" y="40" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="700" font-size="12.5" letter-spacing="2.6" fill="#0D5EC9">SAYARAT</text>
+</svg>

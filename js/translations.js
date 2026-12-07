@@ -1,0 +1,721 @@
+export const TRANSLATIONS = {
+  ar: {
+    meta: {
+      title: 'Ta3n Kira2 Sayarat — كراء السيارات بسهولة وثقة في المغرب',
+      description: 'كراء السيارات في المغرب بسهولة وثقة. سيارات حديثة، خيارات تأمين واضحة، توصيل للمطار وحجز مرن عبر واتساب.'
+    },
+    a11y: {
+      skipToContent: 'انتقل إلى المحتوى الرئيسي'
+    },
+    nav: {
+      home: 'الرئيسية',
+      cars: 'السيارات',
+      services: 'خدماتنا',
+      advantages: 'مزايا',
+      faq: 'الأسئلة',
+      bookNow: 'احجز الآن'
+    },
+    hero: {
+      title: 'كراء السيارات بسهولة وثقة',
+      subtitle: 'سيارات حديثة، خدمات متكاملة وأسعار تنافسية في المغرب',
+      feat1: 'حجز سريع ومرن',
+      feat2: 'خيارات تأمين',
+      feat3: 'خدمة العملاء'
+    },
+    booking: {
+      cardTitle: 'احجز سيارتك الآن',
+      pickupLocation: 'مكان الاستلام',
+      returnLocation: 'مكان إرجاع السيارة',
+      startDate: 'تاريخ البداية',
+      endDate: 'تاريخ النهاية',
+      pickupTime: 'ساعة الاستلام',
+      returnTime: 'ساعة الإرجاع',
+      vehicleType: 'نوع السيارة',
+      searchBtn: 'البحث عن سيارة',
+      errorInvalidDates: 'يرجى التأكد من أن تاريخ وساعة الإرجاع بعد تاريخ وساعة الاستلام.',
+      errorPastDate: 'لا يمكن اختيار تاريخ استلام في الماضي.',
+      errorMissingFields: 'يرجى ملء جميع الحقول المطلوبة للمتابعة.',
+      whatsappUnconfigured: 'خدمة واتساب المباشرة غير مفعلة حالياً؛ يرجى التواصل مباشرة مع الوكالة عند التوفر.',
+      searchSuccess: 'تم تحديث الأسعار التقديرية لمدة {days} {unit} حسب تواريخك المختارة.',
+      moreOptions: 'خيارات إضافية',
+      fewerOptions: 'إخفاء الخيارات'
+    },
+    filters: {
+      all: 'جميع السيارات',
+      economic: 'اقتصادية',
+      suv: 'SUV',
+      automatic: 'أوتوماتيك',
+      luxury: 'فاخرة'
+    },
+    services: {
+      title: 'خدماتنا',
+      subtitle: 'حلول مرنة لكراء السيارات حسب حاجتك',
+      askWhatsapp: 'اطلب عبر واتساب',
+      detailsBtn: 'عرض التفاصيل',
+      showMore: 'عرض المزيد من الخدمات',
+      showLess: 'إخفاء الخدمات الإضافية',
+      includedTitle: 'ما تشمله الخدمة:',
+      cityLabel: 'المدينة أو المطار (اختياري)',
+      notesLabel: 'ملاحظات إضافية (اختياري)',
+      notesPlaceholder: 'مثال: رقم الرحلة، اسم الفندق أو المدة المطلوبة...',
+      modalCta: 'إرسال طلب مخصص عبر واتساب',
+      items: [
+        {
+          id: 'car-rental',
+          icon: 'car',
+          title: 'كراء سيارات متنوعة',
+          desc: 'أسطول متجدد من السيارات الاقتصادية، العائلية والفاخرة لتناسب كل تنقلاتك.',
+          details: 'نوفر لك تشكيلة مختارة بعناية من السيارات الحديثة المفحوصة تقنياً قبل كل رحلة، سواء للتنقل داخل المدينة أو للسفر بين المدن المغربية.',
+          highlights: [
+            'سيارات اقتصادية، SUV عائلية وسيارات أوتوماتيك فاخرة',
+            'صيانة دورية ونظافة تامة قبل كل تسليم',
+            'تأمين أساسي مشمول مع إمكانية اختيار تأمين إضافي'
+          ]
+        },
+        {
+          id: 'short-long',
+          icon: 'calendar',
+          title: 'كراء قصير أو طويل المدى',
+          desc: 'باقات مرنة ليوم واحد، أسبوع أو عقود شهرية بأسعار تفضيلية للشركات والأفراد.',
+          details: 'سواء كنت بحاجة لسيارة ليوم واحد، لعطلة أسبوعية أو لعقد شهري مهني، نعد لك عرضاً مخصصاً يناسب ميزانيتك ومدتك.',
+          highlights: [
+            'إمكانية الكراء اليومي، الأسبوعي أو الشهري',
+            'أسعار تنافسية وتفضيلية للمدد الطويلة والشركات',
+            'إمكانية تمديد العقد بمرونة عبر واتساب'
+          ]
+        },
+        {
+          id: 'private-driver',
+          icon: 'driver',
+          title: 'سائق خاص عند الطلب',
+          desc: 'سائقون محترفون وموثوقون لتنقلاتك الرسمية، السياحية أو رحلات العمل.',
+          details: 'استفد من خدمة سائق محترف يتقن العربية والفرنسية لتنقلاتك الخاصة، اجتماعات العمل أو الجولات السياحية بكل راحة وأمان.',
+          highlights: [
+            'سائقون ذوو خبرة ومعرفة تامة بطرقات المغرب',
+            'التزام دقيق بالمواعيد وسرية تامة في التنقلات المهنية',
+            'برامج مخصصة لنصف يوم، يوم كامل أو رحلات سياحية'
+          ]
+        },
+        {
+          id: 'airport-transfer',
+          icon: 'plane',
+          title: 'التوصيل إلى المطار',
+          desc: 'استقبال وتسليم مباشر في مطارات المغرب الرئيسية بدون انتظار أو تعقيدات.',
+          details: 'نستقبلك مباشرة عند بوابة الوصول في مطارات مراكش، الدار البيضاء، أكادير، الرباط وطنجة لكي تنطلق بسيارتك فور وصولك.',
+          highlights: [
+            'تتبع توقيت الرحلة الجوية لتفادي أي انتظار',
+            'تسليم سريع للمفاتيح في موقف المطار',
+            'إمكانية إرجاع السيارة في المطار عند المغادرة'
+          ]
+        },
+        {
+          id: 'deliver-to-you',
+          icon: 'delivery',
+          title: 'توصيل السيارة إلى موقعك',
+          desc: 'نوصل السيارة إلى فندقك، منزلك أو مقر عملك في الوقت الذي يناسبك.',
+          details: 'وفر وقتك ودع فريقنا يوصل السيارة المجهزة إلى باب منزلك، الفندق أو مقر عملك في الموعد المحدد.',
+          highlights: [
+            'تغطية شاملة لمراكز المدن والفنادق ومحطات القطار',
+            'إتمام إجراءات العقد في عين المكان بسرعة وسهولة',
+            'مرونة في تحديد ساعة التسليم طوال الأسبوع'
+          ]
+        },
+        {
+          id: 'pickup-from-you',
+          icon: 'pickup',
+          title: 'استلام السيارة من موقعك',
+          desc: 'بعد انتهاء مدة الكراء، نستلم السيارة من موقعك بكل مرونة وراحة.',
+          details: 'لا داعي للتنقل إلى الوكالة عند نهاية رحلتك؛ يحضر مندوبنا لاستلام السيارة من عنوانك أو الفندق أو المطار.',
+          highlights: [
+            'معاينة سريعة وشفافة للسيارة عند الاستلام',
+            'إمكانية التسليم في مدينة مختلفة حسب الاتفاق المسبق',
+            'إنهاء العقد فوراً بدون إجراءات معقدة'
+          ]
+        }
+      ]
+    },
+    steps: {
+      title: 'كيف تتم عملية الحجز؟',
+      subtitle: 'خطوات بسيطة وسريعة',
+      items: [
+        {
+          num: 1,
+          icon: 'car',
+          title: 'اختر سيارتك',
+          desc: 'من أسطولنا المتنوع والمجهز'
+        },
+        {
+          num: 2,
+          icon: 'calendar',
+          title: 'حدد التواريخ ومكان الاستلام',
+          desc: 'اختر التاريخ والمدينة أو المطار'
+        },
+        {
+          num: 3,
+          icon: 'check',
+          title: 'أكد طلب الحجز',
+          desc: 'أرسل الطلب عبر واتساب في دقائق'
+        },
+        {
+          num: 4,
+          icon: 'key',
+          title: 'استلم السيارة وانطلق',
+          desc: 'تسليم سريع وبكل ثقة'
+        }
+      ]
+    },
+    cars: {
+      title: 'أسطول سياراتنا',
+      subtitle: 'مجموعة متنوعة تناسب جميع احتياجاتك',
+      indicativeNote: 'الأسعار المعروضة تقديرية للعرض ويتم تأكيدها عند التحقق من التوفر مع الوكالة.',
+      from: 'ابتداءً من',
+      perDay: 'درهم / اليوم',
+      estimatedFor: 'التقدير لـ {days} {unit}:',
+      bookNow: 'احجز الآن',
+      details: 'التفاصيل',
+      showAll: 'عرض جميع السيارات',
+      showSlider: 'العودة إلى العرض المختصر',
+      resetFilters: 'إعادة ضبط البحث',
+      empty: 'لا توجد سيارات مطابقة لهذا الفلتر حالياً.',
+      seatsLabel: 'مقاعد',
+      doorsLabel: 'أبواب',
+      acLabel: 'تكييف',
+      yearLabel: 'سنة الصنع',
+      depositLabel: 'الضمانة',
+      depositConfirm: 'تُحدد عند التأكيد',
+      weeklyFrom: 'أسبوعياً',
+      monthlyFrom: 'شهرياً',
+      conditionsBtn: 'شروط الكراء',
+      categories: {
+        economic: 'اقتصادية',
+        suv: 'SUV',
+        automatic: 'أوتوماتيك',
+        luxury: 'فاخرة'
+      },
+      transmissions: {
+        manual: 'يدوي',
+        automatic: 'أوتوماتيك'
+      },
+      fuels: {
+        diesel: 'ديزل',
+        petrol: 'بنزين'
+      }
+    },
+    why: {
+      title: 'لماذا تختارنا؟',
+      items: [
+        {
+          icon: 'sparkle',
+          title: 'سيارات حديثة ونظيفة',
+          desc: 'صيانة دورية وفحص شامل قبل كل تسليم لضمان راحتك وأمانك.'
+        },
+        {
+          icon: 'shield',
+          title: 'خيارات تأمين',
+          desc: 'تغطية تأمينية واضحة مع خيارات مرنة تناسب نوع رحلتك.'
+        },
+        {
+          icon: 'tag',
+          title: 'أسعار واضحة وشفافة',
+          desc: 'بدون رسوم خفية أو مفاجآت عند التسليم، مع حساب تقديري فوري.'
+        },
+        {
+          icon: 'headset',
+          title: 'خدمة العملاء',
+          desc: 'مرافقة واستجابة سريعة عبر الهاتف وواتساب طوال أيام الأسبوع.'
+        }
+      ]
+    },
+    testimonials: {
+      title: 'ماذا يقول عملاؤنا؟',
+      demoNote: 'أمثلة آراء تجريبية للعرض — يتم تعويضها بتقييمات العملاء الحقيقية للوكالة',
+      items: [
+        {
+          name: 'عميل تجريبي 1',
+          city: 'أكادير · مثال للعرض',
+          avatar: '/assets/images/avatar-1.svg',
+          quote: '«نموذج رأي تجريبي: سيارة نظيفة، استلام سريع في المطار وتواصل واضح قبل الوصول.»'
+        },
+        {
+          name: 'عميلة تجريبية 2',
+          city: 'مراكش · مثال للعرض',
+          avatar: '/assets/images/avatar-2.svg',
+          quote: '«نموذج رأي تجريبي: وضوح في الأسعار وحساب المدة مباشرة قبل إرسال الطلب عبر واتساب.»'
+        },
+        {
+          name: 'عميل تجريبي 3',
+          city: 'الدار البيضاء · مثال للعرض',
+          avatar: '/assets/images/avatar-3.svg',
+          quote: '«نموذج رأي تجريبي: خدمة تسليم في الوقت المحدد وسيارة مجهزة لرحلات العمل.»'
+        },
+        {
+          name: 'عميلة تجريبية 4',
+          city: 'طنجة · مثال للعرض',
+          avatar: '/assets/images/avatar-4.svg',
+          quote: '«نموذج رأي تجريبي: مرونة كبيرة في مكان الاستلام والإرجاع مع دعم متواصل.»'
+        }
+      ]
+    },
+    faq: {
+      title: 'الأسئلة الشائعة',
+      items: [
+        {
+          id: 'documents',
+          q: 'ما هي الوثائق المطلوبة لكراء سيارة؟',
+          a: 'تُطبق الوثائق والشروط المعتمدة لدى الوكالة عند تأكيد الحجز.'
+        },
+        {
+          id: 'airport',
+          q: 'هل يمكن استلام السيارة في المطار؟',
+          a: 'نعم، نوفر خدمة التسليم والاستلام في مطار مراكش، الدار البيضاء، أكادير وطنجة حسب الموعد المحدد في طلب الحجز.'
+        },
+        {
+          id: 'insurance',
+          q: 'هل يتوفر التأمين؟',
+          a: 'توضح تفاصيل التأمين وخياراته المعتمدة في عقد الكراء الخاص بالوكالة.'
+        },
+        {
+          id: 'extension',
+          q: 'هل يمكن تمديد مدة الكراء؟',
+          a: 'يخضع تمديد المدة لتأكيد التوفر المسبق لدى الوكالة قبل انتهاء العقد.'
+        },
+        {
+          id: 'cancellation',
+          q: 'كيف يمكن إلغاء أو تعديل الحجز؟',
+          a: 'تُطبق سياسة التعديل والإلغاء المعتمدة لدى الوكالة عند التواصل المسبق.'
+        },
+        {
+          id: 'payment',
+          q: 'ما هي طرق الأداء المتاحة؟',
+          a: 'تُحدد طرق الأداء المقبولة عند تأكيد طلب الحجز مع الوكالة.'
+        }
+      ]
+    },
+    finalCta: {
+      title: 'احجز سيارتك الآن',
+      subtitle: 'واستمتع بخدمة موثوقة، مرنة وبأسعار تنافسية',
+      whatsappLabel: 'تواصل عبر واتساب',
+      floatingLabel: 'واتساب مباشر',
+      callLabel: 'اتصل بنا',
+      or: 'أو'
+    },
+    location: {
+      title: 'موقع الوكالة وساعات العمل',
+      subtitle: 'تواصل معنا أو زر مقر الوكالة للاستعلام والاستلام',
+      demoBadge: '',
+      addressLabel: 'العنوان',
+      cityLabel: 'المدينة',
+      hoursLabel: 'أوقات العمل',
+      directionsBtn: 'الاتجاهات على الخريطة',
+      callBtn: 'اتصل بالوكالة',
+      whatsappBtn: 'واتساب الوكالة',
+      mapNotConfiguredTitle: '',
+      mapNotConfiguredDesc: ''
+    },
+    conditions: {
+      title: 'شروط الكراء',
+      subtitle: 'نقاط مرجعية خاصة بسياسة الوكالة',
+      templateNote: 'ملاحظة: تخضع هذه البنود للشروط الرسمية المعتمدة في عقد الكراء.',
+      buttonLabel: 'الاطلاع على شروط الكراء'
+    },
+    footer: {
+      description: 'شريكك الموثوق لكراء السيارات في المغرب بأسعار شفافة وأسطول حديث ومتجدد.',
+      quickLinks: 'روابط سريعة',
+      servicesTitle: 'خدماتنا',
+      contactTitle: 'معلومات الاتصال',
+      hoursTitle: 'أوقات العمل',
+      conditionsLink: 'شروط الكراء',
+      legalNotice: 'الشروط القانونية',
+      privacyPolicy: 'سياسة الخصوصية',
+      copyright: '© {year} {brand} — جميع الحقوق محفوظة'
+    },
+    modal: {
+      includedFeatures: 'المميزات المشمولة',
+      estimateTitle: 'حساب السعر التقديري',
+      disclaimer: 'هذا تقدير أولي فقط؛ يتم إرسال طلب الحجز عبر واتساب لتأكيد توفر السيارة من طرف الوكالة.',
+      sendWhatsapp: 'إرسال طلب الحجز عبر واتساب',
+      durationPrefix: 'المدة المقدرة:',
+      basePriceLabel: 'التكلفة الأساسية:',
+      deliveryFeeLabel: 'رسوم التوصيل:',
+      extrasTitle: 'إضافات اختيارية:',
+      totalLabel: 'المجموع التقديري:',
+      invalidDates: 'يرجى اختيار تاريخ نهاية بعد تاريخ البداية.'
+    },
+    units: {
+      day: 'يوم',
+      days: 'أيام'
+    },
+    legal: {
+      termsTitle: 'الشروط القانونية (نموذج)',
+      termsBody: [
+        'هذا الموقع نموذج عرض احترافي لوكالة كراء السيارات في المغرب. جميع الأسعار والمواصفات الظاهرة قابلة للتعديل من ملف الإعدادات حسب شروط الوكالة.',
+        'إرسال رسالة عبر واتساب يُعتبر طلب حجز مبدئي ولا يُعد تأكيداً نهائياً إلا بعد رد الوكالة وتأكيد توفر المركبة.'
+      ],
+      privacyTitle: 'سياسة الخصوصية (نموذج)',
+      privacyBody: [
+        'لا يقوم هذا الموقع الثابت بتخزين بياناتك الشخصية على خوادم خارجية؛ تُستخدم التواريخ والاختيارات فقط لحساب السعر التقديري وإعداد رسالة الحجز الموجهة إلى واتساب الوكالة.',
+        'يمكن للوكالة تحديث هذا النص بمعلومات السجل التجاري وسياسة حماية المعطيات الخاصة بها قبل النشر.'
+      ]
+    }
+  },
+
+  fr: {
+    meta: {
+      title: 'Ta3n Kira2 Sayarat — Location de voitures au Maroc en toute confiance',
+      description: 'Location de voitures modernes au Maroc : tarifs transparents en MAD, assurance claire, livraison aéroport et demande de réservation via WhatsApp.'
+    },
+    a11y: {
+      skipToContent: 'Aller au contenu principal'
+    },
+    nav: {
+      home: 'Accueil',
+      cars: 'Véhicules',
+      services: 'Services',
+      advantages: 'Avantages',
+      faq: 'FAQ',
+      bookNow: 'Réserver'
+    },
+    hero: {
+      title: 'Louez votre voiture en toute confiance',
+      subtitle: 'Véhicules récents, services complets et tarifs compétitifs partout au Maroc',
+      feat1: 'Réservation rapide et flexible',
+      feat2: "Options d'assurance claires",
+      feat3: 'Service client réactif'
+    },
+    booking: {
+      cardTitle: 'Réservez votre voiture',
+      pickupLocation: 'Lieu de prise en charge',
+      returnLocation: 'Lieu de retour',
+      startDate: 'Date de début',
+      endDate: 'Date de fin',
+      pickupTime: 'Heure de récupération',
+      returnTime: 'Heure de retour',
+      vehicleType: 'Type de véhicule',
+      searchBtn: 'Rechercher une voiture',
+      errorInvalidDates: 'La date et l’heure de retour doivent être postérieures à celles de départ.',
+      errorPastDate: 'La date de départ ne peut pas être antérieure à aujourd’hui.',
+      errorMissingFields: 'Veuillez renseigner tous les champs obligatoires.',
+      whatsappUnconfigured: 'La réservation directe via WhatsApp n’est pas encore activée ; veuillez utiliser nos coordonnées dès qu’elles sont disponibles.',
+      searchSuccess: 'Tarifs estimatifs mis à jour pour {days} {unit} selon vos dates.',
+      moreOptions: 'Options supplémentaires',
+      fewerOptions: 'Masquer les options'
+    },
+    filters: {
+      all: 'Toutes les voitures',
+      economic: 'Économique',
+      suv: 'SUV',
+      automatic: 'Automatique',
+      luxury: 'Luxe'
+    },
+    services: {
+      title: 'Nos services',
+      subtitle: 'Des solutions flexibles adaptées à vos déplacements au Maroc',
+      askWhatsapp: 'Demander sur WhatsApp',
+      detailsBtn: 'Voir les détails',
+      showMore: 'Voir plus de services',
+      showLess: 'Masquer les services supplémentaires',
+      includedTitle: 'Ce qui est inclus :',
+      cityLabel: 'Ville ou aéroport (optionnel)',
+      notesLabel: 'Précisions complémentaires (optionnel)',
+      notesPlaceholder: 'Ex. : numéro de vol, nom d’hôtel ou durée souhaitée...',
+      modalCta: 'Envoyer une demande personnalisée sur WhatsApp',
+      items: [
+        {
+          id: 'car-rental',
+          icon: 'car',
+          title: 'Location de voitures',
+          desc: 'Une flotte récente de citadines économiques, familiales, SUV et berlines.',
+          details: 'Profitez d’un parc automobile régulièrement renouvelé et contrôlé avant chaque remise de clés, adapté aux trajets urbains comme aux longs voyages à travers le Maroc.',
+          highlights: [
+            'Citadines économiques, SUV familiaux et berlines automatiques',
+            'Entretien complet et nettoyage soigné avant chaque départ',
+            'Assurance de base incluse avec options complémentaires claires'
+          ]
+        },
+        {
+          id: 'short-long',
+          icon: 'calendar',
+          title: 'Location courte et longue durée',
+          desc: 'Formules souples à la journée, à la semaine ou au mois avec tarifs dégressifs.',
+          details: 'Que ce soit pour une journée, un séjour touristique ou un contrat mensuel d’entreprise, nous adaptons nos formules à votre durée réelle.',
+          highlights: [
+            'Location flexible dès 1 journée ou sur plusieurs mois',
+            'Conditions préférentielles pour séjours prolongés et professionnels',
+            'Prolongation simple par message WhatsApp avant échéance'
+          ]
+        },
+        {
+          id: 'private-driver',
+          icon: 'driver',
+          title: 'Chauffeur privé sur demande',
+          desc: 'Chauffeurs expérimentés et ponctuels pour vos trajets professionnels ou touristiques.',
+          details: 'Déplacez-vous en toute sérénité avec un chauffeur professionnel bilingue (arabe/français) pour vos rendez-vous d’affaires, transferts inter-villes ou excursions.',
+          highlights: [
+            'Chauffeurs courtois, ponctuels et familiers des axes routiers marocains',
+            'Discrétion et ponctualité pour vos déplacements professionnels',
+            'Mise à disposition à la demi-journée, à la journée ou sur mesure'
+          ]
+        },
+        {
+          id: 'airport-transfer',
+          icon: 'plane',
+          title: 'Transfert aéroport',
+          desc: 'Accueil et remise directe aux principaux aéroports du Maroc sans attente.',
+          details: 'Notre équipe vous accueille directement à l’aéroport (Marrakech, Casablanca, Agadir, Rabat ou Tanger) afin de prendre la route sans attente.',
+          highlights: [
+            'Suivi des horaires d’arrivée de votre vol',
+            'Remise rapide du véhicule directement au parking aéroportuaire',
+            'Possibilité de restitution à l’aéroport avant votre vol retour'
+          ]
+        },
+        {
+          id: 'deliver-to-you',
+          icon: 'delivery',
+          title: 'Livraison du véhicule',
+          desc: 'Livraison de votre voiture directement à votre hôtel, domicile ou bureau.',
+          details: 'Gagnez du temps : nous livrons le véhicule préparé directement à votre hôtel, riad, domicile ou lieu de travail à l’heure convenue.',
+          highlights: [
+            'Livraison en centre-ville, hôtels et gares ferroviaires',
+            'Finalisation rapide du contrat sur place',
+            'Créneaux horaires flexibles 7j/7'
+          ]
+        },
+        {
+          id: 'pickup-from-you',
+          icon: 'pickup',
+          title: 'Récupération du véhicule',
+          desc: 'En fin de location, notre équipe récupère le véhicule à l’adresse convenue.',
+          details: 'À la fin de votre location, évitez tout déplacement supplémentaire : un agent récupère le véhicule à votre hôtel, adresse ou aéroport.',
+          highlights: [
+            'État des lieux rapide et transparent lors de la restitution',
+            'Option de retour dans une autre ville sur demande préalable',
+            'Clôture simple et immédiate du dossier'
+          ]
+        }
+      ]
+    },
+    steps: {
+      title: 'Comment réserver ?',
+      subtitle: 'Un processus simple en 4 étapes',
+      items: [
+        {
+          num: 1,
+          icon: 'car',
+          title: 'Choisissez votre voiture',
+          desc: 'Parmi notre flotte vérifiée'
+        },
+        {
+          num: 2,
+          icon: 'calendar',
+          title: 'Définissez dates et lieu',
+          desc: 'Ville, hôtel ou aéroport'
+        },
+        {
+          num: 3,
+          icon: 'check',
+          title: 'Confirmez la demande',
+          desc: 'Envoi instantané via WhatsApp'
+        },
+        {
+          num: 4,
+          icon: 'key',
+          title: 'Récupérez et partez',
+          desc: 'Remise rapide des clés'
+        }
+      ]
+    },
+    cars: {
+      title: 'Notre flotte de véhicules',
+      subtitle: 'Une gamme variée adaptée à chaque trajet',
+      indicativeNote: 'Tarifs indicatifs de démonstration confirmés selon disponibilité par l’agence.',
+      from: 'À partir de',
+      perDay: 'MAD / jour',
+      estimatedFor: 'Estimatif pour {days} {unit} :',
+      bookNow: 'Réserver',
+      details: 'Détails',
+      showAll: 'Voir toutes les voitures',
+      showSlider: 'Vue carrousel',
+      resetFilters: 'Réinitialiser',
+      empty: 'Aucun véhicule ne correspond à ce filtre pour le moment.',
+      seatsLabel: 'places',
+      doorsLabel: 'portes',
+      acLabel: 'Clim',
+      yearLabel: 'Année',
+      depositLabel: 'Caution',
+      depositConfirm: 'À confirmer',
+      weeklyFrom: 'Semaine',
+      monthlyFrom: 'Mois',
+      conditionsBtn: 'Conditions de location',
+      categories: {
+        economic: 'Économique',
+        suv: 'SUV',
+        automatic: 'Automatique',
+        luxury: 'Luxe'
+      },
+      transmissions: {
+        manual: 'Manuelle',
+        automatic: 'Automatique'
+      },
+      fuels: {
+        diesel: 'Diesel',
+        petrol: 'Essence'
+      }
+    },
+    why: {
+      title: 'Pourquoi nous choisir ?',
+      items: [
+        {
+          icon: 'sparkle',
+          title: 'Véhicules récents et propres',
+          desc: 'Entretien rigoureux et contrôle complet avant chaque remise des clés.'
+        },
+        {
+          icon: 'shield',
+          title: "Options d'assurance",
+          desc: 'Couverture claire et formules adaptées pour conduire l’esprit tranquille.'
+        },
+        {
+          icon: 'tag',
+          title: 'Tarifs clairs et transparents',
+          desc: 'Aucun frais caché à la livraison, avec estimation immédiate en MAD.'
+        },
+        {
+          icon: 'headset',
+          title: 'Service client disponible',
+          desc: 'Assistance et réponse rapide par téléphone et WhatsApp 7j/7.'
+        }
+      ]
+    },
+    testimonials: {
+      title: 'Ce que disent nos clients',
+      demoNote: 'Exemples de démonstration — à remplacer par les véritables avis clients de votre agence',
+      items: [
+        {
+          name: 'Client Démo 1',
+          city: 'Agadir · Exemple',
+          avatar: '/assets/images/avatar-1.svg',
+          quote: '« Exemple de démonstration : véhicule propre, remise rapide à l’aéroport et communication fluide. »'
+        },
+        {
+          name: 'Cliente Démo 2',
+          city: 'Marrakech · Exemple',
+          avatar: '/assets/images/avatar-2.svg',
+          quote: '« Exemple de démonstration : tarification claire en MAD et calcul du séjour avant envoi WhatsApp. »'
+        },
+        {
+          name: 'Client Démo 3',
+          city: 'Casablanca · Exemple',
+          avatar: '/assets/images/avatar-3.svg',
+          quote: '« Exemple de démonstration : ponctualité lors de la livraison et véhicule très bien entretenu. »'
+        },
+        {
+          name: 'Cliente Démo 4',
+          city: 'Tanger · Exemple',
+          avatar: '/assets/images/avatar-4.svg',
+          quote: '« Exemple de démonstration : grande flexibilité pour la prise en charge et le retour. »'
+        }
+      ]
+    },
+    faq: {
+      title: 'Questions fréquentes',
+      items: [
+        {
+          id: 'documents',
+          q: 'Quels documents sont nécessaires pour louer une voiture ?',
+          a: 'Les pièces requises et modalités dépendent des conditions commerciales configurées par l’agence.'
+        },
+        {
+          id: 'airport',
+          q: 'Peut-on récupérer la voiture à l’aéroport ?',
+          a: 'Oui, nous organisons la livraison et la récupération aux principaux aéroports du Maroc selon l’horaire indiqué dans votre demande.'
+        },
+        {
+          id: 'insurance',
+          q: 'L’assurance est-elle incluse ?',
+          a: 'Les modalités d’assurance et options complémentaires sont précisées selon les conditions de l’agence.'
+        },
+        {
+          id: 'extension',
+          q: 'Est-il possible de prolonger la durée de location ?',
+          a: 'La prolongation reste soumise à l’accord préalable de l’agence selon la disponibilité du véhicule.'
+        },
+        {
+          id: 'cancellation',
+          q: 'Comment annuler ou modifier une réservation ?',
+          a: 'Les conditions de modification et d’annulation s’appliquent selon la politique définie par l’agence.'
+        },
+        {
+          id: 'payment',
+          q: 'Quels moyens de paiement sont acceptés ?',
+          a: 'Les modes de règlement acceptés sont confirmés directement avec l’agence lors de la validation de votre demande.'
+        }
+      ]
+    },
+    finalCta: {
+      title: 'Réservez votre voiture maintenant',
+      subtitle: 'Profitez d’un service fiable, flexible et à tarifs compétitifs',
+      whatsappLabel: 'Contacter sur WhatsApp',
+      floatingLabel: 'WhatsApp',
+      callLabel: 'Appelez-nous',
+      or: 'ou'
+    },
+    location: {
+      title: 'Localisation de l’agence',
+      subtitle: 'Retrouvez nos coordonnées, horaires et itinéraire d’accès',
+      demoBadge: '',
+      addressLabel: 'Adresse',
+      cityLabel: 'Ville',
+      hoursLabel: 'Horaires d’ouverture',
+      directionsBtn: 'Itinéraire',
+      callBtn: 'Appeler',
+      whatsappBtn: 'WhatsApp',
+      mapNotConfiguredTitle: '',
+      mapNotConfiguredDesc: ''
+    },
+    conditions: {
+      title: 'Conditions de location',
+      subtitle: 'Conditions applicables selon la politique de l’agence',
+      templateNote: 'Note : ces conditions restent indicatives jusqu’à confirmation contractuelle avec l’agence.',
+      buttonLabel: 'Consulter les conditions de location'
+    },
+    footer: {
+      description: 'Votre partenaire de confiance pour la location de voitures au Maroc avec une flotte moderne et des tarifs clairs.',
+      quickLinks: 'Liens rapides',
+      servicesTitle: 'Nos services',
+      contactTitle: 'Coordonnées',
+      hoursTitle: 'Horaires',
+      conditionsLink: 'Conditions de location',
+      legalNotice: 'Mentions légales',
+      privacyPolicy: 'Politique de confidentialité',
+      copyright: '© {year} {brand} — Tous droits réservés'
+    },
+    modal: {
+      includedFeatures: 'Équipements inclus',
+      estimateTitle: 'Calcul du tarif estimatif',
+      disclaimer: 'Estimation indicative uniquement : la demande est transmise sur WhatsApp à l’agence pour confirmation de disponibilité.',
+      sendWhatsapp: 'Envoyer la demande sur WhatsApp',
+      durationPrefix: 'Durée estimée :',
+      basePriceLabel: 'Tarif véhicule :',
+      deliveryFeeLabel: 'Frais de livraison :',
+      extrasTitle: 'Suppléments facultatifs :',
+      totalLabel: 'Total estimé :',
+      invalidDates: 'La date de retour doit être postérieure à la date de départ.'
+    },
+    units: {
+      day: 'jour',
+      days: 'jours'
+    },
+    legal: {
+      termsTitle: 'Mentions légales',
+      termsBody: [
+        'Ce site présente l’offre de location de voitures au Maroc. Les tarifs et disponibilités sont confirmés par l’agence lors de la prise de contact.',
+        'L’envoi d’une demande constitue une demande de disponibilité et non une confirmation automatique.'
+      ],
+      privacyTitle: 'Politique de confidentialité',
+      privacyBody: [
+        'Ce site statique ne collecte ni ne stocke de données personnelles sur un serveur tiers. Vos choix servent uniquement à préparer votre demande de réservation.',
+        'Les préférences d’affichage linguistique sont conservées localement dans votre navigateur.'
+      ]
+    }
+  }
+};

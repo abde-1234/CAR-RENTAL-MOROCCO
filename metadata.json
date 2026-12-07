@@ -1,0 +1,6 @@
+{
+  "name": "Ta3n Kira2 Sayarat — Car Rental Morocco",
+  "description": "Site professionnel de location de voitures au Maroc (AR/FR) avec réservation, calcul de tarif et demande WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
