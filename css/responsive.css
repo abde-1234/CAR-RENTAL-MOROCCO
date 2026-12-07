@@ -36,6 +36,26 @@
 }
 
 @media (max-width: 1120px) {
+  .brand-logo img {
+    height: 35px;
+    max-width: 166px;
+  }
+
+  .nav-link {
+    padding: 7px 10px;
+    font-size: 0.85rem;
+  }
+
+  .lang-btn {
+    padding: 5px 7px;
+    font-size: 0.72rem;
+  }
+
+  .btn-whatsapp-header {
+    padding: 7px 13px;
+    font-size: 0.83rem;
+  }
+
   .booking-grid-extras {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -46,6 +66,19 @@
 }
 
 @media (max-width: 960px) {
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-height: 62px;
+  }
+
+  .brand-logo img {
+    height: 33px;
+    max-width: 152px;
+  }
+
   .main-nav {
     display: none;
   }
@@ -129,47 +162,59 @@
     text-align: center;
   }
 
-  /* 02 — Header Mobile Compact fidèle à la maquette */
+  /* 02 — Header Mobile Premium (60–68 px, logo + sélecteur + CTA + hamburger) */
   .header-inner {
-    min-height: 48px;
+    min-height: 62px;
     gap: 6px;
-    direction: inherit;
   }
 
   .brand-logo img {
-    height: 24px;
+    height: 29px;
+    max-width: 132px;
   }
 
   .header-actions {
-    gap: 5px;
+    gap: 6px;
   }
 
   .lang-switch {
-    min-height: 32px;
-    padding: 3px 7px;
-    font-size: 0.7rem;
+    padding: 2px;
+    gap: 1px;
+  }
+
+  .lang-btn {
+    padding: 5px 6px;
+    min-height: 24px;
+    font-size: 0.68rem;
   }
 
   .btn-whatsapp-header {
-    padding: 4px 10px;
+    padding: 6px 10px;
     min-height: 32px;
-    font-size: 0.72rem;
+    font-size: 0.74rem;
     gap: 4px;
   }
 
   .btn-whatsapp-header .icon-wa {
-    width: 13px;
-    height: 13px;
+    width: 14px;
+    height: 14px;
+  }
+
+  .mobile-wa-btn {
+    padding: 8px 16px;
+    min-height: 44px;
+    font-size: 0.88rem;
   }
 
   .hamburger-btn {
-    width: 32px;
-    height: 32px;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
   }
 
   .hamburger-btn svg {
-    width: 17px;
-    height: 17px;
+    width: 18px;
+    height: 18px;
   }
 
   /* 03 — Hero Mobile Côte à Côte fidèle à la maquette : texte à gauche + SUV + Koutoubia à droite */
@@ -316,7 +361,7 @@
   }
 
   .pill-value-display {
-    font-size: 0.67rem;
+    font-size: 0.64rem;
   }
 
   .select-chevron-icon {
@@ -1022,16 +1067,54 @@
   }
 }
 
-/* Très petits écrans (< 360px) : fallback ultra-lisible sans compression tout en gardant la route horizontale */
-@media (max-width: 359px) {
-  .brand-logo img {
-    height: 22px;
+/* Très petits écrans (< 375px) : bouton WhatsApp compact icône seule dans le header */
+@media (max-width: 374px) {
+  .header-inner {
+    min-height: 60px;
+    gap: 4px;
   }
 
-  .btn-whatsapp-header {
-    padding: 4px 8px;
-    font-size: 0.68rem;
+  .brand-logo img {
+    height: 25px;
+    max-width: 112px;
   }
+
+  .header-actions {
+    gap: 4px;
+  }
+
+  .lang-btn {
+    padding: 4px 5px;
+    min-height: 22px;
+    font-size: 0.64rem;
+  }
+
+  #header-whatsapp-cta {
+    width: 32px;
+    height: 32px;
+    min-height: 32px;
+    padding: 0;
+    border-radius: 50%;
+    justify-content: center;
+  }
+
+  #header-whatsapp-cta .wa-btn-label {
+    display: none;
+  }
+
+  #header-whatsapp-cta .icon-wa {
+    width: 16px;
+    height: 16px;
+  }
+
+  .hamburger-btn {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* Très petits écrans (< 360px) : fallback ultra-lisible sans compression tout en gardant la route horizontale */
+@media (max-width: 359px) {
 
   .hero-content {
     max-width: 58%;

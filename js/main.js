@@ -21,13 +21,13 @@ const LANG_STORAGE_KEY = 'ta3n_lang';
 function getStoredLanguage() {
   try {
     const saved = window.localStorage.getItem(LANG_STORAGE_KEY);
-    if (saved === 'ar' || saved === 'fr') {
+    if (saved === 'en' || saved === 'fr' || saved === 'ar') {
       return saved;
     }
   } catch (_) {
     // Ignore storage access restrictions
   }
-  return AGENCY_CONFIG.defaultLanguage || 'ar';
+  return AGENCY_CONFIG.defaultLanguage || 'en';
 }
 
 function saveLanguage(lang) {
@@ -74,25 +74,30 @@ const state = {
 };
 
 const ICONS = {
-  car: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l2.2-5.4A2 2 0 0 1 8.1 6.4h7.8a2 2 0 0 1 1.9 1.2L20 13v4a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H7v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-4Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="7.5" cy="13.2" r="1.1" fill="currentColor"/><circle cx="16.5" cy="13.2" r="1.1" fill="currentColor"/></svg>`,
-  calendar: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.9"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-  driver: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.9"/><path d="M5 20a7 7 0 0 1 14 0" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M8.5 5.5h7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>`,
-  plane: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`,
-  delivery: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s6-5.3 6-10.2A6 6 0 1 0 6 10.8C6 15.7 12 21 12 21Z" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="10.5" r="2.2" fill="currentColor"/></svg>`,
-  pickup: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h11M11 7l5 5-5 5M20 5v14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-  check: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.9"/><path d="M8.5 12.2l2.4 2.4 4.8-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-  key: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="8" cy="14" r="4" stroke="currentColor" stroke-width="1.9"/><path d="M11.2 11.2L19 3.5M16 6.5l2.5 2.5M14 8.5l2 2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>`,
-  seats: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="7" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M4 19a5 5 0 0 1 10 0M16 11a2.5 2.5 0 1 0 0-5M17 14a4 4 0 0 1 3 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
-  doors: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 20V6a2 2 0 0 1 2-2h7l5 5v11H5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 12h14M10 15h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
-  gear: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="6" r="2" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="6" r="2" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="18" r="2" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="18" r="2" stroke="currentColor" stroke-width="1.8"/><path d="M6 8v8M12 8v8M18 8v4H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
-  fuel: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 20V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15M3 20h14M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-2.5-2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-  ac: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
-  shield: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  car: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 13l2.2-5.4A2 2 0 0 1 8.1 6.4h7.8a2 2 0 0 1 1.9 1.2L20 13v4a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H7v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-4Z" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"/><circle cx="7.5" cy="13.2" r="1.1" fill="currentColor"/><circle cx="16.5" cy="13.2" r="1.1" fill="currentColor"/></svg>`,
+  calendar: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="3" stroke="currentColor" stroke-width="1.85"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M9 14.5l2 2 4-4" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  driver: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.85"/><path d="M5 20a7 7 0 0 1 14 0" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/><path d="M8.5 5.5h7" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/></svg>`,
+  plane: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5Z" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"/></svg>`,
+  delivery: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 1 0 5 9.5C5 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.85"/></svg>`,
+  pickup: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h11M11 7l5 5-5 5M20 5v14" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  check: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.85"/><path d="M8.5 12.2l2.4 2.4 4.8-5" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  key: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="8" cy="14" r="4" stroke="currentColor" stroke-width="1.85"/><path d="M11.2 11.2L19 3.5M16 6.5l2.5 2.5M14 8.5l2 2" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/></svg>`,
+  seats: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="7.5" r="3" stroke="currentColor" stroke-width="1.85"/><path d="M4 19.5a5 5 0 0 1 10 0M16.5 11a2.5 2.5 0 1 0 0-5M17.5 14a4 4 0 0 1 3 4.5" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/></svg>`,
+  doors: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 20V6a2 2 0 0 1 2-2h7l5 5v11H5Z" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"/><path d="M5 12h14M10 15h2.5" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/></svg>`,
+  gear: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="2" stroke="currentColor" stroke-width="1.85"/><circle cx="12" cy="6" r="2" stroke="currentColor" stroke-width="1.85"/><circle cx="18" cy="6" r="2" stroke="currentColor" stroke-width="1.85"/><circle cx="6" cy="18" r="2" stroke="currentColor" stroke-width="1.85"/><circle cx="12" cy="18" r="2" stroke="currentColor" stroke-width="1.85"/><path d="M6 8v8M12 8v8M18 8v4H6" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  fuel: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 20V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15M3 20h14M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-2.5-2.5" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  ac: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/></svg>`,
+  luggage: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2.5" stroke="currentColor" stroke-width="1.85"/><path d="M9 8V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V8M9 12v4M15 12v4" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/></svg>`,
+  shield: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
   star: `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.8l2.5 5.1 5.6.8-4 3.9.9 5.6L10 14.6l-5 2.6.9-5.6-4-3.9 5.6-.8L10 1.8Z"/></svg>`,
+  menu: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`,
+  search: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`,
+  arrow: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  close: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`,
   whatsapp: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.28-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.13.65-.08.18-.21.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/></svg>`,
-  phone: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.9Z" stroke="currentColor" stroke-width="1.8"/></svg>`,
-  mail: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
-  instagram: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>`,
+  phone: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.9Z" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  mail: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.85"/><path d="M3 7.5l9 5.8 9-5.8" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  instagram: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.85"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.85"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>`,
   facebook: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21h3.1Z"/></svg>`,
   tiktok: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.3 0 .59.04.86.12V9.4a6.33 6.33 0 0 0-.86-.06A6.34 6.34 0 0 0 3.15 15.7a6.34 6.34 0 0 0 10.86 4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-.19-4.56Z"/></svg>`
 };
@@ -273,7 +278,9 @@ function applyThemeAndBranding() {
   const footerDesc = document.getElementById('footer-brand-desc');
   if (footerDesc) {
     footerDesc.textContent =
-      branding.footerDescription?.[state.lang] || TRANSLATIONS[state.lang].footer.description;
+      branding.footerDescription?.[state.lang] ||
+      branding.footerDescription?.en ||
+      TRANSLATIONS[state.lang].footer.description;
   }
 }
 
@@ -367,7 +374,7 @@ function populateSelects() {
   const vehicleTypeSel = document.getElementById('vehicle-type');
 
   const locationOptions = AGENCY_CONFIG.locations
-    .map((loc) => `<option value="${loc.id}">${loc[lang] || loc.fr}</option>`)
+    .map((loc) => `<option value="${loc.id}">${loc[lang] || loc.en || loc.fr}</option>`)
     .join('');
 
   pickupSel.innerHTML = locationOptions;
@@ -488,6 +495,11 @@ function applyStaticTranslations() {
   if (ogTitle) {
     ogTitle.setAttribute('content', document.title);
   }
+  const ogLocale = document.querySelector('meta[property="og:locale"]');
+  if (ogLocale) {
+    const localeMap = { en: 'en_US', fr: 'fr_MA', ar: 'ar_MA' };
+    ogLocale.setAttribute('content', localeMap[lang] || 'en_US');
+  }
 
   applyThemeAndBranding();
 
@@ -502,9 +514,16 @@ function applyStaticTranslations() {
   syncBookingExtrasToggleUI();
   syncBookingPillDisplays();
 
-  document.querySelectorAll('[data-lang-option]').forEach((badge) => {
-    badge.classList.toggle('is-selected', badge.getAttribute('data-lang-option') === lang);
+  document.querySelectorAll('[data-lang-option]').forEach((btn) => {
+    const isSelected = btn.getAttribute('data-lang-option') === lang;
+    btn.classList.toggle('is-selected', isSelected);
+    btn.setAttribute('aria-pressed', String(isSelected));
   });
+
+  const headerWaBtn = document.getElementById('header-whatsapp-cta');
+  if (headerWaBtn) {
+    headerWaBtn.setAttribute('aria-label', t.nav.bookNow);
+  }
 
   const waConfigured = isWhatsAppConfigured();
   const waWarningEl = document.getElementById('booking-wa-warning');
@@ -574,8 +593,8 @@ function syncFloatingWhatsAppVisibility() {
 }
 
 function renderServiceCard(service, lang, t) {
-  const title = service.title?.[lang] || service.title?.fr || '';
-  const desc = service.description?.[lang] || service.description?.fr || '';
+  const title = service.title?.[lang] || service.title?.en || service.title?.fr || '';
+  const desc = service.description?.[lang] || service.description?.en || service.description?.fr || '';
   const waUrl = buildServiceWhatsAppUrl(service, lang);
   const waAria = `${title} — ${t.services.askWhatsapp}`;
   const waAttrs = waUrl
@@ -1023,7 +1042,7 @@ function renderFooter() {
 
   const servicesList = document.getElementById('footer-services-list');
   servicesList.innerHTML = getActiveServices()
-    .map((s) => `<li><a href="#services">${s.title?.[lang] || s.title?.fr || ''}</a></li>`)
+    .map((s) => `<li><a href="#services">${s.title?.[lang] || s.title?.en || s.title?.fr || ''}</a></li>`)
     .join('');
 
   const contactCol = document.getElementById('footer-contact-col');
@@ -1132,7 +1151,7 @@ function updateCarModalContent() {
 
   const descEl = document.getElementById('modal-car-desc');
   if (descEl) {
-    const descText = car.description?.[lang] || '';
+    const descText = car.description?.[lang] || car.description?.en || '';
     descEl.textContent = descText;
     descEl.hidden = !descText;
   }
@@ -1155,7 +1174,7 @@ function updateCarModalContent() {
 
   document.getElementById('modal-car-specs').innerHTML = specBoxes.join('');
 
-  document.getElementById('modal-car-features').innerHTML = (car.features[lang] || [])
+  document.getElementById('modal-car-features').innerHTML = (car.features?.[lang] || car.features?.en || [])
     .map((feat) => `<li>${ICONS.check}<span>${feat}</span></li>`)
     .join('');
 
@@ -1173,7 +1192,7 @@ function updateCarModalContent() {
           return `
             <label class="modal-extra-chip">
               <input type="checkbox" value="${ex.id}" data-modal-extra ${checked} />
-              <span>${ex.label?.[lang] || ex.label?.fr || ex.id} (+${ex.pricePerDay} ${currency}/${t.units.day})</span>
+              <span>${ex.label?.[lang] || ex.label?.en || ex.label?.fr || ex.id} (+${ex.pricePerDay} ${currency}/${t.units.day})</span>
             </label>
           `;
         })
@@ -1285,9 +1304,9 @@ function updateServiceModalContent() {
   const service = AGENCY_SERVICES.find((s) => s.id === state.activeServiceId);
   if (!service) return;
 
-  const title = service.title?.[lang] || service.title?.fr || '';
-  const desc = service.details?.[lang] || service.description?.[lang] || '';
-  const highlights = service.highlights?.[lang] || [];
+  const title = service.title?.[lang] || service.title?.en || service.title?.fr || '';
+  const desc = service.details?.[lang] || service.description?.[lang] || service.details?.en || service.description?.en || '';
+  const highlights = service.highlights?.[lang] || service.highlights?.en || [];
 
   document.getElementById('service-modal-icon').innerHTML = SERVICE_ICONS[service.icon] || SERVICE_ICONS.car;
   document.getElementById('service-modal-title').textContent = title;
@@ -1380,8 +1399,8 @@ function openConditionsModal() {
       .map(
         (item) => `
         <div class="conditions-row">
-          <dt>${item.label?.[lang] || item.label?.fr || ''}</dt>
-          <dd>${item.value?.[lang] || item.value?.fr || ''}</dd>
+          <dt>${item.label?.[lang] || item.label?.en || item.label?.fr || ''}</dt>
+          <dd>${item.value?.[lang] || item.value?.en || item.value?.fr || ''}</dd>
         </div>
       `
       )
@@ -1535,6 +1554,11 @@ function setupScrollSpy() {
     .filter(Boolean);
 
   function updateActiveNav() {
+    const siteHeader = document.getElementById('site-header');
+    if (siteHeader) {
+      siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
+    }
+
     const scrollPos = window.scrollY + 140;
     let currentId = 'hero';
     for (const sec of sections) {
@@ -1661,18 +1685,22 @@ function bindEvents() {
     }
   });
 
-  document.getElementById('lang-toggle').addEventListener('click', () => {
-    state.lang = state.lang === 'ar' ? 'fr' : 'ar';
-    saveLanguage(state.lang);
-    renderAll();
-    const feedback = document.getElementById('booking-feedback');
-    if (state.hasActiveSearch && !feedback.hidden) {
-      feedback.textContent = formatWithUnit(
-        TRANSLATIONS[state.lang].booking.searchSuccess,
-        state.rentalDays,
-        TRANSLATIONS[state.lang]
-      );
-    }
+  document.querySelectorAll('#lang-switch [data-lang-option]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const targetLang = btn.getAttribute('data-lang-option');
+      if (!targetLang || targetLang === state.lang) return;
+      state.lang = targetLang;
+      saveLanguage(state.lang);
+      renderAll();
+      const feedback = document.getElementById('booking-feedback');
+      if (state.hasActiveSearch && !feedback.hidden) {
+        feedback.textContent = formatWithUnit(
+          TRANSLATIONS[state.lang].booking.searchSuccess,
+          state.rentalDays,
+          TRANSLATIONS[state.lang]
+        );
+      }
+    });
   });
 
   const mobileBtn = document.getElementById('mobile-menu-btn');

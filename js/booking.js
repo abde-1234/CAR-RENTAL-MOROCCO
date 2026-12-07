@@ -58,7 +58,7 @@ export function isTextConfigured(value) {
   if (typeof value !== 'string') return false;
   const trimmed = value.trim();
   if (!trimmed) return false;
-  return !/js\/config\.js|نموذج عرض|à compléter|à définir|تُحدد من الإعدادات/i.test(trimmed);
+  return !/js\/config\.js|نموذج عرض|à compléter|à définir|to be completed|تُحدد من الإعدادات/i.test(trimmed);
 }
 
 /**
@@ -138,7 +138,7 @@ export function getLocationLabel(locationId, lang) {
   if (!found) {
     return locationId || '-';
   }
-  return found[lang] || found.fr;
+  return found[lang] || found.en || found.fr;
 }
 
 /**
@@ -160,16 +160,17 @@ export function buildBookingWhatsAppUrl({
     return null;
   }
 
-  const t = TRANSLATIONS[lang];
-  const pickupLabel = getLocationLabel(pickupLocation, lang);
-  const returnLabel = getLocationLabel(returnLocation || pickupLocation, lang);
+  const resolvedLang = TRANSLATIONS[lang] ? lang : 'en';
+  const t = TRANSLATIONS[resolvedLang];
+  const pickupLabel = getLocationLabel(pickupLocation, resolvedLang);
+  const returnLabel = getLocationLabel(returnLocation || pickupLocation, resolvedLang);
   const validDays = days && days > 0 ? days : 1;
   const dayUnit = validDays === 1 ? t.units.day : t.units.days;
-  const currency = AGENCY_CONFIG.currency[lang] || 'MAD';
+  const currency = AGENCY_CONFIG.currency[resolvedLang] || 'MAD';
   const breakdown = car ? calculatePricingBreakdown(car, validDays, selectedExtraIds) : null;
 
   const lines = [];
-  if (lang === 'ar') {
+  if (resolvedLang === 'ar') {
     lines.push('السلام عليكم، أرغب في حجز سيارة.');
     lines.push('');
     if (car) {
@@ -187,14 +188,14 @@ export function buildBookingWhatsAppUrl({
         lines.push(`رسوم التوصيل : ${breakdown.deliveryFee} ${currency}`);
       }
       if (breakdown.selectedExtras.length > 0) {
-        const extraNames = breakdown.selectedExtras.map((e) => e.label.ar).join('، ');
+        const extraNames = breakdown.selectedExtras.map((e) => e.label.ar || e.label.en).join('، ');
         lines.push(`إضافات مختارة : ${extraNames} (${breakdown.extrasTotal} ${currency})`);
       }
       lines.push(`السعر التقديري : ${breakdown.totalPrice} ${currency}`);
     }
     lines.push('');
     lines.push('شكراً لتأكيد التوفر.');
-  } else {
+  } else if (resolvedLang === 'fr') {
     lines.push('Bonjour, je souhaite réserver un véhicule.');
     lines.push('');
     if (car) {
@@ -212,13 +213,38 @@ export function buildBookingWhatsAppUrl({
         lines.push(`Frais de livraison : ${breakdown.deliveryFee} ${currency}`);
       }
       if (breakdown.selectedExtras.length > 0) {
-        const extraNames = breakdown.selectedExtras.map((e) => e.label.fr).join(', ');
+        const extraNames = breakdown.selectedExtras.map((e) => e.label.fr || e.label.en).join(', ');
         lines.push(`Suppléments : ${extraNames} (${breakdown.extrasTotal} ${currency})`);
       }
       lines.push(`Prix estimatif : ${breakdown.totalPrice} ${currency}`);
     }
     lines.push('');
     lines.push('Merci de me confirmer la disponibilité.');
+  } else {
+    lines.push('Hello, I would like to book a vehicle.');
+    lines.push('');
+    if (car) {
+      lines.push(`Vehicle: ${car.name}`);
+    }
+    lines.push(`Pick-up Date: ${pickupDate}`);
+    lines.push(`Pick-up Time: ${pickupTime}`);
+    lines.push(`Return Date: ${returnDate}`);
+    lines.push(`Return Time: ${returnTime}`);
+    lines.push(`Pick-up Location: ${pickupLabel}`);
+    lines.push(`Return Location: ${returnLabel}`);
+    lines.push(`Duration: ${validDays} ${dayUnit}`);
+    if (breakdown) {
+      if (breakdown.deliveryFee > 0) {
+        lines.push(`Delivery fee: ${breakdown.deliveryFee} ${currency}`);
+      }
+      if (breakdown.selectedExtras.length > 0) {
+        const extraNames = breakdown.selectedExtras.map((e) => e.label.en || e.label.fr).join(', ');
+        lines.push(`Optional extras: ${extraNames} (${breakdown.extrasTotal} ${currency})`);
+      }
+      lines.push(`Estimated price: ${breakdown.totalPrice} ${currency}`);
+    }
+    lines.push('');
+    lines.push('Please confirm availability.');
   }
 
   const encoded = encodeURIComponent(lines.join('\n'));
@@ -234,18 +260,21 @@ export function buildServiceWhatsAppUrl(serviceOrTitle, lang, options = {}) {
     return null;
   }
 
+  const resolvedLang = TRANSLATIONS[lang] ? lang : 'en';
   const { city = '', notes = '' } = options;
   const serviceTitle =
     typeof serviceOrTitle === 'string'
       ? serviceOrTitle
-      : serviceOrTitle?.title?.[lang] || serviceOrTitle?.title?.fr || '';
+      : serviceOrTitle?.title?.[resolvedLang] || serviceOrTitle?.title?.en || serviceOrTitle?.title?.fr || '';
 
   const template =
-    typeof serviceOrTitle === 'object' && serviceOrTitle?.whatsappMessage?.[lang]
-      ? serviceOrTitle.whatsappMessage[lang]
-      : lang === 'ar'
+    typeof serviceOrTitle === 'object' && serviceOrTitle?.whatsappMessage?.[resolvedLang]
+      ? serviceOrTitle.whatsappMessage[resolvedLang]
+      : resolvedLang === 'ar'
         ? `السلام عليكم ${AGENCY_CONFIG.brandName}، أود الاستفسار وطلب خدمة: {service}`
-        : `Bonjour ${AGENCY_CONFIG.brandName}, je souhaite obtenir un devis personnalisé pour le service : {service}`;
+        : resolvedLang === 'fr'
+          ? `Bonjour ${AGENCY_CONFIG.brandName}, je souhaite obtenir un devis personnalisé pour le service : {service}`
+          : `Hello ${AGENCY_CONFIG.brandName}, I would like a custom quote for: {service}`;
 
   const firstLine = template
     .replace('{brand}', AGENCY_CONFIG.brandName)
@@ -254,16 +283,20 @@ export function buildServiceWhatsAppUrl(serviceOrTitle, lang, options = {}) {
   const lines = [firstLine];
   if (city) {
     lines.push(
-      lang === 'ar'
-        ? `- المدينة / المطار : ${getLocationLabel(city, lang)}`
-        : `- Ville / Aéroport : ${getLocationLabel(city, lang)}`
+      resolvedLang === 'ar'
+        ? `- المدينة / المطار : ${getLocationLabel(city, resolvedLang)}`
+        : resolvedLang === 'fr'
+          ? `- Ville / Aéroport : ${getLocationLabel(city, resolvedLang)}`
+          : `- City / Airport: ${getLocationLabel(city, resolvedLang)}`
     );
   }
   if (notes && notes.trim()) {
     lines.push(
-      lang === 'ar'
+      resolvedLang === 'ar'
         ? `- تفاصيل إضافية : ${notes.trim()}`
-        : `- Précisions : ${notes.trim()}`
+        : resolvedLang === 'fr'
+          ? `- Précisions : ${notes.trim()}`
+          : `- Notes: ${notes.trim()}`
     );
   }
 

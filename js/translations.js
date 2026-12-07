@@ -1,4 +1,365 @@
 export const TRANSLATIONS = {
+  en: {
+    meta: {
+      title: 'Ta3n Kira2 Sayarat — Rent a Car with Ease and Confidence in Morocco',
+      description: 'Discover modern vehicles, flexible rental services and competitive prices across Morocco. Instant WhatsApp booking and clear terms.'
+    },
+    a11y: {
+      skipToContent: 'Skip to main content'
+    },
+    nav: {
+      home: 'Home',
+      cars: 'Our Cars',
+      services: 'Services',
+      advantages: 'About Us',
+      faq: 'FAQ',
+      bookNow: 'Book Now'
+    },
+    hero: {
+      title: 'Rent a Car with Ease and Confidence',
+      subtitle: 'Discover modern vehicles, flexible rental services and competitive prices across Morocco.',
+      feat1: 'Fast & Flexible Booking',
+      feat2: 'Insurance Options',
+      feat3: 'Customer Support'
+    },
+    booking: {
+      cardTitle: 'Book Your Car Now',
+      pickupLocation: 'Pick-up Location',
+      returnLocation: 'Return Location',
+      startDate: 'Pick-up Date',
+      endDate: 'Return Date',
+      pickupTime: 'Pick-up Time',
+      returnTime: 'Return Time',
+      vehicleType: 'Vehicle Type',
+      searchBtn: 'Find a Car',
+      errorInvalidDates: 'Please ensure the return date and time are after the pick-up date and time.',
+      errorPastDate: 'Pick-up date cannot be in the past.',
+      errorMissingFields: 'Please complete all required fields to continue.',
+      whatsappUnconfigured: 'Direct WhatsApp booking is not yet configured; please contact the agency directly once available.',
+      searchSuccess: 'Estimated prices updated for {days} {unit} based on your selected dates.',
+      moreOptions: 'Additional Options',
+      fewerOptions: 'Hide Options'
+    },
+    filters: {
+      all: 'All Vehicles',
+      economic: 'Economy',
+      suv: 'SUV',
+      automatic: 'Automatic',
+      luxury: 'Luxury'
+    },
+    services: {
+      title: 'Our Services',
+      subtitle: 'Flexible car rental solutions tailored to your journey across Morocco',
+      askWhatsapp: 'Contact via WhatsApp',
+      detailsBtn: 'View Details',
+      showMore: 'View More Services',
+      showLess: 'Hide Extra Services',
+      includedTitle: 'What is included:',
+      cityLabel: 'City or Airport (optional)',
+      notesLabel: 'Additional Notes (optional)',
+      notesPlaceholder: 'e.g., flight number, hotel name or preferred duration...',
+      modalCta: 'Send Custom Inquiry via WhatsApp',
+      items: [
+        {
+          id: 'car-rental',
+          icon: 'car',
+          title: 'Diverse Car Rental',
+          desc: 'Modern fleet of economy hatchbacks, family SUVs and executive sedans.',
+          details: 'Enjoy a regularly serviced lineup of clean modern vehicles inspected before every handover across Morocco.',
+          highlights: [
+            'Economy cars, family SUVs and automatic luxury sedans',
+            'Full mechanical inspection and interior detailing before every trip',
+            'Clear basic insurance with flexible coverage options'
+          ]
+        },
+        {
+          id: 'short-long',
+          icon: 'calendar',
+          title: 'Short & Long-Term',
+          desc: 'Daily, weekly or monthly plans with preferential rates for businesses and travelers.',
+          details: 'Whether for a weekend getaway or a multi-month corporate contract, we adapt terms to fit your exact itinerary.',
+          highlights: [
+            'Flexible rentals starting from 1 day, weekly or monthly',
+            'Tailored quotes for long-term stays and corporate clients',
+            'Simple WhatsApp contract extensions subject to availability'
+          ]
+        },
+        {
+          id: 'private-driver',
+          icon: 'driver',
+          title: 'Private Chauffeur',
+          desc: 'Experienced and punctual drivers on request for business trips or tourism.',
+          details: 'Travel with peace of mind alongside an experienced multilingual driver for meetings, airport transfers or scenic tours.',
+          highlights: [
+            'Drivers deeply familiar with Moroccan highways and cities',
+            'Strict punctuality and full discretion for executive schedules',
+            'Half-day, full-day or multi-day customized plans'
+          ]
+        },
+        {
+          id: 'airport-transfer',
+          icon: 'plane',
+          title: 'Airport Delivery',
+          desc: 'Direct welcome and fast key handover at major Moroccan airports.',
+          details: 'Our team meets you directly at arrivals in Marrakech, Casablanca, Agadir, Rabat or Tangier so you drive off without waiting.',
+          highlights: [
+            'Flight arrival monitoring to minimize wait time',
+            'Direct vehicle handover at the airport terminal area',
+            'Easy drop-off at the airport before your departure'
+          ]
+        },
+        {
+          id: 'deliver-to-you',
+          icon: 'delivery',
+          title: 'Door-to-Door Delivery',
+          desc: 'We deliver the car straight to your hotel, residence or workplace.',
+          details: 'Save time by having our agent bring the inspected car directly to your hotel, riad, home or office.',
+          highlights: [
+            'Coverage across city centers, hotels and rail stations',
+            'Fast on-site contract verification',
+            'Flexible handover hours seven days a week'
+          ]
+        },
+        {
+          id: 'pickup-from-you',
+          icon: 'pickup',
+          title: 'Flexible Return Pick-Up',
+          desc: 'At rental end, our agent collects the vehicle from your agreed address.',
+          details: 'Skip the extra trip back to the office — we pick up the vehicle from your hotel, address or airport.',
+          highlights: [
+            'Fast, transparent vehicle check-out',
+            'One-way drop-off option upon prior arrangement',
+            'Quick and clear contract wrap-up'
+          ]
+        }
+      ]
+    },
+    steps: {
+      title: 'How Does It Work?',
+      subtitle: 'Book your vehicle in four simple steps',
+      items: [
+        {
+          num: 1,
+          icon: 'car',
+          title: 'Choose Your Car',
+          desc: 'From our verified modern fleet'
+        },
+        {
+          num: 2,
+          icon: 'calendar',
+          title: 'Pick Dates & Location',
+          desc: 'Select city, hotel or airport'
+        },
+        {
+          num: 3,
+          icon: 'check',
+          title: 'Confirm Request',
+          desc: 'Send instantly via WhatsApp'
+        },
+        {
+          num: 4,
+          icon: 'key',
+          title: 'Pick Up & Drive',
+          desc: 'Fast key handover with confidence'
+        }
+      ]
+    },
+    cars: {
+      title: 'Our Fleet',
+      subtitle: 'A diverse range tailored to every journey',
+      indicativeNote: 'Displayed demonstration prices are indicative and confirmed with the agency upon availability check.',
+      from: 'Starting from',
+      perDay: 'MAD / day',
+      estimatedFor: 'Estimate for {days} {unit}:',
+      bookNow: 'Book Now',
+      details: 'View Details',
+      showAll: 'View All Cars',
+      showSlider: 'Carousel View',
+      filterBtn: 'Filter',
+      resetFilters: 'Reset Search',
+      empty: 'No vehicles match the selected filter right now.',
+      seatsLabel: 'seats',
+      doorsLabel: 'doors',
+      acLabel: 'A/C',
+      yearLabel: 'Year',
+      depositLabel: 'Deposit',
+      depositConfirm: 'Confirmed upon booking',
+      weeklyFrom: 'Weekly',
+      monthlyFrom: 'Monthly',
+      conditionsBtn: 'Rental Conditions',
+      categories: {
+        economic: 'Economy',
+        suv: 'SUV',
+        automatic: 'Automatic',
+        luxury: 'Luxury'
+      },
+      transmissions: {
+        manual: 'Manual',
+        automatic: 'Automatic'
+      },
+      fuels: {
+        diesel: 'Diesel',
+        petrol: 'Petrol'
+      }
+    },
+    why: {
+      title: 'Why Choose Us?',
+      items: [
+        {
+          icon: 'sparkle',
+          title: 'Modern Clean Fleet',
+          desc: 'Regular servicing and detailed inspection before every single handover.'
+        },
+        {
+          icon: 'shield',
+          title: 'Insurance Options',
+          desc: 'Clear insurance coverage with flexible protection plans for peace of mind.'
+        },
+        {
+          icon: 'tag',
+          title: 'Transparent Pricing',
+          desc: 'No hidden fees at pick-up, with instant trip estimates in MAD.'
+        },
+        {
+          icon: 'headset',
+          title: 'Customer Support',
+          desc: 'Responsive assistance by phone and WhatsApp throughout your rental.'
+        }
+      ]
+    },
+    testimonials: {
+      title: 'Customer Reviews',
+      demoNote: 'Demo sample reviews for preview — ready to be replaced with verified client feedback',
+      items: [
+        {
+          name: 'Demo Client 1',
+          city: 'Agadir · Sample',
+          avatar: '/assets/images/avatar-1.svg',
+          quote: '“Demo review: spotless vehicle, smooth airport handover and clear communication before arrival.”'
+        },
+        {
+          name: 'Demo Client 2',
+          city: 'Marrakech · Sample',
+          avatar: '/assets/images/avatar-2.svg',
+          quote: '“Demo review: transparent MAD pricing and instant stay calculation before messaging on WhatsApp.”'
+        },
+        {
+          name: 'Demo Client 3',
+          city: 'Casablanca · Sample',
+          avatar: '/assets/images/avatar-3.svg',
+          quote: '“Demo review: punctual delivery and comfortable car well prepared for business travel.”'
+        },
+        {
+          name: 'Demo Client 4',
+          city: 'Tangier · Sample',
+          avatar: '/assets/images/avatar-4.svg',
+          quote: '“Demo review: great flexibility on pick-up and return timing with helpful support.”'
+        }
+      ]
+    },
+    faq: {
+      title: 'Frequently Asked Questions',
+      items: [
+        {
+          id: 'documents',
+          q: 'What documents are required to rent a car?',
+          a: 'Standard agency documents apply at booking confirmation.'
+        },
+        {
+          id: 'airport',
+          q: 'Can I pick up the car directly at the airport?',
+          a: 'Yes, we provide delivery and return at Marrakech, Casablanca, Agadir, Rabat and Tangier airports based on your schedule.'
+        },
+        {
+          id: 'insurance',
+          q: 'Is insurance included in the rental?',
+          a: 'Included insurance coverage and optional upgrades are detailed in the agency rental contract.'
+        },
+        {
+          id: 'extension',
+          q: 'Can I extend my rental duration?',
+          a: 'Extensions are available subject to prior confirmation with the agency based on vehicle availability.'
+        },
+        {
+          id: 'cancellation',
+          q: 'How can I cancel or modify a booking?',
+          a: 'Modification and cancellation terms follow the agency policy confirmed when booking.'
+        },
+        {
+          id: 'payment',
+          q: 'What payment methods are accepted?',
+          a: 'Accepted payment methods are confirmed directly with the agency upon reservation approval.'
+        }
+      ]
+    },
+    finalCta: {
+      title: 'Book Your Car Today',
+      subtitle: 'Enjoy reliable, flexible service and competitive rates across Morocco',
+      whatsappLabel: 'Contact via WhatsApp',
+      floatingLabel: 'WhatsApp',
+      callLabel: 'Call Us',
+      or: 'or'
+    },
+    location: {
+      title: 'Contact Us',
+      subtitle: 'Reach our team or visit the agency office for assistance and pick-up',
+      demoBadge: '',
+      addressLabel: 'Address',
+      cityLabel: 'City',
+      hoursLabel: 'Opening Hours',
+      directionsBtn: 'Directions',
+      callBtn: 'Call Us',
+      whatsappBtn: 'WhatsApp',
+      mapNotConfiguredTitle: '',
+      mapNotConfiguredDesc: ''
+    },
+    conditions: {
+      title: 'Rental Conditions',
+      subtitle: 'Reference terms governed by agency rental policy',
+      templateNote: 'Note: these terms are indicative until confirmed in the final rental contract.',
+      buttonLabel: 'View Rental Conditions'
+    },
+    footer: {
+      description: 'Your trusted car rental partner in Morocco with modern vehicles, clear terms and transparent pricing.',
+      quickLinks: 'Quick Links',
+      servicesTitle: 'Services',
+      contactTitle: 'Contact Us',
+      hoursTitle: 'Opening Hours',
+      conditionsLink: 'Rental Conditions',
+      legalNotice: 'Legal Notice',
+      privacyPolicy: 'Privacy Policy',
+      copyright: '© {year} {brand} — All Rights Reserved'
+    },
+    modal: {
+      includedFeatures: 'Included Features',
+      estimateTitle: 'Price Estimator',
+      disclaimer: 'Indicative estimate only: your inquiry is sent via WhatsApp for availability confirmation by the agency.',
+      sendWhatsapp: 'Send Booking via WhatsApp',
+      durationPrefix: 'Estimated duration:',
+      basePriceLabel: 'Base rate:',
+      deliveryFeeLabel: 'Delivery fee:',
+      extrasTitle: 'Optional extras:',
+      totalLabel: 'Estimated total:',
+      invalidDates: 'Return date must be after pick-up date.'
+    },
+    units: {
+      day: 'day',
+      days: 'days'
+    },
+    legal: {
+      termsTitle: 'Legal Notice',
+      termsBody: [
+        'This website showcases car rental services in Morocco. Rates and availability are confirmed by the agency upon direct contact.',
+        'Submitting an inquiry via WhatsApp represents an availability request rather than an automated reservation confirmation.'
+      ],
+      privacyTitle: 'Privacy Policy',
+      privacyBody: [
+        'This static website does not collect or store personal data on external servers; your choices are used locally solely to compute estimates and prepare your WhatsApp inquiry.',
+        'Your preferred display language is stored locally in your browser.'
+      ]
+    }
+  },
+
   ar: {
     meta: {
       title: 'Ta3n Kira2 Sayarat — كراء السيارات بسهولة وثقة في المغرب',
@@ -11,7 +372,7 @@ export const TRANSLATIONS = {
       home: 'الرئيسية',
       cars: 'السيارات',
       services: 'خدماتنا',
-      advantages: 'مزايا',
+      advantages: 'من نحن',
       faq: 'الأسئلة',
       bookNow: 'احجز الآن'
     },
@@ -372,7 +733,7 @@ export const TRANSLATIONS = {
       home: 'Accueil',
       cars: 'Véhicules',
       services: 'Services',
-      advantages: 'Avantages',
+      advantages: 'À propos',
       faq: 'FAQ',
       bookNow: 'Réserver'
     },

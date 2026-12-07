@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 48" fill="none">
+  <defs>
+    <linearGradient id="iconBodyGrad" x1="6" y1="10" x2="72" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#092855"/>
+      <stop offset="55%" stop-color="#0059BD"/>
+      <stop offset="100%" stop-color="#009DE0"/>
+    </linearGradient>
+    <linearGradient id="iconRoadArc" x1="6" y1="40" x2="72" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#009DE0"/>
+      <stop offset="100%" stop-color="#16BE59"/>
+    </linearGradient>
+  </defs>
+  <!-- Kinetic road horizon arc -->
+  <path d="M5 39.5C22 35.5 50 35.5 71 39.5" stroke="url(#iconRoadArc)" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M16 43.8C30 41.4 49 41.4 62 43.5" stroke="#009DE0" stroke-opacity="0.4" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Aerodynamic modern SUV profile facing right -->
+  <path d="M7.5 31.8L9.2 21.5C9.6 19.6 11.1 18.2 13 17.7L20.5 16L27.5 9.8C29.4 8.2 31.8 7.3 34.4 7.3H45.2C48.1 7.3 50.9 8.5 52.8 10.6L58.8 17.1L66.8 19.4C69.6 20.2 71.5 22.7 71.5 25.6V31.4C71.5 32.9 70.3 34.1 68.8 34.1H64C63.3 30.6 60.2 28 56.5 28C52.8 28 49.7 30.6 49 34.1H29C28.3 30.6 25.2 28 21.5 28C17.8 28 14.7 30.6 14 34.1H10.2C8.6 34.1 7.3 33.1 7.5 31.8Z" fill="url(#iconBodyGrad)"/>
+  <!-- Glass greenhouse -->
+  <path d="M23.5 16.5L29.5 11.4C30.8 10.4 32.4 9.9 34.1 9.9H44.4C46.3 9.9 48.1 10.7 49.4 12.1L54.1 16.9H23.5V16.5Z" fill="#EAF4FF"/>
+  <!-- B-pillar -->
+  <path d="M36.5 9.9H39L40.4 16.9H37.2L36.5 9.9Z" fill="#092855" fill-opacity="0.28"/>
+  <!-- LED Headlight & Speed accent -->
+  <path d="M64.2 22.8H70.4C70.9 22.8 71.3 23.2 71.3 23.8C71.3 24.5 70.7 25.1 70 25.1H65.1L64.2 22.8Z" fill="#FFFFFF"/>
+  <path d="M29 22.6H49.5" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Alloy Wheels -->
+  <circle cx="21.5" cy="34.1" r="5.3" fill="#092855"/>
+  <circle cx="21.5" cy="34.1" r="2.3" fill="#EAF4FF"/>
+  <circle cx="56.5" cy="34.1" r="5.3" fill="#092855"/>
+  <circle cx="56.5" cy="34.1" r="2.3" fill="#EAF4FF"/>
+</svg>

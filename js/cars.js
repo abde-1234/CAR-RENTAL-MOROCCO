@@ -4,10 +4,6 @@
  * ============================================================================
  * Ajoutez, modifiez ou masquez (visible: false) des véhicules librement sans
  * modifier le code HTML.
- *
- * IMPORTANT : La propriété `visible` contrôle uniquement l'affichage dans le
- * catalogue vitrine. Elle ne garantit pas la disponibilité réelle du véhicule
- * aux dates choisies par le client (confirmée uniquement par l'agence).
  */
 export const FLEET_CARS = [
   {
@@ -19,22 +15,24 @@ export const FLEET_CARS = [
     category: 'economic',
     image: '/src/assets/images/car_clio_white_1796587214813.webp',
     pricePerDay: 250,
-    weeklyPrice: null,  // Tarif hebdomadaire facultatif en MAD (ex: 1600) ou null
-    monthlyPrice: null, // Tarif mensuel facultatif en MAD (ex: 5800) ou null
+    weeklyPrice: null,
+    monthlyPrice: null,
     fuel: 'diesel',
     transmission: 'manual',
     seats: 5,
     doors: 5,
     ac: true,
-    deposit: null,      // Caution facultative en MAD (ex: 5000) ou null = "à confirmer"
+    deposit: null,
     visible: true,
     description: {
-      ar: 'سيارة مدينة عملية واقتصادية في استهلاك الوقود، مثالية للتنقل اليومي والرحلات القصيرة.',
-      fr: 'Citadine polyvalente et sobre en carburant, idéale pour vos déplacements urbains et courts séjours.'
+      en: 'Versatile and fuel-efficient hatchback, ideal for city driving and short trips across Morocco.',
+      fr: 'Citadine polyvalente et sobre en carburant, idéale pour vos déplacements urbains et courts séjours.',
+      ar: 'سيارة مدينة عملية واقتصادية في استهلاك الوقود، مثالية للتنقل اليومي والرحلات القصيرة.'
     },
     features: {
-      ar: ['اقتصادية في الاستهلاك', 'مكيف هواء', 'شاشة بلوتوث', 'مساعدة على التوقف'],
-      fr: ['Faible consommation', 'Climatisation', 'Écran Bluetooth', 'Aide au stationnement']
+      en: ['Low fuel consumption', 'Air conditioning', 'Bluetooth display', 'Parking assistance'],
+      fr: ['Faible consommation', 'Climatisation', 'Écran Bluetooth', 'Aide au stationnement'],
+      ar: ['اقتصادية في الاستهلاك', 'مكيف هواء', 'شاشة بلوتوث', 'مساعدة على التوقف']
     }
   },
   {
@@ -56,12 +54,14 @@ export const FLEET_CARS = [
     deposit: null,
     visible: true,
     description: {
-      ar: 'سيارة SUV مريحة ومتينة تناسب العائلات والطرقات الجبلية والرحلات الطويلة.',
-      fr: 'SUV spacieux et robuste, parfaitement adapté aux longs trajets, routes de montagne et voyages en famille.'
+      en: 'Spacious and rugged SUV built for family road trips, mountain passes and long Moroccan routes.',
+      fr: 'SUV spacieux et robuste, parfaitement adapté aux longs trajets, routes de montagne et voyages en famille.',
+      ar: 'سيارة SUV مريحة ومتينة تناسب العائلات والطرقات الجبلية والرحلات الطويلة.'
     },
     features: {
-      ar: ['صندوق أمتعة واسع', 'مناسبة للطرقات الجبلية', 'مثبت سرعة', 'كاميرا خلفية'],
-      fr: ['Grand coffre', 'Idéale longs trajets', 'Régulateur de vitesse', 'Caméra de recul']
+      en: ['Large luggage trunk', 'Great for long trips', 'Cruise control', 'Rearview camera'],
+      fr: ['Grand coffre', 'Idéale longs trajets', 'Régulateur de vitesse', 'Caméra de recul'],
+      ar: ['صندوق أمتعة واسع', 'مناسبة للطرقات الجبلية', 'مثبت سرعة', 'كاميرا خلفية']
     }
   },
   {
@@ -83,12 +83,14 @@ export const FLEET_CARS = [
     deposit: null,
     visible: true,
     description: {
-      ar: 'SUV عائلي عصري بناقل حركة أوتوماتيكي ومقصورة رحبة وتجهيزات قيادة متطورة.',
-      fr: 'SUV familial moderne avec boîte automatique, habitacle généreux et aides à la conduite avancées.'
+      en: 'Modern family SUV with smooth automatic transmission, generous cabin space and smart driving aids.',
+      fr: 'SUV familial moderne avec boîte automatique, habitacle généreux et aides à la conduite avancées.',
+      ar: 'SUV عائلي عصري بناقل حركة أوتوماتيكي ومقصورة رحبة وتجهيزات قيادة متطورة.'
     },
     features: {
-      ar: ['SUV عائلي مريح', 'علبة سرعة أوتوماتيكية', 'تكييف مزدوج المناطق', 'شاشة لمس ذكية'],
-      fr: ['SUV familial spacieux', 'Boîte automatique', 'Clim bi-zone', 'Écran tactile Apple/Android']
+      en: ['Spacious family SUV', 'Automatic gearbox', 'Dual-zone climate', 'Apple/Android touchscreen'],
+      fr: ['SUV familial spacieux', 'Boîte automatique', 'Clim bi-zone', 'Écran tactile Apple/Android'],
+      ar: ['SUV عائلي مريح', 'علبة سرعة أوتوماتيكية', 'تكييف مزدوج المناطق', 'شاشة لمس ذكية']
     }
   },
   {
@@ -110,12 +112,14 @@ export const FLEET_CARS = [
     deposit: null,
     visible: true,
     description: {
-      ar: 'سيدان اقتصادية بصندوق أمتعة واسع وتكلفة كراء تنافسية للرحلات اليومية.',
-      fr: 'Berline économique fiable avec grand coffre, idéale pour les déplacements professionnels ou familiaux.'
+      en: 'Reliable budget sedan with generous boot capacity, ideal for daily errands and intercity travel.',
+      fr: 'Berline économique fiable avec grand coffre, idéale pour les déplacements professionnels ou familiaux.',
+      ar: 'سيدان اقتصادية بصندوق أمتعة واسع وتكلفة كراء تنافسية للرحلات اليومية.'
     },
     features: {
-      ar: ['اقتصادية وموثوقة', 'صندوق خلفي كبير', 'مكيف هواء', 'مناسبة للمدينة والسفر'],
-      fr: ['Économique et fiable', 'Coffre spacieux', 'Climatisation', 'Ville et route']
+      en: ['Economical & reliable', 'Spacious boot', 'Air conditioning', 'City & highway ready'],
+      fr: ['Économique et fiable', 'Coffre spacieux', 'Climatisation', 'Ville et route'],
+      ar: ['اقتصادية وموثوقة', 'صندوق خلفي كبير', 'مكيف هواء', 'مناسبة للمدينة والسفر']
     }
   },
   {
@@ -137,12 +141,14 @@ export const FLEET_CARS = [
     deposit: null,
     visible: true,
     description: {
-      ar: 'سيارة مرنة وسهلة القيادة داخل المدن مع استهلاك منخفض وتجهيزات عملية.',
-      fr: 'Compacte maniable et agréable en ville, offrant confort essentiel et faible consommation.'
+      en: 'Agile and comfortable city compact delivering everyday convenience with very low fuel usage.',
+      fr: 'Compacte maniable et agréable en ville, offrant confort essentiel et faible consommation.',
+      ar: 'سيارة مرنة وسهلة القيادة داخل المدن مع استهلاك منخفض وتجهيزات عملية.'
     },
     features: {
-      ar: ['قيادة مريحة في المدينة', 'مكيف هواء', 'منافذ USB وبلوتوث', 'استهلاك منخفض'],
-      fr: ['Conduite agile en ville', 'Climatisation', 'USB & Bluetooth', 'Basse consommation']
+      en: ['Agile city handling', 'Air conditioning', 'USB & Bluetooth', 'Low consumption'],
+      fr: ['Conduite agile en ville', 'Climatisation', 'USB & Bluetooth', 'Basse consommation'],
+      ar: ['قيادة مريحة في المدينة', 'مكيف هواء', 'منافذ USB وبلوتوث', 'استهلاك منخفض']
     }
   },
   {
@@ -164,12 +170,14 @@ export const FLEET_CARS = [
     deposit: null,
     visible: true,
     description: {
-      ar: 'سيارة شبابية أنيقة بعلبة سرعة أوتوماتيكية وتصميم داخلي حديث.',
-      fr: 'Citadine élégante avec boîte automatique, poste de conduite ergonomique et signature lumineuse LED.'
+      en: 'Stylish urban hatchback featuring an automatic gearbox, digital cockpit and sharp LED lighting.',
+      fr: 'Citadine élégante avec boîte automatique, poste de conduite ergonomique et signature lumineuse LED.',
+      ar: 'سيارة شبابية أنيقة بعلبة سرعة أوتوماتيكية وتصميم داخلي حديث.'
     },
     features: {
-      ar: ['تصميم عصري', 'علبة سرعة أوتوماتيكية', 'شاشة رقمية', 'أضواء LED'],
-      fr: ['Design moderne', 'Boîte automatique', 'Combiné numérique', 'Phares LED']
+      en: ['Modern styling', 'Automatic gearbox', 'Digital cockpit', 'LED headlights'],
+      fr: ['Design moderne', 'Boîte automatique', 'Combiné numérique', 'Phares LED'],
+      ar: ['تصميم عصري', 'علبة سرعة أوتوماتيكية', 'شاشة رقمية', 'أضواء LED']
     }
   },
   {
@@ -191,12 +199,14 @@ export const FLEET_CARS = [
     deposit: null,
     visible: true,
     description: {
-      ar: 'هاتشباك ألمانية معروفة بثباتها على الطريق وراحة ناقل الحركة الأوتوماتيكي.',
-      fr: 'Berline compacte réputée pour son agrément de conduite, sa finition soignée et sa boîte automatique DSG.'
+      en: 'Refined compact hatchback known for highway stability, premium interior finish and DSG automatic drive.',
+      fr: 'Berline compacte réputée pour son agrément de conduite, sa finition soignée et sa boîte automatique DSG.',
+      ar: 'هاتشباك ألمانية معروفة بثباتها على الطريق وراحة ناقل الحركة الأوتوماتيكي.'
     },
     features: {
-      ar: ['راحة وثبات عالي', 'ناقل حركة أوتوماتيكي DSG', 'شاشة لمس كبيرة', 'حساسات ركن أمامية وخلفية'],
-      fr: ['Confort et tenue de route', 'Boîte auto DSG', 'Grand écran tactile', 'Radars avant/arrière']
+      en: ['Smooth highway stability', 'DSG automatic gearbox', 'Large touchscreen', 'Front & rear sensors'],
+      fr: ['Confort et tenue de route', 'Boîte auto DSG', 'Grand écran tactile', 'Radars avant/arrière'],
+      ar: ['راحة وثبات عالي', 'ناقل حركة أوتوماتيكي DSG', 'شاشة لمس كبيرة', 'حساسات ركن أمامية وخلفية']
     }
   },
   {
@@ -218,12 +228,14 @@ export const FLEET_CARS = [
     deposit: null,
     visible: true,
     description: {
-      ar: 'سيارة فاخرة بتجهيزات راقية مناسبة للمناسبات الخاصة وتنقلات الشخصيات ورجال الأعمال.',
-      fr: 'Berline premium raffinée offrant un haut niveau de confort pour vos déplacements VIP et événements.'
+      en: 'Executive luxury compact tailored for VIP transfers, business trips and special occasions.',
+      fr: 'Berline premium raffinée offrant un haut niveau de confort pour vos déplacements VIP et événements.',
+      ar: 'سيارة فاخرة بتجهيزات راقية مناسبة للمناسبات الخاصة وتنقلات الشخصيات ورجال الأعمال.'
     },
     features: {
-      ar: ['فئة فاخرة VIP', 'مقصورة جلدية راقية', 'أوتوماتيك بالكامل', 'إضاءة داخلية محيطية'],
-      fr: ['Gamme Luxe VIP', 'Finition intérieure premium', '100% Automatique', 'Éclairage d’ambiance']
+      en: ['VIP luxury tier', 'Premium cabin trim', 'Full automatic', 'Ambient lighting'],
+      fr: ['Gamme Luxe VIP', 'Finition intérieure premium', '100% Automatique', 'Éclairage d’ambiance'],
+      ar: ['فئة فاخرة VIP', 'مقصورة جلدية راقية', 'أوتوماتيك بالكامل', 'إضاءة داخلية محيطية']
     }
   }
 ];

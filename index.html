@@ -1,70 +1,71 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ta3n Kira2 Sayarat — كراء السيارات بسهولة وثقة في المغرب</title>
-  <meta name="description" content="Ta3n Kira2 Sayarat — كراء السيارات في المغرب بسهولة وثقة. سيارات حديثة، خيارات تأمين واضحة، خدمة التوصيل للمطار وحجز مرن عبر واتساب." />
-  <meta name="keywords" content="كراء السيارات المغرب, location voiture maroc, location voiture marrakech, location voiture casablanca, ta3n kira2 sayarat" />
-  <meta name="theme-color" content="#0B2A5B" />
+  <title>Ta3n Kira2 Sayarat — Rent a Car with Ease and Confidence in Morocco</title>
+  <meta name="description" content="Ta3n Kira2 Sayarat — Discover modern vehicles, flexible rental services and competitive prices across Morocco. Instant WhatsApp booking and transparent terms." />
+  <meta name="keywords" content="car rental morocco, location voiture maroc, marrakech car rental, casablanca car rental, ta3n kira2 sayarat" />
+  <meta name="theme-color" content="#092855" />
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Ta3n Kira2 Sayarat — Car Rental Morocco" />
-  <meta property="og:description" content="Site professionnel de location de voitures au Maroc (AR/FR) avec réservation, calcul de tarif et demande WhatsApp." />
-  <meta property="og:locale" content="ar_MA" />
+  <meta property="og:title" content="Ta3n Kira2 Sayarat — Rent a Car with Ease and Confidence in Morocco" />
+  <meta property="og:description" content="Discover modern vehicles, flexible rental services and competitive prices across Morocco." />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="fr_MA" />
+  <meta property="og:locale:alternate" content="ar_MA" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ta3n Kira2 Sayarat — Car Rental Morocco" />
-  <meta name="twitter:description" content="Location de voitures modernes au Maroc avec devis immédiat et réservation WhatsApp." />
+  <meta name="twitter:description" content="Modern vehicles, flexible rental services and instant WhatsApp booking across Morocco." />
 
-  <!-- Favicon (dynamiquement synchronisé depuis js/config.js) -->
+  <!-- Favicon (dynamically synced from js/config.js) -->
   <link id="site-favicon" rel="icon" type="image/svg+xml" href="/assets/logo/favicon.svg" />
 
-  <!-- Google Fonts: Cairo (Arabic) + Inter (Latin) -->
+  <!-- Google Fonts: Manrope + Inter (Latin) & Cairo (Arabic) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/responsive.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">انتقل إلى المحتوى الرئيسي</a>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">Skip to main content</a>
 
   <!-- SECTION 01: HEADER -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#hero" id="header-brand-link" class="brand-logo" aria-label="Logo">
-        <img id="header-brand-logo" src="/assets/logo/logo.svg" alt="" width="188" height="41" />
+      <a href="#hero" id="header-brand-link" class="brand-logo" aria-label="Ta3n Kira2 Sayarat">
+        <img id="header-brand-logo" src="/assets/logo/logo-primary.svg" alt="Ta3n Kira2 Sayarat" width="226" height="52" />
       </a>
 
-      <nav class="main-nav" aria-label="Navigation principale">
-        <a href="#hero" class="nav-link is-active" data-nav="hero" data-i18n="nav.home">الرئيسية</a>
-        <a href="#cars" class="nav-link" data-nav="cars" data-i18n="nav.cars">السيارات</a>
-        <a href="#services" class="nav-link" data-nav="services" data-i18n="nav.services">خدماتنا</a>
-        <a href="#why-us" class="nav-link" data-nav="why-us" data-i18n="nav.advantages">مزايا</a>
-        <a href="#faq" class="nav-link" data-nav="faq" data-i18n="nav.faq">الأسئلة</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#hero" class="nav-link is-active" data-nav="hero" data-i18n="nav.home">Home</a>
+        <a href="#cars" class="nav-link" data-nav="cars" data-i18n="nav.cars">Our Cars</a>
+        <a href="#services" class="nav-link" data-nav="services" data-i18n="nav.services">Services</a>
+        <a href="#why-us" class="nav-link" data-nav="why-us" data-i18n="nav.advantages">About Us</a>
+        <a href="#faq" class="nav-link" data-nav="faq" data-i18n="nav.faq">FAQ</a>
       </nav>
 
       <div class="header-actions">
-        <button type="button" id="lang-toggle" class="lang-switch" aria-label="Changer de langue">
-          <span class="lang-badge" data-lang-option="ar">AR</span>
-          <span class="lang-sep" aria-hidden="true">/</span>
-          <span class="lang-badge" data-lang-option="fr">FR</span>
-        </button>
+        <div id="lang-switch" class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn is-selected" data-lang-option="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-option="fr" aria-pressed="false">FR</button>
+          <button type="button" class="lang-btn" data-lang-option="ar" aria-pressed="false">AR</button>
+        </div>
 
-        <a href="#booking-form" id="header-whatsapp-cta" class="btn btn-whatsapp-header" target="_blank" rel="noopener noreferrer">
+        <a href="#booking-form" id="header-whatsapp-cta" class="btn btn-whatsapp-header" target="_blank" rel="noopener noreferrer" aria-label="Book Now">
           <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
             <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.28-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.13.65-.08.18-.21.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
           </svg>
-          <span data-i18n="nav.bookNow">احجز الآن</span>
+          <span class="wa-btn-label" data-i18n="nav.bookNow">Book Now</span>
         </a>
 
-        <button type="button" id="mobile-menu-btn" class="hamburger-btn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-drawer">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <button type="button" id="mobile-menu-btn" class="hamburger-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
           </svg>
         </button>
       </div>
@@ -72,14 +73,17 @@
 
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-drawer" class="mobile-drawer" hidden>
-      <nav class="mobile-nav" aria-label="Menu mobile">
-        <a href="#hero" class="mobile-nav-link" data-i18n="nav.home">الرئيسية</a>
-        <a href="#cars" class="mobile-nav-link" data-i18n="nav.cars">السيارات</a>
-        <a href="#services" class="mobile-nav-link" data-i18n="nav.services">خدماتنا</a>
-        <a href="#why-us" class="mobile-nav-link" data-i18n="nav.advantages">مزايا</a>
-        <a href="#faq" class="mobile-nav-link" data-i18n="nav.faq">الأسئلة</a>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#hero" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+        <a href="#cars" class="mobile-nav-link" data-i18n="nav.cars">Our Cars</a>
+        <a href="#services" class="mobile-nav-link" data-i18n="nav.services">Services</a>
+        <a href="#why-us" class="mobile-nav-link" data-i18n="nav.advantages">About Us</a>
+        <a href="#faq" class="mobile-nav-link" data-i18n="nav.faq">FAQ</a>
         <a href="#booking-form" id="mobile-whatsapp-cta" class="btn btn-whatsapp-header mobile-wa-btn" target="_blank" rel="noopener noreferrer">
-          <span data-i18n="nav.bookNow">احجز الآن</span>
+          <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.28-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.13.65-.08.18-.21.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
+          </svg>
+          <span data-i18n="nav.bookNow">Book Now</span>
         </a>
       </nav>
     </div>
@@ -92,7 +96,7 @@
         <picture class="hero-picture">
           <img
             src="/src/assets/images/hero_marrakech_renault_1796590128602.webp"
-            alt="SUV حديثة لكراء السيارات في المغرب"
+            alt="Modern SUV for car rental in Morocco"
             class="hero-bg-img"
             width="1451"
             height="810"
@@ -108,14 +112,14 @@
       <div class="container hero-container">
         <div class="hero-content">
           <h1 class="hero-title">
-            <span data-i18n="hero.title">كراء السيارات بسهولة وثقة</span>
+            <span data-i18n="hero.title">Rent a Car with Ease and Confidence</span>
             <svg class="hero-brush-underline" viewBox="0 0 340 24" fill="none" aria-hidden="true">
               <path d="M8 17C88 5 224 4 332 11C245 9 112 12 16 20L8 17Z" fill="#1BA1F2"/>
             </svg>
           </h1>
 
           <p class="hero-subtitle" data-i18n="hero.subtitle">
-            سيارات حديثة، خدمات متكاملة وأسعار تنافسية في المغرب
+            Discover modern vehicles, flexible rental services and competitive prices across Morocco.
           </p>
 
           <ul class="hero-highlights">
@@ -125,7 +129,7 @@
                   <path d="M5 10.5L8.5 14L15.5 6.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </span>
-              <span data-i18n="hero.feat1">حجز سريع ومرن</span>
+              <span data-i18n="hero.feat1">Fast &amp; Flexible Booking</span>
             </li>
             <li class="hero-highlight-item">
               <span class="check-circle" aria-hidden="true">
@@ -133,7 +137,7 @@
                   <path d="M5 10.5L8.5 14L15.5 6.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </span>
-              <span data-i18n="hero.feat2">خيارات تأمين</span>
+              <span data-i18n="hero.feat2">Insurance Options</span>
             </li>
             <li class="hero-highlight-item">
               <span class="check-circle" aria-hidden="true">
@@ -141,7 +145,7 @@
                   <path d="M5 10.5L8.5 14L15.5 6.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </span>
-              <span data-i18n="hero.feat3">خدمة العملاء</span>
+              <span data-i18n="hero.feat3">Customer Support</span>
             </li>
           </ul>
         </div>
@@ -155,25 +159,25 @@
           <div class="booking-card">
             <div class="booking-top-tab">
               <svg class="tab-car-icon" viewBox="0 0 36 24" fill="none" aria-hidden="true">
-                <path d="M3 15.5L6.5 7.5C7.3 5.8 9 4.8 10.8 4.8H25.2C27 4.8 28.7 5.8 29.5 7.5L33 15.5V19.5C33 20.3 32.3 21 31.5 21H29C28.2 21 27.5 20.3 27.5 19.5V18H8.5V19.5C8.5 20.3 7.8 21 7 21H4.5C3.7 21 3 20.3 3 19.5V15.5Z" fill="#0B2A5B"/>
-                <path d="M10.5 7L8.5 12H27.5L25.5 7H10.5Z" fill="#EBF4FF"/>
-                <circle cx="8.5" cy="15" r="1.5" fill="#1791E8"/>
-                <circle cx="27.5" cy="15" r="1.5" fill="#1791E8"/>
+                <path d="M3 15.5L6.5 7.5C7.3 5.8 9 4.8 10.8 4.8H25.2C27 4.8 28.7 5.8 29.5 7.5L33 15.5V19.5C33 20.3 32.3 21 31.5 21H29C28.2 21 27.5 20.3 27.5 19.5V18H8.5V19.5C8.5 20.3 7.8 21 7 21H4.5C3.7 21 3 20.3 3 19.5V15.5Z" fill="#092855"/>
+                <path d="M10.5 7L8.5 12H27.5L25.5 7H10.5Z" fill="#EAF4FF"/>
+                <circle cx="8.5" cy="15" r="1.5" fill="#009DE0"/>
+                <circle cx="27.5" cy="15" r="1.5" fill="#009DE0"/>
               </svg>
-              <h2 id="booking-tab-title" data-i18n="booking.cardTitle">احجز سيارتك الآن</h2>
+              <h2 id="booking-tab-title" data-i18n="booking.cardTitle">Book Your Car Now</h2>
             </div>
 
-            <!-- 3 champs pilules épurés fidèles à la maquette : lieu + date départ + date retour -->
+            <!-- 3 pill fields matching mockup: pick-up location + pick-up date + return date -->
             <div class="booking-grid booking-grid-primary">
               <!-- Pickup Location -->
               <div class="form-field">
-                <label for="pickup-location" class="field-label sr-only" data-i18n="booking.pickupLocation">مكان الاستلام</label>
+                <label for="pickup-location" class="field-label sr-only" data-i18n="booking.pickupLocation">Pick-up Location</label>
                 <div class="input-wrap input-wrap--pill input-wrap--select">
                   <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M12 21s7-6.2 7-11.5A7 7 0 1 0 5 9.5C5 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="2"/>
-                    <circle cx="12" cy="9.5" r="2.5" fill="currentColor"/>
+                    <path d="M12 21s7-6.2 7-11.5A7 7 0 1 0 5 9.5C5 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.85"/>
                   </svg>
-                  <span id="pickup-location-display" class="pill-value-display" data-i18n="booking.pickupLocation">مكان الاستلام</span>
+                  <span id="pickup-location-display" class="pill-value-display" data-i18n="booking.pickupLocation">Pick-up Location</span>
                   <svg class="select-chevron-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                     <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
@@ -183,26 +187,26 @@
 
               <!-- Start Date -->
               <div class="form-field">
-                <label for="pickup-date" class="field-label sr-only" data-i18n="booking.startDate">تاريخ البداية</label>
+                <label for="pickup-date" class="field-label sr-only" data-i18n="booking.startDate">Pick-up Date</label>
                 <div class="input-wrap input-wrap--pill input-wrap--date">
                   <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
-                    <path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <rect x="3" y="4.5" width="18" height="16.5" rx="3" stroke="currentColor" stroke-width="1.85"/>
+                    <path d="M3 9.5h18M8 2.5v4M16 2.5v4" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/>
                   </svg>
-                  <span id="pickup-date-display" class="pill-value-display" data-i18n="booking.startDate">تاريخ البداية</span>
+                  <span id="pickup-date-display" class="pill-value-display" data-i18n="booking.startDate">Pick-up Date</span>
                   <input type="date" id="pickup-date" name="pickupDate" class="pill-native-control" required />
                 </div>
               </div>
 
               <!-- End Date -->
               <div class="form-field">
-                <label for="return-date" class="field-label sr-only" data-i18n="booking.endDate">تاريخ النهاية</label>
+                <label for="return-date" class="field-label sr-only" data-i18n="booking.endDate">Return Date</label>
                 <div class="input-wrap input-wrap--pill input-wrap--date">
                   <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <rect x="3" y="5" width="18" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
-                    <path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <rect x="3" y="4.5" width="18" height="16.5" rx="3" stroke="currentColor" stroke-width="1.85"/>
+                    <path d="M3 9.5h18M8 2.5v4M16 2.5v4" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/>
                   </svg>
-                  <span id="return-date-display" class="pill-value-display" data-i18n="booking.endDate">تاريخ النهاية</span>
+                  <span id="return-date-display" class="pill-value-display" data-i18n="booking.endDate">Return Date</span>
                   <input type="date" id="return-date" name="returnDate" class="pill-native-control" required />
                 </div>
               </div>
@@ -213,14 +217,14 @@
 
             <button type="submit" class="btn btn-search-submit">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.4"/>
-                <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
               </svg>
-              <span data-i18n="booking.searchBtn">البحث عن سيارة</span>
+              <span data-i18n="booking.searchBtn">Find a Car</span>
             </button>
           </div>
 
-          <!-- Options supplémentaires discrètes hors de la carte principale -->
+          <!-- Optional extra controls outside primary card -->
           <div class="booking-extras-outside">
             <div class="booking-extras-row">
               <button
@@ -231,18 +235,18 @@
                 aria-controls="booking-extra-options"
               >
                 <span class="extra-toggle-plus" aria-hidden="true">+</span>
-                <span id="booking-extra-toggle-label" data-i18n="booking.moreOptions">خيارات إضافية</span>
+                <span id="booking-extra-toggle-label" data-i18n="booking.moreOptions">Additional Options</span>
               </button>
             </div>
 
             <div id="booking-extra-options" class="booking-grid booking-grid-extras" hidden>
               <!-- Return Location -->
               <div class="form-field">
-                <label for="return-location" class="field-label" data-i18n="booking.returnLocation">مكان إرجاع السيارة</label>
+                <label for="return-location" class="field-label" data-i18n="booking.returnLocation">Return Location</label>
                 <div class="input-wrap">
                   <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M12 21s7-6.2 7-11.5A7 7 0 1 0 5 9.5C5 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="2"/>
-                    <circle cx="12" cy="9.5" r="2.5" fill="currentColor"/>
+                    <path d="M12 21s7-6.2 7-11.5A7 7 0 1 0 5 9.5C5 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.85"/>
                   </svg>
                   <select id="return-location" name="returnLocation" required></select>
                 </div>
@@ -250,11 +254,11 @@
 
               <!-- Pickup Time -->
               <div class="form-field">
-                <label for="pickup-time" class="field-label" data-i18n="booking.pickupTime">ساعة الاستلام</label>
+                <label for="pickup-time" class="field-label" data-i18n="booking.pickupTime">Pick-up Time</label>
                 <div class="input-wrap">
                   <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
-                    <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.85"/>
+                    <path d="M12 7.5v4.5l3 2" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
                   <select id="pickup-time" name="pickupTime" required></select>
                 </div>
@@ -262,11 +266,11 @@
 
               <!-- Return Time -->
               <div class="form-field">
-                <label for="return-time" class="field-label" data-i18n="booking.returnTime">ساعة الإرجاع</label>
+                <label for="return-time" class="field-label" data-i18n="booking.returnTime">Return Time</label>
                 <div class="input-wrap">
                   <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
-                    <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.85"/>
+                    <path d="M12 7.5v4.5l3 2" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
                   </svg>
                   <select id="return-time" name="returnTime" required></select>
                 </div>
@@ -274,12 +278,12 @@
 
               <!-- Vehicle Category -->
               <div class="form-field">
-                <label for="vehicle-type" class="field-label" data-i18n="booking.vehicleType">نوع السيارة</label>
+                <label for="vehicle-type" class="field-label" data-i18n="booking.vehicleType">Vehicle Type</label>
                 <div class="input-wrap">
                   <svg class="field-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M4 14l2-5.5A2 2 0 0 1 7.9 7h8.2a2 2 0 0 1 1.9 1.5L20 14v4a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H7v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-                    <circle cx="7.5" cy="14" r="1" fill="currentColor"/>
-                    <circle cx="16.5" cy="14" r="1" fill="currentColor"/>
+                    <path d="M4 13.5l2-5A2 2 0 0 1 7.9 7.2h8.2a2 2 0 0 1 1.9 1.3l2 5v3.5a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1V16H7v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-3.5Z" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"/>
+                    <circle cx="7.5" cy="13.5" r="1" fill="currentColor"/>
+                    <circle cx="16.5" cy="13.5" r="1" fill="currentColor"/>
                   </svg>
                   <select id="vehicle-type" name="vehicleType"></select>
                 </div>
@@ -290,16 +294,16 @@
       </div>
     </section>
 
-    <!-- SECTION 04: NOS SERVICES -->
+    <!-- SECTION 04: OUR SERVICES -->
     <section id="services" class="section-block services-section">
       <div class="container">
         <div class="section-header">
           <div class="section-title-row">
             <span class="title-line" aria-hidden="true"></span>
-            <h2 class="section-title" data-i18n="services.title">خدماتنا</h2>
+            <h2 class="section-title" data-i18n="services.title">Our Services</h2>
             <span class="title-line" aria-hidden="true"></span>
           </div>
-          <p class="section-subtitle" data-i18n="services.subtitle">حلول مرنة لكراء السيارات حسب حاجتك</p>
+          <p class="section-subtitle" data-i18n="services.subtitle">Flexible car rental solutions tailored to your journey across Morocco</p>
         </div>
 
         <div id="services-grid" class="services-grid"></div>
@@ -314,26 +318,26 @@
               aria-expanded="false"
               aria-controls="services-extra-grid"
             >
-              <span id="services-extra-toggle-label" data-i18n="services.showMore">عرض المزيد من الخدمات</span>
+              <span id="services-extra-toggle-label" data-i18n="services.showMore">View More Services</span>
             </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 05: ÉTAPES DE RÉSERVATION -->
+    <!-- SECTION 05: BOOKING STEPS -->
     <section id="steps" class="section-block steps-section">
       <div class="container">
         <div class="section-header">
           <div class="section-title-row">
             <span class="title-line" aria-hidden="true"></span>
-            <h2 class="section-title" data-i18n="steps.title">كيف تتم عملية الحجز؟</h2>
+            <h2 class="section-title" data-i18n="steps.title">How Does It Work?</h2>
             <span class="title-line" aria-hidden="true"></span>
           </div>
-          <p class="section-subtitle" data-i18n="steps.subtitle">خطوات بسيطة وسريعة</p>
+          <p class="section-subtitle" data-i18n="steps.subtitle">Book your vehicle in four simple steps</p>
         </div>
 
-        <!-- Desktop Winding Road Illustration -->
+        <!-- Winding Road Illustration -->
         <div class="road-showcase" id="road-showcase">
           <div id="steps-cards-desktop" class="steps-cards-desktop"></div>
 
@@ -391,85 +395,85 @@
       </div>
     </section>
 
-    <!-- SECTION 06: CATALOGUE DES VOITURES -->
+    <!-- SECTION 06: FLEET CATALOGUE -->
     <section id="cars" class="section-block cars-section">
       <div class="container">
         <div class="section-header">
           <div class="section-title-row">
             <span class="title-line" aria-hidden="true"></span>
-            <h2 class="section-title" data-i18n="cars.title">أسطول سياراتنا</h2>
+            <h2 class="section-title" data-i18n="cars.title">Our Fleet</h2>
             <span class="title-line" aria-hidden="true"></span>
           </div>
-          <p class="section-subtitle" data-i18n="cars.subtitle">مجموعة متنوعة تناسب جميع احتياجاتك</p>
+          <p class="section-subtitle" data-i18n="cars.subtitle">A diverse range tailored to every journey</p>
         </div>
 
         <!-- Active Search / Duration Strip -->
         <div id="search-summary-bar" class="search-summary-bar" hidden>
           <div id="search-summary-text" class="search-summary-text"></div>
-          <button type="button" id="reset-search-btn" class="btn-link-reset" data-i18n="cars.resetFilters">إعادة ضبط البحث</button>
+          <button type="button" id="reset-search-btn" class="btn-link-reset" data-i18n="cars.resetFilters">Reset Search</button>
         </div>
 
-        <!-- Category Filters (dépliables / affichés dans le catalogue complet) -->
-        <div id="cars-filters" class="cars-filters" role="tablist" aria-label="تصفية السيارات" hidden>
-          <button type="button" class="filter-tab is-active" data-filter="all" data-i18n="filters.all">جميع السيارات</button>
-          <button type="button" class="filter-tab" data-filter="economic" data-i18n="filters.economic">اقتصادية</button>
+        <!-- Category Filters -->
+        <div id="cars-filters" class="cars-filters" role="tablist" aria-label="Filter cars" hidden>
+          <button type="button" class="filter-tab is-active" data-filter="all" data-i18n="filters.all">All Vehicles</button>
+          <button type="button" class="filter-tab" data-filter="economic" data-i18n="filters.economic">Economy</button>
           <button type="button" class="filter-tab" data-filter="suv" data-i18n="filters.suv">SUV</button>
-          <button type="button" class="filter-tab" data-filter="automatic" data-i18n="filters.automatic">أوتوماتيك</button>
-          <button type="button" class="filter-tab" data-filter="luxury" data-i18n="filters.luxury">فاخرة</button>
+          <button type="button" class="filter-tab" data-filter="automatic" data-i18n="filters.automatic">Automatic</button>
+          <button type="button" class="filter-tab" data-filter="luxury" data-i18n="filters.luxury">Luxury</button>
         </div>
 
         <!-- Fleet Slider / Grid Wrapper -->
         <div class="fleet-stage" id="fleet-stage">
-          <button type="button" id="cars-prev-btn" class="carousel-arrow carousel-prev" aria-label="السابق">
+          <button type="button" id="cars-prev-btn" class="carousel-arrow carousel-prev" aria-label="Previous">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </button>
 
           <div id="cars-grid" class="cars-grid"></div>
 
-          <button type="button" id="cars-next-btn" class="carousel-arrow carousel-next" aria-label="التالي">
+          <button type="button" id="cars-next-btn" class="carousel-arrow carousel-next" aria-label="Next">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </button>
         </div>
 
         <div id="cars-empty-state" class="cars-empty-state" hidden>
-          <p data-i18n="cars.empty">لا توجد سيارات مطابقة لهذا الفلتر حالياً.</p>
-          <button type="button" id="empty-reset-btn" class="btn btn-outline-blue" data-i18n="cars.showAll">عرض جميع السيارات</button>
+          <p data-i18n="cars.empty">No vehicles match the selected filter right now.</p>
+          <button type="button" id="empty-reset-btn" class="btn btn-outline-blue" data-i18n="cars.showAll">View All Cars</button>
         </div>
 
         <div class="cars-toggle-wrap">
           <div class="cars-toggle-actions">
             <button type="button" id="toggle-all-cars-btn" class="btn btn-outline-blue">
-              <span id="toggle-all-cars-label" data-i18n="cars.showAll">عرض جميع السيارات</span>
+              <span id="toggle-all-cars-label" data-i18n="cars.showAll">View All Cars</span>
               <svg class="toggle-arrow-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </button>
             <button type="button" id="cars-filters-toggle" class="btn-filters-toggle" aria-expanded="false" aria-controls="cars-filters">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M4 6h16M7 12h10M10 18h4" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"/>
               </svg>
-              <span data-i18n="cars.filterBtn">تصفية الفئة</span>
+              <span data-i18n="cars.filterBtn">Filter</span>
             </button>
           </div>
           <button type="button" id="fleet-conditions-btn" class="fleet-conditions-link" data-open-conditions>
-            <span data-i18n="cars.conditionsBtn">شروط الكراء</span>
+            <span data-i18n="cars.conditionsBtn">Rental Conditions</span>
           </button>
-          <p class="fleet-indicative-note" data-i18n="cars.indicativeNote">الأسعار المعروضة تقديرية للعرض ويتم تأكيدها عند التحقق من التوفر مع الوكالة.</p>
+          <p class="fleet-indicative-note" data-i18n="cars.indicativeNote">Displayed demonstration prices are indicative and confirmed with the agency upon availability check.</p>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 07: POURQUOI NOUS CHOISIR ? -->
+    <!-- SECTION 07: WHY CHOOSE US / ABOUT US -->
     <section id="why-us" class="section-block why-section">
       <div class="container">
         <div class="section-header">
           <div class="section-title-row">
             <span class="title-line" aria-hidden="true"></span>
-            <h2 class="section-title" data-i18n="why.title">لماذا تختارنا؟</h2>
+            <h2 class="section-title" data-i18n="why.title">Why Choose Us?</h2>
             <span class="title-line" aria-hidden="true"></span>
           </div>
         </div>
@@ -478,38 +482,38 @@
       </div>
     </section>
 
-    <!-- SECTION 08: AVIS CLIENTS -->
+    <!-- SECTION 08: TESTIMONIALS -->
     <section id="testimonials" class="section-block testimonials-section">
       <div class="container">
         <div class="testimonials-banner">
           <div class="section-header section-header-light">
             <div class="section-title-row">
               <span class="title-line title-line-light" aria-hidden="true"></span>
-              <h2 class="section-title" data-i18n="testimonials.title">ماذا يقول عملاؤنا؟</h2>
+              <h2 class="section-title" data-i18n="testimonials.title">Customer Reviews</h2>
               <span class="title-line title-line-light" aria-hidden="true"></span>
             </div>
             <p class="testimonials-demo-note" data-i18n="testimonials.demoNote">
-              أمثلة آراء تجريبية — مخصصة للعرض ويمكن استبدالها بتقييمات عملائكم الحقيقية
+              Demo sample reviews for preview — ready to be replaced with verified client feedback
             </p>
           </div>
 
           <div class="testimonials-stage">
-            <button type="button" id="reviews-prev-btn" class="carousel-arrow carousel-arrow-light carousel-prev" aria-label="التقييم السابق">
+            <button type="button" id="reviews-prev-btn" class="carousel-arrow carousel-arrow-light carousel-prev" aria-label="Previous review">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </button>
 
             <div id="testimonials-grid" class="testimonials-grid"></div>
 
-            <button type="button" id="reviews-next-btn" class="carousel-arrow carousel-arrow-light carousel-next" aria-label="التقييم التالي">
+            <button type="button" id="reviews-next-btn" class="carousel-arrow carousel-arrow-light carousel-next" aria-label="Next review">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </button>
           </div>
 
-          <div id="testimonials-dots" class="testimonials-dots" role="tablist" aria-label="شرائح التقييمات"></div>
+          <div id="testimonials-dots" class="testimonials-dots" role="tablist" aria-label="Review slides"></div>
         </div>
       </div>
     </section>
@@ -520,7 +524,7 @@
         <div class="section-header">
           <div class="section-title-row">
             <span class="title-line" aria-hidden="true"></span>
-            <h2 class="section-title" data-i18n="faq.title">الأسئلة الشائعة</h2>
+            <h2 class="section-title" data-i18n="faq.title">Frequently Asked Questions</h2>
             <span class="title-line" aria-hidden="true"></span>
           </div>
         </div>
@@ -546,44 +550,44 @@
       </div>
     </section>
 
-    <!-- SECTION 10: LOCALISATION & GOOGLE MAPS (positionnée avant la bannière finale ; masquée tant que non configurée) -->
+    <!-- SECTION 10: LOCATION & GOOGLE MAPS (hidden when unconfigured) -->
     <section id="location" class="section-block location-section">
       <div class="container">
         <div class="section-header">
           <div class="section-title-row">
             <span class="title-line" aria-hidden="true"></span>
-            <h2 class="section-title" data-i18n="location.title">موقع الوكالة وساعات العمل</h2>
+            <h2 class="section-title" data-i18n="location.title">Contact Us</h2>
             <span class="title-line" aria-hidden="true"></span>
           </div>
-          <p class="section-subtitle" data-i18n="location.subtitle">تواصل معنا أو زر مقر الوكالة للاستعلام والاستلام</p>
+          <p class="section-subtitle" data-i18n="location.subtitle">Reach our team or visit the agency office for assistance and pick-up</p>
         </div>
 
         <div id="location-grid" class="location-grid">
           <div id="location-info-card" class="location-info-card">
             <div class="location-detail-list">
               <div id="location-city-row" class="location-detail-item">
-                <span class="location-detail-label" data-i18n="location.cityLabel">المدينة</span>
+                <span class="location-detail-label" data-i18n="location.cityLabel">City</span>
                 <strong id="location-city-text" class="location-detail-val"></strong>
               </div>
               <div id="location-address-row" class="location-detail-item">
-                <span class="location-detail-label" data-i18n="location.addressLabel">العنوان</span>
+                <span class="location-detail-label" data-i18n="location.addressLabel">Address</span>
                 <strong id="location-address-text" class="location-detail-val"></strong>
               </div>
               <div id="location-hours-row" class="location-detail-item">
-                <span class="location-detail-label" data-i18n="location.hoursLabel">أوقات العمل</span>
+                <span class="location-detail-label" data-i18n="location.hoursLabel">Opening Hours</span>
                 <strong id="location-hours-text" class="location-detail-val"></strong>
               </div>
             </div>
 
             <div id="location-actions" class="location-actions">
               <a id="location-directions-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-blue" hidden>
-                <span data-i18n="location.directionsBtn">الاتجاهات على الخريطة</span>
+                <span data-i18n="location.directionsBtn">Directions</span>
               </a>
               <a id="location-call-btn" href="#" class="btn btn-outline-blue">
-                <span data-i18n="location.callBtn">اتصل بالوكالة</span>
+                <span data-i18n="location.callBtn">Call Us</span>
               </a>
               <a id="location-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-car-book">
-                <span data-i18n="location.whatsappBtn">واتساب الوكالة</span>
+                <span data-i18n="location.whatsappBtn">WhatsApp</span>
               </a>
             </div>
           </div>
@@ -604,7 +608,7 @@
       </div>
     </section>
 
-    <!-- SECTION 10B: RÉSERVATION FINALE -->
+    <!-- SECTION 10B: FINAL BOOKING BANNER -->
     <section id="final-cta" class="section-block final-cta-section">
       <div class="container">
         <div class="final-cta-banner">
@@ -621,9 +625,9 @@
           <div class="final-cta-overlay" aria-hidden="true"></div>
 
           <div class="final-cta-content">
-            <h2 class="final-cta-title" data-i18n="finalCta.title">احجز سيارتك الآن</h2>
+            <h2 class="final-cta-title" data-i18n="finalCta.title">Book Your Car Today</h2>
             <p class="final-cta-subtitle" data-i18n="finalCta.subtitle">
-              واستمتع بخدمة موثوقة، مرنة وبأسعار تنافسية
+              Enjoy reliable, flexible service and competitive rates across Morocco
             </p>
 
             <div class="final-cta-buttons">
@@ -632,19 +636,19 @@
                   <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.28-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.13.65-.08.18-.21.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
                 </svg>
                 <span class="btn-cta-stack">
-                  <strong data-i18n="finalCta.whatsappLabel">تواصل عبر واتساب</strong>
+                  <strong data-i18n="finalCta.whatsappLabel">Contact via WhatsApp</strong>
                   <span id="final-whatsapp-num" class="btn-phone-num" dir="ltr" hidden></span>
                 </span>
               </a>
 
-              <span class="cta-or-divider" data-i18n="finalCta.or">أو</span>
+              <span class="cta-or-divider" data-i18n="finalCta.or">or</span>
 
               <a id="final-phone-btn" href="#location" class="btn btn-cta-phone">
                 <svg class="icon-phone-lg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.9Z" fill="currentColor"/>
                 </svg>
                 <span class="btn-cta-stack">
-                  <strong data-i18n="finalCta.callLabel">اتصل بنا</strong>
+                  <strong data-i18n="finalCta.callLabel">Call Us</strong>
                   <span id="final-phone-num" class="btn-phone-num" dir="ltr" hidden></span>
                 </span>
               </a>
@@ -660,34 +664,34 @@
     <div class="container footer-grid">
       <!-- Brand Column -->
       <div class="footer-col footer-brand-col">
-        <img id="footer-brand-logo" src="/assets/logo/logo-white.svg" alt="" width="196" height="42" class="footer-logo" />
-        <p id="footer-brand-desc" class="footer-desc"></p>
+        <img id="footer-brand-logo" src="/assets/logo/logo-white.svg" alt="Ta3n Kira2 Sayarat" width="226" height="52" class="footer-logo" />
+        <p id="footer-brand-desc" class="footer-desc">Your trusted car rental partner in Morocco with modern vehicles, clear terms and transparent pricing.</p>
         <div id="footer-socials" class="footer-socials"></div>
       </div>
 
       <!-- Quick Links Column -->
       <div class="footer-col footer-acc-col">
         <button type="button" class="footer-heading footer-acc-trigger" aria-expanded="false" aria-controls="footer-quick-links">
-          <span data-i18n="footer.quickLinks">روابط سريعة</span>
+          <span data-i18n="footer.quickLinks">Quick Links</span>
           <svg class="footer-acc-chevron" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
         <ul id="footer-quick-links" class="footer-links footer-acc-panel">
-          <li><a href="#hero" data-i18n="nav.home">الرئيسية</a></li>
-          <li><a href="#cars" data-i18n="nav.cars">السيارات</a></li>
-          <li><a href="#services" data-i18n="nav.services">خدماتنا</a></li>
-          <li><a href="#why-us" data-i18n="nav.advantages">مزايا</a></li>
-          <li><a href="#faq" data-i18n="nav.faq">الأسئلة</a></li>
+          <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+          <li><a href="#cars" data-i18n="nav.cars">Our Cars</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#why-us" data-i18n="nav.advantages">About Us</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
         </ul>
       </div>
 
       <!-- Services Column -->
       <div class="footer-col footer-acc-col">
         <button type="button" class="footer-heading footer-acc-trigger" aria-expanded="false" aria-controls="footer-services-list">
-          <span data-i18n="footer.servicesTitle">الخدمات</span>
+          <span data-i18n="footer.servicesTitle">Services</span>
           <svg class="footer-acc-chevron" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
         <ul id="footer-services-list" class="footer-links footer-acc-panel"></ul>
@@ -695,10 +699,10 @@
 
       <!-- Contact & Hours Column -->
       <div id="footer-contact-col" class="footer-col footer-contact-col">
-        <h3 id="footer-contact-heading" class="footer-heading" data-i18n="footer.contactTitle">معلومات الاتصال</h3>
+        <h3 id="footer-contact-heading" class="footer-heading" data-i18n="footer.contactTitle">Contact Us</h3>
         <ul id="footer-contact-list" class="footer-contact"></ul>
 
-        <h3 id="footer-hours-heading" class="footer-heading footer-hours-heading" data-i18n="footer.hoursTitle">أوقات العمل</h3>
+        <h3 id="footer-hours-heading" class="footer-heading footer-hours-heading" data-i18n="footer.hoursTitle">Opening Hours</h3>
         <p id="footer-hours-text" class="footer-hours"></p>
       </div>
     </div>
@@ -707,11 +711,11 @@
       <div class="container footer-bottom-inner">
         <p id="footer-copyright" class="footer-copyright"></p>
         <div class="footer-legal-links">
-          <button type="button" class="footer-legal-btn" data-open-conditions data-i18n="footer.conditionsLink">شروط الكراء</button>
+          <button type="button" class="footer-legal-btn" data-open-conditions data-i18n="footer.conditionsLink">Rental Conditions</button>
           <span aria-hidden="true">·</span>
-          <button type="button" class="footer-legal-btn" data-legal="terms" data-i18n="footer.legalNotice">الشروط القانونية</button>
+          <button type="button" class="footer-legal-btn" data-legal="terms" data-i18n="footer.legalNotice">Legal Notice</button>
           <span aria-hidden="true">·</span>
-          <button type="button" class="footer-legal-btn" data-legal="privacy" data-i18n="footer.privacyPolicy">سياسة الخصوصية</button>
+          <button type="button" class="footer-legal-btn" data-legal="privacy" data-i18n="footer.privacyPolicy">Privacy Policy</button>
         </div>
       </div>
     </div>
@@ -720,9 +724,9 @@
   <!-- CAR DETAILS & ESTIMATOR MODAL -->
   <div id="car-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-car-title" hidden>
     <div class="modal-panel car-modal-panel">
-      <button type="button" id="car-modal-close" class="modal-close-btn" aria-label="إغلاق">
+      <button type="button" id="car-modal-close" class="modal-close-btn" aria-label="Close">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
       </button>
 
@@ -738,41 +742,41 @@
           <div id="modal-car-specs" class="modal-specs-grid"></div>
 
           <div class="modal-features-block">
-            <h4 data-i18n="modal.includedFeatures">المميزات المشمولة</h4>
+            <h4 data-i18n="modal.includedFeatures">Included Features</h4>
             <ul id="modal-car-features" class="modal-features-list"></ul>
           </div>
 
           <div class="modal-calculator">
-            <h4 data-i18n="modal.estimateTitle">حساب السعر التقديري</h4>
+            <h4 data-i18n="modal.estimateTitle">Price Estimator</h4>
             <div class="modal-calc-grid">
               <label class="modal-calc-field">
-                <span data-i18n="booking.pickupLocation">مكان الاستلام</span>
+                <span data-i18n="booking.pickupLocation">Pick-up Location</span>
                 <select id="modal-pickup-location"></select>
               </label>
               <label class="modal-calc-field">
-                <span data-i18n="booking.returnLocation">مكان إرجاع السيارة</span>
+                <span data-i18n="booking.returnLocation">Return Location</span>
                 <select id="modal-return-location"></select>
               </label>
               <label class="modal-calc-field">
-                <span data-i18n="booking.startDate">تاريخ البداية</span>
+                <span data-i18n="booking.startDate">Pick-up Date</span>
                 <input type="date" id="modal-start-date" />
               </label>
               <label class="modal-calc-field">
-                <span data-i18n="booking.pickupTime">ساعة الاستلام</span>
+                <span data-i18n="booking.pickupTime">Pick-up Time</span>
                 <select id="modal-pickup-time"></select>
               </label>
               <label class="modal-calc-field">
-                <span data-i18n="booking.endDate">تاريخ النهاية</span>
+                <span data-i18n="booking.endDate">Return Date</span>
                 <input type="date" id="modal-end-date" />
               </label>
               <label class="modal-calc-field">
-                <span data-i18n="booking.returnTime">ساعة الإرجاع</span>
+                <span data-i18n="booking.returnTime">Return Time</span>
                 <select id="modal-return-time"></select>
               </label>
             </div>
 
             <div id="modal-extras-wrap" class="modal-extras-wrap" hidden>
-              <p class="modal-extras-title" data-i18n="modal.extrasTitle">إضافات اختيارية:</p>
+              <p class="modal-extras-title" data-i18n="modal.extrasTitle">Optional extras:</p>
               <div id="modal-extras-list" class="modal-extras-list"></div>
             </div>
 
@@ -789,15 +793,15 @@
             </div>
 
             <p class="modal-disclaimer">
-              <span data-i18n="modal.disclaimer">هذا تقدير أولي فقط؛ يتم إرسال طلب الحجز عبر واتساب لتأكيد توفر السيارة من طرف الوكالة.</span>
-              <button type="button" class="inline-conditions-link" data-open-conditions data-i18n="cars.conditionsBtn">شروط الكراء</button>
+              <span data-i18n="modal.disclaimer">Indicative estimate only: your inquiry is sent via WhatsApp for availability confirmation by the agency.</span>
+              <button type="button" class="inline-conditions-link" data-open-conditions data-i18n="cars.conditionsBtn">Rental Conditions</button>
             </p>
 
             <a id="modal-whatsapp-submit" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-cta-whatsapp modal-wa-submit">
               <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.28-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.13.65-.08.18-.21.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
               </svg>
-              <span data-i18n="modal.sendWhatsapp">إرسال طلب الحجز عبر واتساب</span>
+              <span data-i18n="modal.sendWhatsapp">Send Booking via WhatsApp</span>
             </a>
           </div>
         </div>
@@ -808,9 +812,9 @@
   <!-- SERVICE DETAILS & CUSTOM REQUEST MODAL -->
   <div id="service-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="service-modal-title" hidden>
     <div class="modal-panel service-modal-panel">
-      <button type="button" id="service-modal-close" class="modal-close-btn" aria-label="إغلاق">
+      <button type="button" id="service-modal-close" class="modal-close-btn" aria-label="Close">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
       </button>
 
@@ -825,17 +829,17 @@
       <img id="service-modal-img" class="service-modal-img" src="" alt="" hidden referrerpolicy="no-referrer" />
 
       <div class="service-modal-highlights-wrap">
-        <h4 data-i18n="services.includedTitle">ما تشمله الخدمة:</h4>
+        <h4 data-i18n="services.includedTitle">What is included:</h4>
         <ul id="service-modal-highlights" class="modal-features-list service-modal-highlights"></ul>
       </div>
 
       <div class="service-modal-form">
         <label class="modal-calc-field">
-          <span data-i18n="services.cityLabel">المدينة أو المطار (اختياري)</span>
+          <span data-i18n="services.cityLabel">City or Airport (optional)</span>
           <select id="service-modal-city"></select>
         </label>
         <label class="modal-calc-field">
-          <span data-i18n="services.notesLabel">ملاحظات إضافية (اختياري)</span>
+          <span data-i18n="services.notesLabel">Additional Notes (optional)</span>
           <input type="text" id="service-modal-notes" maxlength="160" placeholder="..." />
         </label>
 
@@ -845,7 +849,7 @@
           <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
             <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.28-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.13.65-.08.18-.21.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
           </svg>
-          <span data-i18n="services.modalCta">إرسال طلب مخصص عبر واتساب</span>
+          <span data-i18n="services.modalCta">Send Custom Inquiry via WhatsApp</span>
         </a>
       </div>
     </div>
@@ -854,12 +858,12 @@
   <!-- RENTAL CONDITIONS MODAL -->
   <div id="conditions-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="conditions-modal-title" hidden>
     <div class="modal-panel legal-modal-panel conditions-modal-panel">
-      <button type="button" id="conditions-modal-close" class="modal-close-btn" aria-label="إغلاق">
+      <button type="button" id="conditions-modal-close" class="modal-close-btn" aria-label="Close">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
       </button>
-      <h3 id="conditions-modal-title" class="legal-modal-title" data-i18n="conditions.title">شروط الكراء</h3>
+      <h3 id="conditions-modal-title" class="legal-modal-title" data-i18n="conditions.title">Rental Conditions</h3>
       <p id="conditions-modal-subtitle" class="conditions-modal-subtitle" data-i18n="conditions.subtitle"></p>
       <p id="conditions-template-note" class="conditions-template-note" data-i18n="conditions.templateNote" hidden></p>
       <dl id="conditions-modal-list" class="conditions-list"></dl>
@@ -869,9 +873,9 @@
   <!-- LEGAL / PRIVACY MODAL -->
   <div id="legal-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title" hidden>
     <div class="modal-panel legal-modal-panel">
-      <button type="button" id="legal-modal-close" class="modal-close-btn" aria-label="إغلاق">
+      <button type="button" id="legal-modal-close" class="modal-close-btn" aria-label="Close">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
       </button>
       <h3 id="legal-modal-title" class="legal-modal-title"></h3>
@@ -879,17 +883,17 @@
     </div>
   </div>
 
-  <!-- FLOATING WHATSAPP (Pill with icon+text on desktop, circular icon-only on mobile) & BACK TO TOP -->
-  <a id="floating-whatsapp" class="floating-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب">
+  <!-- FLOATING WHATSAPP & BACK TO TOP -->
+  <a id="floating-whatsapp" class="floating-whatsapp" href="#" target="_blank" rel="noopener noreferrer" aria-label="Contact via WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true">
       <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.28-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.13.65-.08.18-.21.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
     </svg>
-    <span class="floating-wa-label" data-i18n="finalCta.floatingLabel">واتساب مباشر</span>
+    <span class="floating-wa-label" data-i18n="finalCta.floatingLabel">WhatsApp</span>
   </a>
 
-  <button type="button" id="back-to-top" class="back-to-top" aria-label="العودة إلى الأعلى" hidden>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
     <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
   </button>
 

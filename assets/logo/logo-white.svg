@@ -1,12 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" fill="none">
-  <path d="M56 21H72" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M60 27H76" stroke="#22C55E" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M56 33H69" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M7 33.5C7 30.2 8.7 27.6 11.4 26.2L16.8 16.5C18 14.3 20.3 13 22.8 13H41.2C43.7 13 46 14.3 47.2 16.5L52.6 26.2C55.3 27.6 57 30.2 57 33.5V39.5C57 41.2 55.6 42.5 54 42.5H50.5C48.8 42.5 47.5 41.2 47.5 39.5V38H16.5V39.5C16.5 41.2 15.2 42.5 13.5 42.5H10C8.4 42.5 7 41.2 7 39.5V33.5Z" fill="#FFFFFF"/>
-  <path d="M19.8 16.5L15.4 25.2H48.6L44.2 16.5C43.6 15.5 42.6 15 41.5 15H22.5C21.4 15 20.4 15.5 19.8 16.5Z" fill="#0B2A5B"/>
-  <ellipse cx="15" cy="31.5" rx="3.8" ry="2.2" fill="#1791E8"/>
-  <ellipse cx="49" cy="31.5" rx="3.8" ry="2.2" fill="#1791E8"/>
-  <rect x="24" y="31" width="16" height="4" rx="2" fill="#0B2A5B" opacity="0.25"/>
-  <text x="82" y="25" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="16" letter-spacing="0.4" fill="#FFFFFF">TA3N KIRA2</text>
-  <text x="82" y="40" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="700" font-size="12.5" letter-spacing="2.6" fill="#60A5FA">SAYARAT</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 52" fill="none">
+  <defs>
+    <linearGradient id="logoWhiteKinetic" x1="6" y1="40" x2="72" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#16BE59"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0 2)">
+    <path d="M5 39.5C22 35.5 50 35.5 71 39.5" stroke="url(#logoWhiteKinetic)" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M16 43.8C30 41.4 49 41.4 62 43.5" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M7.5 31.8L9.2 21.5C9.6 19.6 11.1 18.2 13 17.7L20.5 16L27.5 9.8C29.4 8.2 31.8 7.3 34.4 7.3H45.2C48.1 7.3 50.9 8.5 52.8 10.6L58.8 17.1L66.8 19.4C69.6 20.2 71.5 22.7 71.5 25.6V31.4C71.5 32.9 70.3 34.1 68.8 34.1H64C63.3 30.6 60.2 28 56.5 28C52.8 28 49.7 30.6 49 34.1H29C28.3 30.6 25.2 28 21.5 28C17.8 28 14.7 30.6 14 34.1H10.2C8.6 34.1 7.3 33.1 7.5 31.8Z" fill="#FFFFFF"/>
+    <path d="M23.5 16.5L29.5 11.4C30.8 10.4 32.4 9.9 34.1 9.9H44.4C46.3 9.9 48.1 10.7 49.4 12.1L54.1 16.9H23.5V16.5Z" fill="#092855"/>
+    <path d="M64.2 22.8H70.4C70.9 22.8 71.3 23.2 71.3 23.8C71.3 24.5 70.7 25.1 70 25.1H65.1L64.2 22.8Z" fill="#38BDF8"/>
+    <circle cx="21.5" cy="34.1" r="5.3" fill="#041634" stroke="#FFFFFF" stroke-width="1.3"/>
+    <circle cx="21.5" cy="34.1" r="2.1" fill="#38BDF8"/>
+    <circle cx="56.5" cy="34.1" r="5.3" fill="#041634" stroke="#FFFFFF" stroke-width="1.3"/>
+    <circle cx="56.5" cy="34.1" r="2.1" fill="#38BDF8"/>
+  </g>
+  <rect x="78" y="10" width="1.6" height="32" rx="0.8" fill="#38BDF8" fill-opacity="0.4"/>
+  <text x="87" y="23.5" font-family="Inter, Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="16" letter-spacing="0.4" fill="#FFFFFF">TA3N KIRA2</text>
+  <text x="87" y="36.5" font-family="Inter, Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="12" letter-spacing="2.2" fill="#7DD3FC">SAYARAT</text>
+  <text x="87" y="46.5" font-family="Inter, Manrope, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="7.5" letter-spacing="2.3" fill="#38BDF8">CAR RENTAL</text>
 </svg>
