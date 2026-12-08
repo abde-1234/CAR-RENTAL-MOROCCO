@@ -1106,6 +1106,7 @@ html[dir="ltr"] .hero-brush-underline {
   position: relative;
   width: 100%;
   height: 196px;
+  overflow: hidden;
 }
 
 .booking-road-svg {
@@ -1119,10 +1120,10 @@ html[dir="ltr"] .hero-brush-underline {
   top: 0;
   left: 0;
   width: 112px;
-  height: 46px;
+  height: 42px;
   pointer-events: none;
   z-index: 4;
-  will-change: transform;
+  will-change: transform, opacity;
   transform-origin: center center;
 }
 
@@ -1130,7 +1131,7 @@ html[dir="ltr"] .hero-brush-underline {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  filter: drop-shadow(0 8px 10px rgba(4, 22, 52, 0.34));
+  filter: drop-shadow(0 6px 8px rgba(4, 22, 52, 0.34));
 }
 
 /* ==========================================================================
@@ -1724,14 +1725,19 @@ html[dir="ltr"] .toggle-arrow-icon {
 .faq-visual-stage {
   position: relative;
   width: 100%;
-  max-width: 430px;
+  max-width: 450px;
+}
+
+.faq-picture {
+  display: block;
+  width: 100%;
 }
 
 .faq-illustration-img {
   width: 100%;
   height: auto;
   display: block;
-  filter: drop-shadow(0 12px 22px rgba(9, 40, 85, 0.14));
+  filter: drop-shadow(0 14px 24px rgba(9, 40, 85, 0.14));
 }
 
 .faq-accordion {
@@ -1870,66 +1876,88 @@ html[dir="ltr"] .faq-accordion {
 }
 
 .final-cta-buttons {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
   gap: 14px;
+  max-width: 540px;
+  margin-inline: auto;
+}
+
+.btn-cta-whatsapp,
+.btn-cta-phone {
+  width: 100%;
+  height: 52px;
+  min-height: 52px;
+  padding: 0 18px;
+  border-radius: 14px;
+  gap: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 .btn-cta-whatsapp {
-  background: linear-gradient(135deg, var(--btn-wa-start), var(--btn-wa-end));
+  background: #25d366;
   color: #ffffff;
-  padding: 11px 24px;
-  border-radius: var(--radius-pill);
-  box-shadow: 0 8px 22px rgba(22, 190, 89, 0.38);
+  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.34);
 }
 
 .btn-cta-whatsapp:hover {
+  background: #1ebe5d;
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(22, 190, 89, 0.48);
+  box-shadow: 0 12px 26px rgba(37, 211, 102, 0.44);
 }
 
 .btn-cta-phone {
   background: #ffffff;
   color: var(--navy-800);
-  padding: 11px 24px;
-  border-radius: var(--radius-pill);
-  box-shadow: 0 8px 22px rgba(4, 22, 52, 0.24);
+  box-shadow: 0 8px 20px rgba(4, 22, 52, 0.2);
 }
 
 .btn-cta-phone:hover {
   transform: translateY(-2px);
-  background: var(--surface-tint);
+  background: #f4f8ff;
+  box-shadow: 0 12px 26px rgba(4, 22, 52, 0.28);
 }
 
 .icon-wa-lg,
 .icon-phone-lg {
-  width: 26px;
-  height: 26px;
+  width: 22px;
+  height: 22px;
   flex-shrink: 0;
+  display: block;
+}
+
+.btn-cta-whatsapp .icon-wa-lg {
+  color: #ffffff;
 }
 
 .btn-cta-phone .icon-phone-lg {
-  color: var(--blue-600);
+  color: var(--navy-800);
 }
 
 .btn-cta-stack {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: flex-start;
   text-align: start;
-  line-height: 1.25;
+  min-width: 0;
+  line-height: 1.18;
 }
 
 .btn-cta-stack strong {
-  font-size: 0.9rem;
+  font-size: 0.94rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  max-width: 100%;
 }
 
 .btn-phone-num {
-  font-size: 1rem;
-  font-weight: 800;
+  font-size: 0.8rem;
+  font-weight: 700;
   font-variant-numeric: tabular-nums;
+  opacity: 0.92;
 }
 
 .cta-or-divider {

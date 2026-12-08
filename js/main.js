@@ -1545,53 +1545,149 @@ function setupAnimatedRoad() {
 
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const totalLen = path.getTotalLength();
-  let ticking = false;
+  const LOOP_DURATION_MS = 9500;
+  const START_T = 0.04;
+  const END_T = 0.96;
 
-  function positionCar(scrollProgress) {
+  let wrapWidth = roadWrap.clientWidth || 0;
+  let wrapHeight = roadWrap.clientHeight || 0;
+  let carWidth = carEl.offsetWidth || 112;
+  let carHeight = carEl.offsetHeight || 42;
+  let currentProgress = 0.36;
+  let lastTimestamp = null;
+  let rafId = null;
+  let isInView = true;
+
+  function measure() {
+    wrapWidth = roadWrap.clientWidth || 0;
+    wrapHeight = roadWrap.clientHeight || 0;
+    carWidth = carEl.offsetWidth || 112;
+    carHeight = carEl.offsetHeight || 42;
+  }
+
+  function positionCar(progress) {
+    if (wrapWidth <= 0 || wrapHeight <= 0) return;
+
     const isRtl = document.documentElement.dir === 'rtl';
-    const clamped = Math.max(0.08, Math.min(0.92, scrollProgress));
+    const clamped = Math.max(START_T, Math.min(END_T, progress));
     const pathRatio = isRtl ? 1 - clamped : clamped;
     const dist = pathRatio * totalLen;
+
     const pt = path.getPointAtLength(dist);
-    const ptAhead = path.getPointAtLength(Math.min(totalLen, dist + 6));
-    const angle = (Math.atan2(ptAhead.y - pt.y, ptAhead.x - pt.x) * 180) / Math.PI;
+    const ptBehind = path.getPointAtLength(Math.max(0, dist - 5));
+    const ptAhead = path.getPointAtLength(Math.min(totalLen, dist + 5));
 
-    const wrapRect = roadWrap.getBoundingClientRect();
-    if (wrapRect.width > 0) {
-      const xPx = (pt.x / 1200) * wrapRect.width - carEl.offsetWidth / 2;
-      const yPx = (pt.y / 230) * wrapRect.height - carEl.offsetHeight * 0.62;
+    const scaleX = wrapWidth / 1200;
+    const scaleY = wrapHeight / 230;
+    const dxPx = (ptAhead.x - ptBehind.x) * scaleX;
+    const dyPx = (ptAhead.y - ptBehind.y) * scaleY;
+    const angle = (Math.atan2(dyPx, dxPx) * 180) / Math.PI;
 
-      carEl.style.transform = `translate3d(${xPx.toFixed(1)}px, ${yPx.toFixed(1)}px, 0) rotate(${angle.toFixed(1)}deg)`;
-      /* La découpe road_car_cutout regarde vers la gauche par défaut */
-      if (carImg) {
-        carImg.style.transform = isRtl ? 'scaleX(1)' : 'scaleX(-1)';
+    const xPx = pt.x * scaleX - carWidth / 2;
+    const yPx = pt.y * scaleY - carHeight * 0.72;
+
+    let opacity = 1;
+    if (!prefersReduced) {
+      const fadeSpan = 0.07;
+      if (clamped < START_T + fadeSpan) {
+        opacity = (clamped - START_T) / fadeSpan;
+      } else if (clamped > END_T - fadeSpan) {
+        opacity = (END_T - clamped) / fadeSpan;
       }
+      opacity = Math.max(0, Math.min(1, opacity));
+    }
+
+    carEl.style.opacity = opacity.toFixed(2);
+    carEl.style.transform = `translate3d(${xPx.toFixed(1)}px, ${yPx.toFixed(1)}px, 0) rotate(${angle.toFixed(2)}deg)`;
+
+    /* La découpe road_car_yellow regarde vers la gauche par défaut */
+    if (carImg) {
+      carImg.style.transform = isRtl ? 'scaleX(1)' : 'scaleX(-1)';
     }
   }
 
-  function updateOnScroll() {
-    ticking = false;
-    if (prefersReduced) {
-      positionCar(0.36);
+  function tick(timestamp) {
+    if (!isInView || document.hidden || prefersReduced) {
+      rafId = null;
+      lastTimestamp = null;
       return;
     }
-    const rect = section.getBoundingClientRect();
-    const vh = window.innerHeight || 800;
-    const raw = (vh - rect.top) / (vh + rect.height * 0.65);
-    positionCar(raw);
+
+    if (lastTimestamp === null) {
+      lastTimestamp = timestamp;
+    }
+    const delta = Math.min(100, timestamp - lastTimestamp);
+    lastTimestamp = timestamp;
+
+    const span = END_T - START_T;
+    currentProgress += (delta / LOOP_DURATION_MS) * span;
+    if (currentProgress > END_T) {
+      currentProgress = START_T + ((currentProgress - END_T) % span);
+    }
+
+    positionCar(currentProgress);
+    rafId = window.requestAnimationFrame(tick);
   }
 
-  function requestUpdate() {
-    if (!ticking) {
-      ticking = true;
-      window.requestAnimationFrame(updateOnScroll);
+  function startLoop() {
+    if (prefersReduced) {
+      measure();
+      positionCar(0.5);
+      return;
+    }
+    if (rafId === null && isInView && !document.hidden) {
+      lastTimestamp = null;
+      rafId = window.requestAnimationFrame(tick);
     }
   }
 
-  window.__syncRoadCar = updateOnScroll;
-  window.addEventListener('scroll', requestUpdate, { passive: true });
-  window.addEventListener('resize', requestUpdate);
-  updateOnScroll();
+  function syncRoadCar() {
+    measure();
+    positionCar(prefersReduced ? 0.5 : currentProgress);
+    startLoop();
+  }
+
+  if (typeof window.IntersectionObserver === 'function') {
+    const observer = new window.IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        isInView = Boolean(entry && entry.isIntersecting);
+        if (isInView) {
+          startLoop();
+        } else if (rafId !== null) {
+          window.cancelAnimationFrame(rafId);
+          rafId = null;
+          lastTimestamp = null;
+        }
+      },
+      { threshold: 0.05 }
+    );
+    observer.observe(section);
+  }
+
+  if (typeof window.ResizeObserver === 'function') {
+    const resizeObs = new window.ResizeObserver(() => {
+      measure();
+      positionCar(prefersReduced ? 0.5 : currentProgress);
+    });
+    resizeObs.observe(roadWrap);
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+        rafId = null;
+        lastTimestamp = null;
+      }
+    } else {
+      startLoop();
+    }
+  });
+
+  window.__syncRoadCar = syncRoadCar;
+  window.addEventListener('resize', syncRoadCar);
+  syncRoadCar();
 }
 
 function setupScrollSpy() {

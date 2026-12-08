@@ -386,9 +386,9 @@
               </g>
             </svg>
 
-            <!-- Animated moving photorealistic cutout car along the road -->
+            <!-- Animated moving photorealistic yellow cutout car along the road -->
             <div id="road-animated-car" class="road-animated-car">
-              <img src="/src/assets/images/road_car_cutout_1796590130097.webp" alt="" width="420" height="173" referrerpolicy="no-referrer" />
+              <img src="/src/assets/images/road_car_yellow_1796749509196.webp" alt="" width="420" height="158" referrerpolicy="no-referrer" />
             </div>
           </div>
         </div>
@@ -534,16 +534,19 @@
 
           <div class="faq-visual" aria-hidden="true">
             <div class="faq-visual-stage">
-              <img
-                src="/src/assets/images/faq_illustration_3d_1796590129645.webp"
-                alt=""
-                class="faq-illustration-img"
-                width="920"
-                height="597"
-                loading="eager"
-                decoding="async"
-                referrerpolicy="no-referrer"
-              />
+              <picture class="faq-picture">
+                <source media="(max-width: 767px)" srcset="/src/assets/images/faq_three_cars_mobile_1796750681159.webp" />
+                <img
+                  src="/src/assets/images/faq_three_cars_1796749509342.webp"
+                  alt=""
+                  class="faq-illustration-img"
+                  width="918"
+                  height="720"
+                  loading="eager"
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                />
+              </picture>
             </div>
           </div>
         </div>
@@ -633,8 +636,9 @@
 
             <div class="final-cta-buttons">
               <a id="final-whatsapp-btn" href="#booking-form" class="btn btn-cta-whatsapp" target="_blank" rel="noopener noreferrer">
-                <svg class="icon-wa-lg" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.01c-.24.68-1.42 1.3-1.97 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.28-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.13.65-.08.18-.21.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.13.07.72-.17 1.4z"/>
+                <svg class="icon-wa-lg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.14c-1.51 0-2.98-.4-4.27-1.17l-.31-.18-3.12.82.83-3.04-.2-.32a8.2 8.2 0 0 1-1.26-4.34c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.15 8.24z"/>
+                  <path d="M16.56 14.37c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.04-.38-1.99-1.22-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.34-.76-1.83-.2-.48-.4-.42-.55-.42h-.47c-.16 0-.43.06-.66.31-.23.25-.87.85-.87 2.06 0 1.21.89 2.39 1.01 2.55.12.17 1.74 2.66 4.22 3.73.59.25 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.14-1.17-.06-.1-.22-.16-.47-.29z"/>
                 </svg>
                 <span class="btn-cta-stack">
                   <strong data-i18n="finalCta.whatsappLabel">Contact via WhatsApp</strong>
@@ -645,8 +649,8 @@
               <span class="cta-or-divider" data-i18n="finalCta.or">or</span>
 
               <a id="final-phone-btn" href="#location" class="btn btn-cta-phone">
-                <svg class="icon-phone-lg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.9Z" fill="currentColor"/>
+                <svg class="icon-phone-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
                 </svg>
                 <span class="btn-cta-stack">
                   <strong data-i18n="finalCta.callLabel">Call Us</strong>

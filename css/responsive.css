@@ -510,8 +510,8 @@
   }
 
   .road-animated-car {
-    width: 60px;
-    height: 25px;
+    width: 64px;
+    height: 24px;
   }
 
   /* 07 — Catalogue Automobile Mobile : 3 cartes compactes côte à côte avec flèches latérales */
@@ -846,7 +846,7 @@
   }
 
   .faq-visual-stage {
-    max-width: 150px;
+    max-width: 132px;
   }
 
   .faq-accordion {
@@ -913,8 +913,10 @@
   .final-cta-buttons {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 9px;
+    gap: 10px;
     width: 100%;
+    max-width: 460px;
+    margin-inline: auto;
   }
 
   .cta-or-divider {
@@ -924,24 +926,28 @@
   .btn-cta-whatsapp,
   .btn-cta-phone {
     width: 100%;
-    min-height: 42px;
-    padding: 8px 9px;
+    height: 52px;
+    min-height: 52px;
+    padding: 0 10px;
+    border-radius: 14px;
     justify-content: center;
-    gap: 6px;
+    gap: 10px;
+    white-space: normal;
   }
 
   .icon-wa-lg,
   .icon-phone-lg {
-    width: 18px;
-    height: 18px;
+    width: 22px;
+    height: 22px;
   }
 
   .btn-cta-stack strong {
-    font-size: 0.78rem;
+    font-size: clamp(0.68rem, 2.95vw, 0.88rem);
+    line-height: 1.15;
   }
 
   .btn-phone-num {
-    font-size: 0.74rem;
+    font-size: clamp(0.62rem, 2.4vw, 0.76rem);
   }
 
   /* 13 — Footer Mobile Structuré avec Accordéons */
@@ -1177,8 +1183,8 @@
   }
 
   .road-animated-car {
-    width: 48px;
-    height: 20px;
+    width: 50px;
+    height: 19px;
   }
 
   .fleet-stage {
@@ -1277,11 +1283,12 @@
   }
 
   .faq-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: 0.7fr 1.3fr;
+    gap: 8px;
   }
 
   .faq-visual-stage {
-    max-width: 195px;
+    max-width: 96px;
   }
 
   .faq-trigger {
@@ -1303,10 +1310,14 @@
     flex-direction: column;
     align-items: flex-start;
   }
-}
 
-@media (max-width: 339px) {
-  .final-cta-buttons {
-    grid-template-columns: 1fr;
+  .btn-cta-whatsapp,
+  .btn-cta-phone {
+    padding: 0 8px;
+    gap: 10px;
+  }
+
+  .btn-cta-stack strong {
+    font-size: 0.65rem;
   }
 }
